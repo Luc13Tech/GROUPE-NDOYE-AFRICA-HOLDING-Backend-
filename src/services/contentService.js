@@ -1,4 +1,5 @@
 import { Ad } from '../models/Ad.js';
+import { AssistantEntry } from '../models/AssistantEntry.js';
 import { Company } from '../models/Company.js';
 import { ContentBlock } from '../models/ContentBlock.js';
 import { GalleryItem } from '../models/GalleryItem.js';
@@ -10,9 +11,11 @@ import { Villa } from '../models/Villa.js';
 
 const TTL_MS = 60_000;
 let cache = null; // { at, payload }
+let assistantCache = null; // { at, payload }
 
 export function invalidateContentCache() {
   cache = null;
+  assistantCache = null;
 }
 
 const active = () => ({ active: true, deletedAt: null });
@@ -64,5 +67,14 @@ export async function getPublicContent() {
   };
 
   cache = { at: Date.now(), payload };
+  return payload;
+}
+
+/** Fiches actives de l'assistant (chargées par le site à l'ouverture de l'assistant). */
+export async function getAssistantContent() {
+  if (assistantCache && Date.now() - assistantCache.at < TTL_MS) return assistantCache.payload;
+  const docs = await AssistantEntry.find(active()).sort(sorted);
+  const payload = { entries: docs.map((d) => publicShape(d, ['id'])) };
+  assistantCache = { at: Date.now(), payload };
   return payload;
 }

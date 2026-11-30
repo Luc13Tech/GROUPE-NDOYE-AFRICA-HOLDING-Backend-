@@ -1,4 +1,5 @@
 import { Ad } from './Ad.js';
+import { AssistantEntry } from './AssistantEntry.js';
 import { Company } from './Company.js';
 import { GalleryItem } from './GalleryItem.js';
 import { Partner } from './Partner.js';
@@ -17,4 +18,5 @@ export const COLLECTIONS = {
   gallery: GalleryItem,
   videos: Video,
   ads: Ad,
+  assistant: AssistantEntry,
 };

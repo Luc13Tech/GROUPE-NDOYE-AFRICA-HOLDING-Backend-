@@ -19,6 +19,18 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'gnah-'));
 const copy = path.join(tmp, 'siteData.mjs');
 fs.copyFileSync(source, copy);
 const d = await import(pathToFileURL(copy).href);
+// Fiches de l'assistant : src/data/assistant/*.js (modules ES sans dépendance), copiés en .mjs.
+const kbDir = path.join(frontend, 'src/data/assistant');
+let ASSISTANT_KB = [];
+if (fs.existsSync(path.join(kbDir, 'index.js'))) {
+  const kbTmp = path.join(tmp, 'assistant');
+  fs.mkdirSync(kbTmp);
+  for (const f of fs.readdirSync(kbDir).filter((x) => x.endsWith('.js'))) {
+    const code = fs.readFileSync(path.join(kbDir, f), 'utf8').replace(/from '(\.\/[^']+)\.js'/g, "from '$1.mjs'");
+    fs.writeFileSync(path.join(kbTmp, f.replace(/\.js$/, '.mjs')), code);
+  }
+  ({ ASSISTANT_KB } = await import(pathToFileURL(path.join(kbTmp, 'index.mjs')).href));
+}
 fs.rmSync(tmp, { recursive: true, force: true });
 
 const without = (obj, ...keys) => Object.fromEntries(Object.entries(obj).filter(([k]) => !keys.includes(k)));
@@ -60,6 +72,7 @@ const seed = {
   gallery: d.GALLERY_ITEMS.map((g) => without(g, 'id')),
   videos: d.VIDEOS.map((v) => without(v, 'id')),
   ads: (d.ADS || []).map((a) => without(a, 'id')),
+  assistant: ASSISTANT_KB,
 };
 
 for (const [key, value] of Object.entries(seed.blocks)) {
@@ -74,5 +87,5 @@ fs.writeFileSync(target, `${JSON.stringify(seed, null, 2)}\n`);
 const count = (x) => (Array.isArray(x) ? x.length : Object.values(x).reduce((n, v) => n + v.length, 0));
 console.log(
   `✔ data/seed.json régénéré : ${Object.keys(seed.blocks).length} blocs, ` +
-    ['services', 'villas', 'partners', 'companies', 'projects', 'gallery', 'videos', 'ads'].map((k) => `${k} ${count(seed[k])}`).join(', ')
+    ['services', 'villas', 'partners', 'companies', 'projects', 'gallery', 'videos', 'ads', 'assistant'].map((k) => `${k} ${count(seed[k])}`).join(', ')
 );

@@ -27,6 +27,7 @@ export const KEYS = {
   gallery: (x) => `${x?.cat}|${x?.fr}`,
   videos: (x) => `${x?.platform}|${x?.fr?.title}`,
   ads: (x) => x?.img,
+  assistant: (x) => x?.code,
 };
 
 /** Seuls les champs fournis par le site sont comparés (ordre, état, corbeille… appartiennent à l'admin). */

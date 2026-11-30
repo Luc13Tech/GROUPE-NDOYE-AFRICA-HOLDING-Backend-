@@ -102,12 +102,12 @@ test/             tests node:test
 ```
 
 ## Points d'accès
-- Public : `GET /api/health`, `GET /api/content`, `GET /api/ads`
+- Public : `GET /api/health`, `GET /api/content`, `GET /api/ads`, `GET /api/assistant` (fiches de l'assistant du site)
 - Session : `POST /api/auth/login`, `GET /api/auth/me`, `POST /api/auth/logout`, `PUT /api/auth/password`
 - Administration (session + `X-CSRF-Token` pour écrire, depuis `API_PUBLIC_ORIGIN` uniquement) :
   `GET /api/admin/overview|config|export`, `POST /api/admin/import`, `GET|PUT /api/admin/blocks/:clé`,
   `GET /api/admin/history`, `POST /api/admin/history/:id/revert`,
-  `/api/admin/{services,villas,partners,companies,projects,gallery,videos,ads}` : liste (`?trash=1` pour la corbeille), création, `GET|PUT|DELETE /:id`, `POST /:id/restore`, `PATCH /:id/active`, `PUT /reorder`,
+  `/api/admin/{services,villas,partners,companies,projects,gallery,videos,ads,assistant}` : liste (`?trash=1` pour la corbeille), création, `GET|PUT|DELETE /:id`, `POST /:id/restore`, `PATCH /:id/active`, `PUT /reorder`,
   `POST /api/admin/uploads/sign`.
 - Frontend (Vercel) : `REACT_APP_API_URL=https://api.groupendoyeafrica.com`
 

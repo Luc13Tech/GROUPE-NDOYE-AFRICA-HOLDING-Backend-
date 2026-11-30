@@ -3,3 +3,4 @@ export const SERVICE_ICONS = ['building', 'layers', 'chart', 'road', 'leaf', 'za
 export const PROJECT_CATEGORIES = ['Immobilier', 'Infrastructure', 'Agriculture', 'Énergie', 'Autre'];
 export const GALLERY_CATS = ['overview', 'exterior', 'interior', 'plans', 'buildings', 'amenities'];
 export const VIDEO_PLATFORMS = ['youtube', 'tiktok', 'facebook', 'instagram'];
+export const ASSISTANT_CATEGORIES = ['conversation', 'groupe', 'plateforme', 'residence', 'services', 'investissement', 'contact', 'immobilier'];

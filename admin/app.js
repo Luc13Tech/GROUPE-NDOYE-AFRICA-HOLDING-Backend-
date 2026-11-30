@@ -93,6 +93,16 @@
     ['amenities', 'Commodités'],
   ];
   const PLATFORMS = ['youtube', 'tiktok', 'facebook', 'instagram'];
+  const ASSISTANT_CATEGORIES = [
+    ['conversation', 'Conversation (bonjour, merci…)'],
+    ['groupe', 'Le groupe'],
+    ['plateforme', 'La plateforme'],
+    ['residence', 'Résidence Moderne'],
+    ['services', 'Services'],
+    ['investissement', 'Investissement et collaboration'],
+    ['contact', 'Contact'],
+    ['immobilier', 'Immobilier (général)'],
+  ];
 
   const COLLECTIONS = {
     services: {
@@ -193,6 +203,19 @@
         { key: 'startsAt', label: 'Début de diffusion (facultatif)', type: 'date' },
         { key: 'endsAt', label: 'Fin de diffusion (facultatif)', type: 'date' },
       ],
+    },
+    assistant: {
+      label: 'Assistant',
+      title: (d) => d.question?.fr || d.code,
+      thumb: () => '',
+      fields: [
+        { key: 'code', label: 'Code (identifiant unique : lettres minuscules et tirets, ex. villa-f3)', type: 'text', required: true },
+        { key: 'category', label: 'Catégorie', type: 'select', options: ASSISTANT_CATEGORIES },
+        { key: 'keywords', label: 'Mots-clés (séparés par des virgules, toutes langues : ex. prix, tarif, combien, price, 价格)', type: 'textarea', required: true },
+        { key: 'question', label: 'Question type (affichée dans les suggestions)', type: 'langMap', required: true },
+        { key: 'answer', label: 'Réponse — **gras**, [lien](/page), lignes « - » pour une liste ; repères : {{fixe}} {{whatsapp}} {{wa}} {{email}} {{adresse}} {{maps}} {{villas}} {{villa:f3}} {{services}} {{partenaires}} {{afrique}} {{entreprises}} {{capacite}} {{operations}} {{engagements}} {{commodites}} {{lotissement}}', type: 'langMap', multiline: true, required: true },
+      ],
+      defaults: { category: 'plateforme' },
     },
   };
 
@@ -363,6 +386,9 @@
           box.append(label, list, h('button', { type: 'button', class: 'btn light small', onclick: () => { data.rooms.push({ fr: '', val: '' }); drawRooms(); } }, '+ Ajouter une pièce'));
           break;
         }
+        case 'textarea':
+          box.append(label, input(data[f.key], (v) => { data[f.key] = v; }, { multiline: true }));
+          break;
         default:
           box.append(label, input(data[f.key], (v) => { data[f.key] = v; }));
       }

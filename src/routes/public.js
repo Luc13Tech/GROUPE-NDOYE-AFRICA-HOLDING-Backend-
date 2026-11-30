@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { getPublicContent } from '../services/contentService.js';
+import { getAssistantContent, getPublicContent } from '../services/contentService.js';
 import { asyncHandler } from '../utils/asyncHandler.js';
 
 const router = Router();
@@ -21,6 +21,15 @@ router.get(
     const { ads, version } = await getPublicContent();
     res.set('Cache-Control', CACHE);
     res.json({ version, ads });
+  })
+);
+
+// Fiches de l'assistant du site (rubrique « Assistant » de l'administration).
+router.get(
+  '/assistant',
+  asyncHandler(async (_req, res) => {
+    res.set('Cache-Control', CACHE);
+    res.json(await getAssistantContent());
   })
 );
 

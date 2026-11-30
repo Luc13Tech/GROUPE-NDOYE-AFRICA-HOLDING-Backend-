@@ -2389,5 +2389,1318 @@
       }
     }
   ],
-  "ads": []
+  "ads": [],
+  "assistant": [
+    {
+      "code": "bonjour",
+      "category": "conversation",
+      "keywords": "bonjour, salut, bonsoir, coucou, hello, hi, hey, good morning, hola, buenos dias, buenas, hallo, guten tag, guten morgen, 你好, 您好, salam, assalamou aleykoum, nanga def",
+      "question": {
+        "fr": "Bonjour",
+        "en": "Hello",
+        "es": "Hola",
+        "de": "Hallo",
+        "zh": "你好"
+      },
+      "answer": {
+        "fr": "Bonjour et bienvenue ! Je suis l'assistant de **Groupe Ndoye Africa Holding**. Posez-moi vos questions sur la Résidence Moderne, nos villas, nos services, l'investissement, la plateforme ou l'immobilier en général.",
+        "en": "Hello and welcome! I am the **Groupe Ndoye Africa Holding** assistant. Ask me about the Modern Residence, our villas, our services, investment, the platform or real estate in general.",
+        "es": "¡Hola y bienvenido! Soy el asistente de **Groupe Ndoye Africa Holding**. Pregúnteme sobre la Residencia Moderna, nuestras villas, nuestros servicios, la inversión, la plataforma o el sector inmobiliario en general.",
+        "de": "Hallo und willkommen! Ich bin der Assistent von **Groupe Ndoye Africa Holding**. Fragen Sie mich zur Modernen Residenz, unseren Villen, unseren Leistungen, Investitionen, der Plattform oder zu Immobilien im Allgemeinen.",
+        "zh": "您好，欢迎！我是 **Groupe Ndoye Africa Holding** 的助手。您可以向我咨询现代住宅、别墅、我们的服务、投资、平台或一般房地产问题。"
+      }
+    },
+    {
+      "code": "merci",
+      "category": "conversation",
+      "keywords": "merci, merci beaucoup, super, parfait, genial, top, thanks, thank you, great, perfect, gracias, perfecto, danke, vielen dank, 谢谢, 感谢, jerejef",
+      "question": {
+        "fr": "Merci",
+        "en": "Thank you",
+        "es": "Gracias",
+        "de": "Danke",
+        "zh": "谢谢"
+      },
+      "answer": {
+        "fr": "Avec plaisir ! Si vous avez une autre question, je suis là. Pour parler à un conseiller, écrivez-nous sur [WhatsApp]({{wa}}).",
+        "en": "You're welcome! If you have another question, I'm here. To speak with an advisor, write to us on [WhatsApp]({{wa}}).",
+        "es": "¡Con gusto! Si tiene otra pregunta, aquí estoy. Para hablar con un asesor, escríbanos por [WhatsApp]({{wa}}).",
+        "de": "Gern geschehen! Bei weiteren Fragen bin ich für Sie da. Um mit einem Berater zu sprechen, schreiben Sie uns auf [WhatsApp]({{wa}}).",
+        "zh": "不客气！如有其他问题，我随时为您解答。如需与顾问交流，请通过 [WhatsApp]({{wa}}) 联系我们。"
+      }
+    },
+    {
+      "code": "au-revoir",
+      "category": "conversation",
+      "keywords": "au revoir, a bientot, bonne journee, bonne soiree, bye, goodbye, see you, adios, hasta luego, tschuss, auf wiedersehen, 再见",
+      "question": {
+        "fr": "Au revoir",
+        "en": "Goodbye",
+        "es": "Adiós",
+        "de": "Auf Wiedersehen",
+        "zh": "再见"
+      },
+      "answer": {
+        "fr": "Merci de votre visite et à bientôt chez **Groupe Ndoye Africa Holding** ! Bâtir l'Afrique de demain.",
+        "en": "Thank you for your visit, see you soon at **Groupe Ndoye Africa Holding**! Building tomorrow's Africa.",
+        "es": "¡Gracias por su visita y hasta pronto en **Groupe Ndoye Africa Holding**! Construyendo el África del mañana.",
+        "de": "Danke für Ihren Besuch und bis bald bei **Groupe Ndoye Africa Holding**! Das Afrika von morgen bauen.",
+        "zh": "感谢您的访问，期待再次与您相见！**Groupe Ndoye Africa Holding** —— 建设明日非洲。"
+      }
+    },
+    {
+      "code": "assistant",
+      "category": "conversation",
+      "keywords": "qui es tu, tu es qui, assistant, robot, chatbot, ia, intelligence artificielle, que peux tu faire, aide, aidez moi, help, who are you, what can you do, quien eres, ayuda, wer bist du, hilfe, 你是谁, 帮助",
+      "question": {
+        "fr": "Que pouvez-vous faire ?",
+        "en": "What can you do?",
+        "es": "¿Qué puede hacer?",
+        "de": "Was können Sie tun?",
+        "zh": "你能做什么？"
+      },
+      "answer": {
+        "fr": "Je réponds à vos questions sur :\n- la **Résidence Moderne** et ses villas F3, F4 et F5\n- les **services** et les **projets** du groupe\n- l'**investissement** et la **collaboration**\n- l'utilisation de la **plateforme**\n- l'**immobilier au Sénégal** (achat, titre foncier, financement…)\nPour un prix ou un rendez-vous, un conseiller vous répond sur [WhatsApp]({{wa}}).",
+        "en": "I can answer your questions about:\n- the **Modern Residence** and its F3, F4 and F5 villas\n- the group's **services** and **projects**\n- **investment** and **collaboration**\n- how to use the **platform**\n- **real estate in Senegal** (buying, land title, financing…)\nFor a price or an appointment, an advisor will answer on [WhatsApp]({{wa}}).",
+        "es": "Respondo a sus preguntas sobre:\n- la **Residencia Moderna** y sus villas F3, F4 y F5\n- los **servicios** y **proyectos** del grupo\n- la **inversión** y la **colaboración**\n- el uso de la **plataforma**\n- el **sector inmobiliario en Senegal** (compra, título de propiedad, financiación…)\nPara un precio o una cita, un asesor le responde por [WhatsApp]({{wa}}).",
+        "de": "Ich beantworte Ihre Fragen zu:\n- der **Modernen Residenz** und ihren Villen F3, F4 und F5\n- den **Leistungen** und **Projekten** der Gruppe\n- **Investitionen** und **Zusammenarbeit**\n- der Nutzung der **Plattform**\n- **Immobilien im Senegal** (Kauf, Grundbuchtitel, Finanzierung…)\nFür einen Preis oder einen Termin antwortet Ihnen ein Berater auf [WhatsApp]({{wa}}).",
+        "zh": "我可以回答以下问题：\n- **现代住宅**及其 F3、F4、F5 别墅\n- 集团的**服务**和**项目**\n- **投资**与**合作**\n- **平台**的使用方法\n- **塞内加尔房地产**（购买、土地产权、融资等）\n如需报价或预约，顾问会在 [WhatsApp]({{wa}}) 上为您解答。"
+      }
+    },
+    {
+      "code": "groupe",
+      "category": "groupe",
+      "keywords": "gnah, g.n.a.h, groupe ndoye, ndoye, qui etes vous, qui sommes nous, presentation, presentez, votre entreprise, la societe, about, who are you company, about the company, your company, the company, company, firm, quienes son, la empresa, uber uns, das unternehmen, 关于, 公司介绍, 集团",
+      "question": {
+        "fr": "Qui est Groupe Ndoye Africa Holding ?",
+        "en": "Who is Groupe Ndoye Africa Holding?",
+        "es": "¿Quién es Groupe Ndoye Africa Holding?",
+        "de": "Wer ist Groupe Ndoye Africa Holding?",
+        "zh": "Groupe Ndoye Africa Holding 是谁？"
+      },
+      "answer": {
+        "fr": "**Groupe Ndoye Africa Holding (G.N.A.H)** est présent depuis **2015**. Le groupe est spécialisé dans le développement et la structuration de projets, l'infrastructure publique, l'agriculture, la construction et l'immobilier. Ses bureaux sont aux **Almadies, à Dakar**. En savoir plus : [À propos](/a-propos).",
+        "en": "**Groupe Ndoye Africa Holding (G.N.A.H)** has been active since **2015**. The group specialises in project development and structuring, public infrastructure, agriculture, construction and real estate. Its offices are in **Almadies, Dakar**. Learn more: [About](/a-propos).",
+        "es": "**Groupe Ndoye Africa Holding (G.N.A.H)** está presente desde **2015**. El grupo está especializado en desarrollo y estructuración de proyectos, infraestructura pública, agricultura, construcción e inmobiliaria. Sus oficinas están en **Almadies, Dakar**. Más información: [Acerca de](/a-propos).",
+        "de": "**Groupe Ndoye Africa Holding (G.N.A.H)** ist seit **2015** tätig. Die Gruppe ist auf Projektentwicklung und -strukturierung, öffentliche Infrastruktur, Landwirtschaft, Bau und Immobilien spezialisiert. Ihr Büro befindet sich in **Almadies, Dakar**. Mehr dazu: [Über uns](/a-propos).",
+        "zh": "**Groupe Ndoye Africa Holding（G.N.A.H）** 自 **2015 年**起开展业务，专注于项目开发与结构设计、公共基础设施、农业、建筑和房地产。办公室位于**达喀尔 Almadies**。了解更多：[关于我们](/a-propos)。"
+      }
+    },
+    {
+      "code": "histoire",
+      "category": "groupe",
+      "keywords": "depuis quand, creation, cree, fondee, fondation, 2015, histoire, experience, combien d annees, anciennete, since when, founded, company founded, when was, established, history, years of experience, desde cuando, fundada, historia, seit wann, gegrundet, geschichte, 成立, 历史, 哪一年",
+      "question": {
+        "fr": "Depuis quand existe le groupe ?",
+        "en": "Since when has the group existed?",
+        "es": "¿Desde cuándo existe el grupo?",
+        "de": "Seit wann gibt es die Gruppe?",
+        "zh": "集团成立于何时？"
+      },
+      "answer": {
+        "fr": "Le groupe est présent sur le marché depuis **2015**, soit **plus de 10 ans d'expérience** dans les grands projets africains : immobilier, infrastructures, agriculture et énergie.",
+        "en": "The group has been on the market since **2015**, which means **more than 10 years of experience** in major African projects: real estate, infrastructure, agriculture and energy.",
+        "es": "El grupo está en el mercado desde **2015**, es decir, **más de 10 años de experiencia** en grandes proyectos africanos: inmobiliaria, infraestructuras, agricultura y energía.",
+        "de": "Die Gruppe ist seit **2015** am Markt, also **mehr als 10 Jahre Erfahrung** mit großen afrikanischen Projekten: Immobilien, Infrastruktur, Landwirtschaft und Energie.",
+        "zh": "集团自 **2015 年**进入市场，在非洲大型项目（房地产、基础设施、农业和能源）方面拥有 **10 年以上经验**。"
+      }
+    },
+    {
+      "code": "equipe",
+      "category": "groupe",
+      "keywords": "equipe, experts, ingenieurs, architectes, techniciens, specialistes, personnel, team, engineers, architects, equipo, ingenieros, team, ingenieure, architekten, 团队, 工程师, 建筑师",
+      "question": {
+        "fr": "Qui compose l'équipe ?",
+        "en": "Who is on the team?",
+        "es": "¿Quién forma el equipo?",
+        "de": "Wer gehört zum Team?",
+        "zh": "团队由哪些人组成？"
+      },
+      "answer": {
+        "fr": "Le groupe s'appuie sur une équipe de **spécialistes, techniciens, ingénieurs et architectes**, qui apporte l'expertise nécessaire pour mener chaque projet à bien, de la conception à la livraison.",
+        "en": "The group relies on a team of **specialists, technicians, engineers and architects**, bringing the expertise needed to carry each project through, from design to delivery.",
+        "es": "El grupo cuenta con un equipo de **especialistas, técnicos, ingenieros y arquitectos**, que aporta la experiencia necesaria para llevar a cabo cada proyecto, del diseño a la entrega.",
+        "de": "Die Gruppe stützt sich auf ein Team aus **Spezialisten, Technikern, Ingenieuren und Architekten**, das die nötige Expertise für jedes Projekt mitbringt – von der Planung bis zur Übergabe.",
+        "zh": "集团拥有由**专家、技术人员、工程师和建筑师**组成的团队，具备从设计到交付顺利完成每个项目所需的专业能力。"
+      }
+    },
+    {
+      "code": "engagements",
+      "category": "groupe",
+      "keywords": "engagements, valeurs, valeur, ethique, qualite, durable, transparence, confiance, commitments, values, compromisos, valores, werte, verpflichtungen, 承诺, 价值观",
+      "question": {
+        "fr": "Quelles sont vos valeurs ?",
+        "en": "What are your values?",
+        "es": "¿Cuáles son sus valores?",
+        "de": "Was sind Ihre Werte?",
+        "zh": "你们的价值观是什么？"
+      },
+      "answer": {
+        "fr": "Nos engagements :\n{{engagements}}\nDétails sur la page [Engagements](/engagements).",
+        "en": "Our commitments:\n{{engagements}}\nDetails on the [Commitments](/engagements) page.",
+        "es": "Nuestros compromisos:\n{{engagements}}\nDetalles en la página [Compromisos](/engagements).",
+        "de": "Unsere Verpflichtungen:\n{{engagements}}\nDetails auf der Seite [Verpflichtungen](/engagements).",
+        "zh": "我们的承诺：\n{{engagements}}\n详情请见[承诺](/engagements)页面。"
+      }
+    },
+    {
+      "code": "slogan",
+      "category": "groupe",
+      "keywords": "slogan, devise, mission, vision, batir l afrique, afrique de demain, building tomorrow, tomorrow s africa, construyendo, manana, afrika von morgen, 建设明日非洲, 使命, 愿景",
+      "question": {
+        "fr": "Quelle est votre mission ?",
+        "en": "What is your mission?",
+        "es": "¿Cuál es su misión?",
+        "de": "Was ist Ihre Mission?",
+        "zh": "你们的使命是什么？"
+      },
+      "answer": {
+        "fr": "Notre mission tient en une phrase : **Bâtir l'Afrique de demain**. Nous faisons de l'immobilier au vrai sens du mot, et nous accompagnons les projets de développement, d'infrastructure, d'agriculture et d'énergie, de la conception à la livraison.",
+        "en": "Our mission fits in one sentence: **Building tomorrow's Africa**. We do real estate in the truest sense, and we support development, infrastructure, agriculture and energy projects, from design to delivery.",
+        "es": "Nuestra misión cabe en una frase: **Construir el África del mañana**. Hacemos inmobiliaria en el verdadero sentido de la palabra y acompañamos proyectos de desarrollo, infraestructura, agricultura y energía, del diseño a la entrega.",
+        "de": "Unsere Mission in einem Satz: **Das Afrika von morgen bauen**. Wir machen Immobilien im wahrsten Sinne des Wortes und begleiten Entwicklungs-, Infrastruktur-, Landwirtschafts- und Energieprojekte von der Planung bis zur Übergabe.",
+        "zh": "我们的使命可以用一句话概括：**建设明日非洲**。我们践行真正意义上的房地产事业，并从设计到交付全程支持开发、基础设施、农业和能源项目。"
+      }
+    },
+    {
+      "code": "diademe",
+      "category": "groupe",
+      "keywords": "diademe, le diademe, club d affaires, club des affaires, business club, club de negocios, wirtschaftsclub, 商业俱乐部",
+      "question": {
+        "fr": "Qu'est-ce que le club d'affaires Le Diadème ?",
+        "en": "What is the Le Diadème business club?",
+        "es": "¿Qué es el club de negocios Le Diadème?",
+        "de": "Was ist der Wirtschaftsclub Le Diadème?",
+        "zh": "Le Diadème 商业俱乐部是什么？"
+      },
+      "answer": {
+        "fr": "**Le Diadème** est le club d'affaires qui réunit, avec le consortium **Hassaman State**, des entreprises partenaires du groupe. Vous les retrouvez à la même adresse que nous, aux **Almadies, à Dakar**. Pour en savoir plus ou rencontrer l'équipe, écrivez-nous sur [WhatsApp]({{wa}}).",
+        "en": "**Le Diadème** is the business club that brings together, with the **Hassaman State** consortium, partner companies of the group. You will find them at the same address as us, in **Almadies, Dakar**. To learn more or meet the team, write to us on [WhatsApp]({{wa}}).",
+        "es": "**Le Diadème** es el club de negocios que reúne, junto con el consorcio **Hassaman State**, a empresas socias del grupo. Se encuentran en la misma dirección que nosotros, en **Almadies, Dakar**. Para saber más o conocer al equipo, escríbanos por [WhatsApp]({{wa}}).",
+        "de": "**Le Diadème** ist der Wirtschaftsclub, der zusammen mit dem Konsortium **Hassaman State** Partnerunternehmen der Gruppe vereint. Sie finden sie an derselben Adresse wie uns, in **Almadies, Dakar**. Mehr erfahren oder das Team treffen: schreiben Sie uns auf [WhatsApp]({{wa}}).",
+        "zh": "**Le Diadème** 是一家商业俱乐部，与 **Hassaman State** 联合体一起汇聚了集团的合作企业。它们与我们位于同一地址：**达喀尔 Almadies**。如需了解更多或与团队会面，请通过 [WhatsApp]({{wa}}) 联系我们。"
+      }
+    },
+    {
+      "code": "hassaman",
+      "category": "groupe",
+      "keywords": "hassaman, hassaman state, consortium, consorcio, konsortium, ltc advisory, citrine, belle cite, acimmo, sobus, safar, intracon, guelewar, ougkou, nebeday, delta green, w2b, pandor, 联合体, 财团",
+      "question": {
+        "fr": "Qu'est-ce que le consortium Hassaman State ?",
+        "en": "What is the Hassaman State consortium?",
+        "es": "¿Qué es el consorcio Hassaman State?",
+        "de": "Was ist das Konsortium Hassaman State?",
+        "zh": "Hassaman State 联合体是什么？"
+      },
+      "answer": {
+        "fr": "**Hassaman State** est le consortium qui regroupe, avec le club d'affaires **Le Diadème**, des entreprises partenaires du groupe, à la même adresse aux **Almadies**. Les entreprises du consortium : LTC Advisory, Terratransport, Citrine Holding, Belle Cité Immobilier, ACIMMO Group, Sobus Groupe, 18 Safar Industrie, Intracon Corporation, Guélewar Industrie, Ougkou Technologie, Nebeday Corporation, Delta Green, W2B, AzaRatti, PanDor, AzaRatti 1 of 1.\nVoir aussi la page [Entreprises](/entreprises).",
+        "en": "**Hassaman State** is the consortium that groups, together with the **Le Diadème** business club, partner companies of the group, at the same address in **Almadies**. The consortium companies: LTC Advisory, Terratransport, Citrine Holding, Belle Cité Immobilier, ACIMMO Group, Sobus Groupe, 18 Safar Industrie, Intracon Corporation, Guélewar Industrie, Ougkou Technologie, Nebeday Corporation, Delta Green, W2B, AzaRatti, PanDor, AzaRatti 1 of 1.\nSee also the [Companies](/entreprises) page.",
+        "es": "**Hassaman State** es el consorcio que agrupa, junto con el club de negocios **Le Diadème**, a empresas socias del grupo, en la misma dirección en **Almadies**. Las empresas del consorcio: LTC Advisory, Terratransport, Citrine Holding, Belle Cité Immobilier, ACIMMO Group, Sobus Groupe, 18 Safar Industrie, Intracon Corporation, Guélewar Industrie, Ougkou Technologie, Nebeday Corporation, Delta Green, W2B, AzaRatti, PanDor, AzaRatti 1 of 1.\nVea también la página [Empresas](/entreprises).",
+        "de": "**Hassaman State** ist das Konsortium, das zusammen mit dem Wirtschaftsclub **Le Diadème** Partnerunternehmen der Gruppe an derselben Adresse in **Almadies** vereint. Die Unternehmen des Konsortiums: LTC Advisory, Terratransport, Citrine Holding, Belle Cité Immobilier, ACIMMO Group, Sobus Groupe, 18 Safar Industrie, Intracon Corporation, Guélewar Industrie, Ougkou Technologie, Nebeday Corporation, Delta Green, W2B, AzaRatti, PanDor, AzaRatti 1 of 1.\nSiehe auch Seite [Unternehmen](/entreprises).",
+        "zh": "**Hassaman State** 是一个联合体，与 **Le Diadème** 商业俱乐部一起，在 **Almadies** 同一地址汇聚了集团的合作企业。联合体企业：LTC Advisory, Terratransport, Citrine Holding, Belle Cité Immobilier, ACIMMO Group, Sobus Groupe, 18 Safar Industrie, Intracon Corporation, Guélewar Industrie, Ougkou Technologie, Nebeday Corporation, Delta Green, W2B, AzaRatti, PanDor, AzaRatti 1 of 1。\n另请查看[企业](/entreprises)页面。"
+      }
+    },
+    {
+      "code": "partenaires",
+      "category": "groupe",
+      "keywords": "partenaires, partenaire, partenaires mondiaux, international, pays partenaires, turquie, chine, russie, etats unis, malaisie, royaume uni, inde, partners, global partners, turkey, china, russia, usa, malaysia, united kingdom, india, socios, alemania, partner, weltweit, 合作伙伴, 全球, 土耳其, 中国, 俄罗斯, 美国, 马来西亚, 英国, 印度",
+      "question": {
+        "fr": "Qui sont vos partenaires dans le monde ?",
+        "en": "Who are your global partners?",
+        "es": "¿Quiénes son sus socios en el mundo?",
+        "de": "Wer sind Ihre weltweiten Partner?",
+        "zh": "你们的全球合作伙伴有哪些？"
+      },
+      "answer": {
+        "fr": "Le groupe travaille avec **7 partenaires dans le monde** :\n{{partenaires}}\nVoir la page [Partenaires](/partenaires).",
+        "en": "The group works with **7 partners worldwide**:\n{{partenaires}}\nSee the [Partners](/partenaires) page.",
+        "es": "El grupo trabaja con **7 socios en el mundo**:\n{{partenaires}}\nVea la página [Socios](/partenaires).",
+        "de": "Die Gruppe arbeitet mit **7 Partnern weltweit**:\n{{partenaires}}\nSiehe Seite [Partner](/partenaires).",
+        "zh": "集团与**全球 7 个合作伙伴**合作：\n{{partenaires}}\n请查看[合作伙伴](/partenaires)页面。"
+      }
+    },
+    {
+      "code": "afrique",
+      "category": "groupe",
+      "keywords": "pays africains, afrique, 11 pays, onze pays, ou intervenez, quels pays, presence, senegal, cote d ivoire, nigeria, gabon, ghana, cameroun, mali, burkina, guinee, togo, benin, african countries, which countries, paises africanos, afrikanische lander, 非洲国家, 哪些国家",
+      "question": {
+        "fr": "Dans quels pays africains êtes-vous présents ?",
+        "en": "In which African countries are you active?",
+        "es": "¿En qué países africanos están presentes?",
+        "de": "In welchen afrikanischen Ländern sind Sie tätig?",
+        "zh": "你们在哪些非洲国家开展业务？"
+      },
+      "answer": {
+        "fr": "Le groupe compte **11 pays africains partenaires** : {{afrique}}.",
+        "en": "The group has **11 African partner countries**: {{afrique}}.",
+        "es": "El grupo cuenta con **11 países africanos socios**: {{afrique}}.",
+        "de": "Die Gruppe hat **11 afrikanische Partnerländer**: {{afrique}}.",
+        "zh": "集团拥有 **11 个非洲合作国家**：{{afrique}}。"
+      }
+    },
+    {
+      "code": "entreprises",
+      "category": "groupe",
+      "keywords": "entreprises, entreprises partenaires, filiales, ecosysteme, reseau, terratransport, azaratti, azaratti 1 of 1, companies, subsidiaries, network, empresas, red, unternehmen, netzwerk, 企业, 生态系统",
+      "question": {
+        "fr": "Quelles sont les entreprises du réseau ?",
+        "en": "Which companies are in the network?",
+        "es": "¿Qué empresas forman la red?",
+        "de": "Welche Unternehmen gehören zum Netzwerk?",
+        "zh": "网络中有哪些企业？"
+      },
+      "answer": {
+        "fr": "Les entreprises partenaires présentées sur la plateforme :\n{{entreprises}}\nVoir la page [Entreprises](/entreprises).",
+        "en": "The partner companies presented on the platform:\n{{entreprises}}\nSee the [Companies](/entreprises) page.",
+        "es": "Las empresas socias presentadas en la plataforma:\n{{entreprises}}\nVea la página [Empresas](/entreprises).",
+        "de": "Die auf der Plattform vorgestellten Partnerunternehmen:\n{{entreprises}}\nSiehe Seite [Unternehmen](/entreprises).",
+        "zh": "平台上展示的合作企业：\n{{entreprises}}\n请查看[企业](/entreprises)页面。"
+      }
+    },
+    {
+      "code": "rejoindre-reseau",
+      "category": "groupe",
+      "keywords": "rejoindre le reseau, ajouter mon entreprise, mon entreprise dans votre reseau, devenir entreprise partenaire, integrer le reseau, join the network, add my company, unirse a la red, mi empresa, netzwerk beitreten, mein unternehmen, 加入网络, 我的公司",
+      "question": {
+        "fr": "Comment mon entreprise peut-elle rejoindre le réseau ?",
+        "en": "How can my company join the network?",
+        "es": "¿Cómo puede mi empresa unirse a la red?",
+        "de": "Wie kann mein Unternehmen dem Netzwerk beitreten?",
+        "zh": "我的公司如何加入网络？"
+      },
+      "answer": {
+        "fr": "Sur la page [Entreprises](/entreprises), la section « Votre entreprise dans notre réseau ? » vous permet de nous contacter directement sur WhatsApp. Vous pouvez aussi proposer un partenariat via la page [Collaboration](/collaboration).",
+        "en": "On the [Companies](/entreprises) page, the \"Your company in our network?\" section lets you contact us directly on WhatsApp. You can also propose a partnership via the [Collaboration](/collaboration) page.",
+        "es": "En la página [Empresas](/entreprises), la sección «¿Su empresa en nuestra red?» le permite contactarnos directamente por WhatsApp. También puede proponer una asociación en la página [Colaboración](/collaboration).",
+        "de": "Auf der Seite [Unternehmen](/entreprises) können Sie uns über den Abschnitt „Ihr Unternehmen in unserem Netzwerk?“ direkt per WhatsApp kontaktieren. Sie können auch über die Seite [Zusammenarbeit](/collaboration) eine Partnerschaft vorschlagen.",
+        "zh": "在[企业](/entreprises)页面的“您的企业加入我们的网络？”部分，您可以直接通过 WhatsApp 联系我们。也可以通过[合作](/collaboration)页面提出合作意向。"
+      }
+    },
+    {
+      "code": "operations",
+      "category": "groupe",
+      "keywords": "projets en cours, operations, operations en cours, realisations, references, port de dabou, dabou, autoroute abuja lagos, abuja, lagos, programme eden, eden, gabon, current projects, ongoing projects, highway, port, proyectos en curso, laufende projekte, 进行中的项目, 港口, 高速公路",
+      "question": {
+        "fr": "Quels sont vos projets en cours ?",
+        "en": "What are your ongoing projects?",
+        "es": "¿Cuáles son sus proyectos en curso?",
+        "de": "Welche Projekte laufen derzeit?",
+        "zh": "你们有哪些在建项目？"
+      },
+      "answer": {
+        "fr": "Opérations en cours présentées sur la plateforme :\n{{operations}}\nVoir la page [Partenaires](/partenaires) et [Projets](/projets).",
+        "en": "Ongoing operations shown on the platform:\n{{operations}}\nSee the [Partners](/partenaires) and [Projects](/projets) pages.",
+        "es": "Operaciones en curso presentadas en la plataforma:\n{{operations}}\nVea las páginas [Socios](/partenaires) y [Proyectos](/projets).",
+        "de": "Auf der Plattform vorgestellte laufende Vorhaben:\n{{operations}}\nSiehe Seiten [Partner](/partenaires) und [Projekte](/projets).",
+        "zh": "平台上展示的在建项目：\n{{operations}}\n请查看[合作伙伴](/partenaires)和[项目](/projets)页面。"
+      }
+    },
+    {
+      "code": "pages",
+      "category": "plateforme",
+      "keywords": "pages, plan du site, menu, rubriques, que trouve t on, que contient le site, naviguer, navigation, sitemap, site map, what is on the site, mapa del sitio, seiten, menu, 网站地图, 页面, 菜单",
+      "question": {
+        "fr": "Que trouve-t-on sur le site ?",
+        "en": "What can I find on the site?",
+        "es": "¿Qué hay en el sitio?",
+        "de": "Was finde ich auf der Website?",
+        "zh": "网站上有哪些内容？"
+      },
+      "answer": {
+        "fr": "Les pages de la plateforme :\n- [Accueil](/) : vidéo, chiffres clés, villa en 3D\n- [Services](/services) : les 6 métiers et le formulaire de demande\n- [Projets](/projets) : la Résidence Moderne et la réservation\n- [Partenaires](/partenaires) et [Entreprises](/entreprises)\n- [Investisseurs](/investisseurs) et [Collaboration](/collaboration)\n- [Engagements](/engagements) et [À propos](/a-propos)\n- [Galerie](/galerie) et [Vidéos](/videos)\n- [Contact](/contact)",
+        "en": "The platform's pages:\n- [Home](/): video, key figures, 3D villa\n- [Services](/services): the 6 business lines and the request form\n- [Projects](/projets): the Modern Residence and booking\n- [Partners](/partenaires) and [Companies](/entreprises)\n- [Investors](/investisseurs) and [Collaboration](/collaboration)\n- [Commitments](/engagements) and [About](/a-propos)\n- [Gallery](/galerie) and [Videos](/videos)\n- [Contact](/contact)",
+        "es": "Las páginas de la plataforma:\n- [Inicio](/): vídeo, cifras clave, villa en 3D\n- [Servicios](/services): las 6 actividades y el formulario de solicitud\n- [Proyectos](/projets): la Residencia Moderna y la reserva\n- [Socios](/partenaires) y [Empresas](/entreprises)\n- [Inversores](/investisseurs) y [Colaboración](/collaboration)\n- [Compromisos](/engagements) y [Acerca de](/a-propos)\n- [Galería](/galerie) y [Vídeos](/videos)\n- [Contacto](/contact)",
+        "de": "Die Seiten der Plattform:\n- [Startseite](/): Video, Kennzahlen, 3D-Villa\n- [Leistungen](/services): die 6 Geschäftsbereiche und das Anfrageformular\n- [Projekte](/projets): die Moderne Residenz und die Reservierung\n- [Partner](/partenaires) und [Unternehmen](/entreprises)\n- [Investoren](/investisseurs) und [Zusammenarbeit](/collaboration)\n- [Verpflichtungen](/engagements) und [Über uns](/a-propos)\n- [Galerie](/galerie) und [Videos](/videos)\n- [Kontakt](/contact)",
+        "zh": "平台页面：\n- [首页](/)：视频、关键数据、3D 别墅\n- [服务](/services)：6 大业务及申请表\n- [项目](/projets)：现代住宅及预订\n- [合作伙伴](/partenaires)和[企业](/entreprises)\n- [投资者](/investisseurs)和[合作](/collaboration)\n- [承诺](/engagements)和[关于我们](/a-propos)\n- [图库](/galerie)和[视频](/videos)\n- [联系我们](/contact)"
+      }
+    },
+    {
+      "code": "langues",
+      "category": "plateforme",
+      "keywords": "langue, langues, changer de langue, traduction, anglais, en anglais, espagnol, allemand, chinois, francais, language, languages, change language, english, in english, spanish, german, chinese, idioma, idiomas, sprache, sprachen, 语言, 中文, 英文",
+      "question": {
+        "fr": "Le site est-il disponible en plusieurs langues ?",
+        "en": "Is the site available in several languages?",
+        "es": "¿El sitio está disponible en varios idiomas?",
+        "de": "Ist die Website in mehreren Sprachen verfügbar?",
+        "zh": "网站有多种语言版本吗？"
+      },
+      "answer": {
+        "fr": "Oui, la plateforme est disponible en **5 langues** : français, anglais, espagnol, allemand et chinois. Changez de langue avec le sélecteur **FR** en haut de la page ; votre choix est mémorisé.",
+        "en": "Yes, the platform is available in **5 languages**: French, English, Spanish, German and Chinese. Switch with the **FR** selector at the top of the page; your choice is remembered.",
+        "es": "Sí, la plataforma está disponible en **5 idiomas**: francés, inglés, español, alemán y chino. Cambie de idioma con el selector **FR** en la parte superior de la página; su elección se guarda.",
+        "de": "Ja, die Plattform ist in **5 Sprachen** verfügbar: Französisch, Englisch, Spanisch, Deutsch und Chinesisch. Wechseln Sie über die Auswahl **FR** oben auf der Seite; Ihre Wahl wird gespeichert.",
+        "zh": "是的，平台提供 **5 种语言**：法语、英语、西班牙语、德语和中文。可通过页面顶部的 **FR** 选择器切换语言，系统会记住您的选择。"
+      }
+    },
+    {
+      "code": "application",
+      "category": "plateforme",
+      "keywords": "application, appli, app, installer, telecharger, ecran d accueil, telephone, mobile, pwa, play store, app store, install, download, home screen, instalar, descargar, aplicacion, installieren, herunterladen, 应用, 安装, 下载, 手机",
+      "question": {
+        "fr": "Comment installer l'application ?",
+        "en": "How do I install the app?",
+        "es": "¿Cómo instalo la aplicación?",
+        "de": "Wie installiere ich die App?",
+        "zh": "如何安装应用？"
+      },
+      "answer": {
+        "fr": "La plateforme s'installe comme une application, sans passer par un store :\n- en bas de chaque page, touchez **Installer l'application** ;\n- sur iPhone (Safari) : bouton **Partager**, puis **Sur l'écran d'accueil** ;\n- sur Android (Chrome) : menu **⋮**, puis **Installer l'application**.\nL'icône du groupe apparaît alors sur votre écran d'accueil.",
+        "en": "The platform installs like an app, without any store:\n- at the bottom of every page, tap **Install the app**;\n- on iPhone (Safari): **Share** button, then **Add to Home Screen**;\n- on Android (Chrome): **⋮** menu, then **Install app**.\nThe group's icon then appears on your home screen.",
+        "es": "La plataforma se instala como una aplicación, sin pasar por una tienda:\n- al pie de cada página, toque **Instalar la aplicación**;\n- en iPhone (Safari): botón **Compartir** y luego **Añadir a pantalla de inicio**;\n- en Android (Chrome): menú **⋮** y luego **Instalar aplicación**.\nEl icono del grupo aparecerá en su pantalla de inicio.",
+        "de": "Die Plattform lässt sich wie eine App installieren, ohne Store:\n- unten auf jeder Seite auf **App installieren** tippen;\n- auf dem iPhone (Safari): **Teilen**, dann **Zum Home-Bildschirm**;\n- auf Android (Chrome): Menü **⋮**, dann **App installieren**.\nDas Symbol der Gruppe erscheint dann auf Ihrem Startbildschirm.",
+        "zh": "平台无需应用商店即可像应用一样安装：\n- 在每个页面底部点击**安装应用**；\n- iPhone（Safari）：点击**分享**按钮，再选**添加到主屏幕**；\n- Android（Chrome）：点击菜单 **⋮**，再选**安装应用**。\n集团图标随即出现在您的主屏幕上。"
+      }
+    },
+    {
+      "code": "galerie",
+      "category": "plateforme",
+      "keywords": "galerie, photos, images, voir des photos, album, gallery, pictures, galeria, fotos, galerie, bilder, 图库, 照片, 图片",
+      "question": {
+        "fr": "Où voir les photos ?",
+        "en": "Where can I see photos?",
+        "es": "¿Dónde ver las fotos?",
+        "de": "Wo sehe ich Fotos?",
+        "zh": "在哪里看照片？"
+      },
+      "answer": {
+        "fr": "La [Galerie](/galerie) présente la Résidence Moderne en images, classées par catégories : vue générale, extérieur, intérieur, plans 3D, immeubles et commodités. Cliquez sur une photo pour l'agrandir.",
+        "en": "The [Gallery](/galerie) shows the Modern Residence in pictures, sorted by category: overview, exterior, interior, 3D plans, buildings and amenities. Click a photo to enlarge it.",
+        "es": "La [Galería](/galerie) presenta la Residencia Moderna en imágenes, por categorías: vista general, exterior, interior, planos 3D, edificios y servicios. Haga clic en una foto para ampliarla.",
+        "de": "Die [Galerie](/galerie) zeigt die Moderne Residenz in Bildern, nach Kategorien sortiert: Gesamtansicht, Außen, Innen, 3D-Pläne, Gebäude und Einrichtungen. Klicken Sie auf ein Foto, um es zu vergrößern.",
+        "zh": "[图库](/galerie)按类别展示现代住宅的图片：全景、外观、室内、3D 平面图、楼宇和配套设施。点击照片即可放大。"
+      }
+    },
+    {
+      "code": "videos",
+      "category": "plateforme",
+      "keywords": "videos, video, regarder, film, youtube, tiktok, visite video, watch, vídeos, ver video, ansehen, 视频, 观看",
+      "question": {
+        "fr": "Où regarder les vidéos ?",
+        "en": "Where can I watch the videos?",
+        "es": "¿Dónde ver los vídeos?",
+        "de": "Wo kann ich die Videos ansehen?",
+        "zh": "在哪里观看视频？"
+      },
+      "answer": {
+        "fr": "La page [Vidéos](/videos) vous fait visiter la Résidence Moderne : présentation officielle, vue de nuit, plan masse des 300 villas et commodités. Les vidéos sont aussi publiées sur nos réseaux (YouTube, TikTok, Facebook, Instagram).",
+        "en": "The [Videos](/videos) page takes you around the Modern Residence: official presentation, night view, master plan of the 300 villas and amenities. Videos are also published on our networks (YouTube, TikTok, Facebook, Instagram).",
+        "es": "La página [Vídeos](/videos) le muestra la Residencia Moderna: presentación oficial, vista nocturna, plan maestro de las 300 villas y servicios. Los vídeos también se publican en nuestras redes (YouTube, TikTok, Facebook, Instagram).",
+        "de": "Die Seite [Videos](/videos) führt Sie durch die Moderne Residenz: offizielle Präsentation, Nachtansicht, Lageplan der 300 Villen und Einrichtungen. Die Videos erscheinen auch in unseren Netzwerken (YouTube, TikTok, Facebook, Instagram).",
+        "zh": "[视频](/videos)页面带您参观现代住宅：官方介绍、夜景、300 栋别墅总平面图和配套设施。视频也发布在我们的社交平台（YouTube、TikTok、Facebook、Instagram）。"
+      }
+    },
+    {
+      "code": "reseaux",
+      "category": "plateforme",
+      "keywords": "reseaux sociaux, facebook, instagram, tiktok, youtube, linkedin, threads, suivre, abonner, social media, follow, redes sociales, seguir, soziale netzwerke, folgen, 社交媒体, 关注",
+      "question": {
+        "fr": "Êtes-vous sur les réseaux sociaux ?",
+        "en": "Are you on social media?",
+        "es": "¿Están en las redes sociales?",
+        "de": "Sind Sie in den sozialen Netzwerken?",
+        "zh": "你们有社交媒体吗？"
+      },
+      "answer": {
+        "fr": "Oui ! Retrouvez **Groupe Ndoye Africa Holding** sur YouTube, TikTok, Facebook, Instagram et LinkedIn. Les liens sont en bas de chaque page et sur la page [Contact](/contact). Il suffit de taper notre nom dans la recherche de chaque réseau.",
+        "en": "Yes! Find **Groupe Ndoye Africa Holding** on YouTube, TikTok, Facebook, Instagram and LinkedIn. The links are at the bottom of every page and on the [Contact](/contact) page. Just type our name in each network's search.",
+        "es": "¡Sí! Encuentre a **Groupe Ndoye Africa Holding** en YouTube, TikTok, Facebook, Instagram y LinkedIn. Los enlaces están al pie de cada página y en la página [Contacto](/contact). Basta con escribir nuestro nombre en el buscador de cada red.",
+        "de": "Ja! Sie finden **Groupe Ndoye Africa Holding** auf YouTube, TikTok, Facebook, Instagram und LinkedIn. Die Links stehen unten auf jeder Seite und auf der Seite [Kontakt](/contact). Geben Sie einfach unseren Namen in die Suche des Netzwerks ein.",
+        "zh": "是的！您可以在 YouTube、TikTok、Facebook、Instagram 和 LinkedIn 上找到 **Groupe Ndoye Africa Holding**。链接位于每个页面底部和[联系我们](/contact)页面。只需在各平台搜索我们的名称即可。"
+      }
+    },
+    {
+      "code": "formulaires",
+      "category": "plateforme",
+      "keywords": "formulaire, envoyer un message, envoyer ma demande, comment vous ecrire, message, formulaire whatsapp, ma demande est partie, form, send a message, formulario, enviar, formular, nachricht senden, 表格, 发送信息",
+      "question": {
+        "fr": "Comment fonctionnent les formulaires du site ?",
+        "en": "How do the site forms work?",
+        "es": "¿Cómo funcionan los formularios?",
+        "de": "Wie funktionieren die Formulare?",
+        "zh": "网站表格如何使用？"
+      },
+      "answer": {
+        "fr": "Chaque formulaire (service, réservation, investissement, collaboration, contact) prépare votre message et l'ouvre directement dans **WhatsApp**, adressé au groupe. Il vous suffit d'appuyer sur **Envoyer** dans WhatsApp : un conseiller vous répond rapidement.",
+        "en": "Each form (service, booking, investment, collaboration, contact) prepares your message and opens it directly in **WhatsApp**, addressed to the group. Just press **Send** in WhatsApp and an advisor will reply quickly.",
+        "es": "Cada formulario (servicio, reserva, inversión, colaboración, contacto) prepara su mensaje y lo abre directamente en **WhatsApp**, dirigido al grupo. Solo tiene que pulsar **Enviar** en WhatsApp: un asesor le responderá rápidamente.",
+        "de": "Jedes Formular (Leistung, Reservierung, Investition, Zusammenarbeit, Kontakt) bereitet Ihre Nachricht vor und öffnet sie direkt in **WhatsApp**, adressiert an die Gruppe. Tippen Sie in WhatsApp einfach auf **Senden** – ein Berater antwortet Ihnen schnell.",
+        "zh": "每个表格（服务、预订、投资、合作、联系）都会为您准备好信息，并直接在 **WhatsApp** 中打开，发送给集团。您只需在 WhatsApp 中点击**发送**，顾问会尽快回复。"
+      }
+    },
+    {
+      "code": "cube-3d",
+      "category": "plateforme",
+      "keywords": "cube, 3d, villa en 3d, faire tourner, tourner la villa, visite virtuelle, terrain bati exterieur interieur, explorer la residence, 3d villa, virtual tour, rotate, recorrido virtual, girar, virtueller rundgang, drehen, 三维, 3d别墅, 虚拟参观",
+      "question": {
+        "fr": "Comment voir une villa en 3D ?",
+        "en": "How can I see a villa in 3D?",
+        "es": "¿Cómo ver una villa en 3D?",
+        "de": "Wie sehe ich eine Villa in 3D?",
+        "zh": "如何查看 3D 别墅？"
+      },
+      "answer": {
+        "fr": "Sur l'[Accueil](/), la section **300 villas haut standing** affiche un cube 3D : faites-le glisser du doigt ou à la souris pour faire tourner la villa. Choisissez le modèle (F3, F4 PP, F4 Duplex, F5), puis la vue : **Terrain, Bâti, Extérieur ou Intérieur**.",
+        "en": "On the [Home](/) page, the **300 high-end villas** section shows a 3D cube: drag it with your finger or mouse to rotate the villa. Choose the model (F3, F4 PP, F4 Duplex, F5), then the view: **Plot, Building, Exterior or Interior**.",
+        "es": "En el [Inicio](/), la sección **300 villas de alto standing** muestra un cubo 3D: arrástrelo con el dedo o el ratón para girar la villa. Elija el modelo (F3, F4 PP, F4 Dúplex, F5) y luego la vista: **Terreno, Construido, Exterior o Interior**.",
+        "de": "Auf der [Startseite](/) zeigt der Bereich **300 hochwertige Villen** einen 3D-Würfel: Ziehen Sie ihn mit dem Finger oder der Maus, um die Villa zu drehen. Wählen Sie das Modell (F3, F4 PP, F4 Duplex, F5) und dann die Ansicht: **Grundstück, Bau, Außen oder Innen**.",
+        "zh": "在[首页](/)的**300 栋高端别墅**部分有一个 3D 立方体：用手指或鼠标拖动即可旋转别墅。先选择户型（F3、F4 PP、F4 Duplex、F5），再选择视图：**地块、建筑、外观或室内**。"
+      }
+    },
+    {
+      "code": "partager",
+      "category": "plateforme",
+      "keywords": "partager le site, qr code, code qr, scanner, recommander, envoyer le lien, lien du site, adresse du site, site web, share, website link, compartir, enlace, teilen, link, 分享, 二维码, 网址",
+      "question": {
+        "fr": "Comment partager la plateforme ?",
+        "en": "How can I share the platform?",
+        "es": "¿Cómo compartir la plataforma?",
+        "de": "Wie teile ich die Plattform?",
+        "zh": "如何分享平台？"
+      },
+      "answer": {
+        "fr": "L'adresse est **www.groupendoyeafrica.com**. Vous pouvez la partager avec le bouton **Partager le site** en bas de chaque page, ou faire scanner le **code QR** de la page [À propos](/a-propos).",
+        "en": "The address is **www.groupendoyeafrica.com**. Share it with the **Share the site** button at the bottom of every page, or let someone scan the **QR code** on the [About](/a-propos) page.",
+        "es": "La dirección es **www.groupendoyeafrica.com**. Puede compartirla con el botón **Compartir el sitio** al pie de cada página, o hacer escanear el **código QR** de la página [Acerca de](/a-propos).",
+        "de": "Die Adresse lautet **www.groupendoyeafrica.com**. Teilen Sie sie über die Schaltfläche **Website teilen** unten auf jeder Seite oder lassen Sie den **QR-Code** auf der Seite [Über uns](/a-propos) scannen.",
+        "zh": "网址是 **www.groupendoyeafrica.com**。您可以使用每个页面底部的**分享网站**按钮，或让对方扫描[关于我们](/a-propos)页面上的**二维码**。"
+      }
+    },
+    {
+      "code": "trouver-google",
+      "category": "plateforme",
+      "keywords": "google, google maps, trouver sur google, rechercher, itineraire, localisation corrigee, gps, comment vous trouver, find you on google, directions, buscar en google, como llegar, wegbeschreibung, 谷歌, 地图, 导航, 路线",
+      "question": {
+        "fr": "Comment vous trouver sur Google Maps ?",
+        "en": "How do I find you on Google Maps?",
+        "es": "¿Cómo encontrarles en Google Maps?",
+        "de": "Wie finde ich Sie auf Google Maps?",
+        "zh": "如何在谷歌地图上找到你们？"
+      },
+      "answer": {
+        "fr": "Tapez simplement **GROUPE NDOYE AFRICA HOLDING** sur Google ou Google Maps. Notre localisation a été corrigée : l'itinéraire vous conduit exactement devant notre bureau aux Almadies. Lien direct : [ouvrir dans Google Maps]({{maps}}).",
+        "en": "Simply type **GROUPE NDOYE AFRICA HOLDING** on Google or Google Maps. Our location has been corrected: the route takes you right to our office in Almadies. Direct link: [open in Google Maps]({{maps}}).",
+        "es": "Escriba simplemente **GROUPE NDOYE AFRICA HOLDING** en Google o Google Maps. Nuestra ubicación ha sido corregida: el itinerario le lleva exactamente frente a nuestra oficina en Almadies. Enlace directo: [abrir en Google Maps]({{maps}}).",
+        "de": "Geben Sie einfach **GROUPE NDOYE AFRICA HOLDING** bei Google oder Google Maps ein. Unser Standort wurde korrigiert: Die Route führt Sie direkt vor unser Büro in Almadies. Direkter Link: [in Google Maps öffnen]({{maps}}).",
+        "zh": "只需在谷歌或谷歌地图中输入 **GROUPE NDOYE AFRICA HOLDING**。我们的位置已更正，导航会直接带您到 Almadies 的办公室门口。直接链接：[在谷歌地图中打开]({{maps}})。"
+      }
+    },
+    {
+      "code": "residence",
+      "category": "residence",
+      "keywords": "residence moderne, la residence, la cite, cite, programme immobilier, projet phare, 300 villas, trois cents villas, lotissement, modern residence, housing project, residencia moderna, moderne residenz, 现代住宅, 住宅项目, 300栋",
+      "question": {
+        "fr": "Qu'est-ce que la Résidence Moderne ?",
+        "en": "What is the Modern Residence?",
+        "es": "¿Qué es la Residencia Moderna?",
+        "de": "Was ist die Moderne Residenz?",
+        "zh": "现代住宅是什么？"
+      },
+      "answer": {
+        "fr": "La **Résidence Moderne** est le projet phare du groupe : **300 villas haut standing** dans la **Région de Thiès, au Sénégal**, sur des parcelles de **225 m²**. La cité comprend un complexe sportif, une aire de jeux pour enfants, une mosquée, un centre commercial et un district sanitaire. Découvrez-la sur la page [Projets](/projets).",
+        "en": "The **Modern Residence** is the group's flagship project: **300 high-end villas** in the **Thiès Region, Senegal**, on **225 m²** plots. The estate includes a sports complex, a children's play area, a mosque, a shopping centre and a health district. Discover it on the [Projects](/projets) page.",
+        "es": "La **Residencia Moderna** es el proyecto estrella del grupo: **300 villas de alto standing** en la **Región de Thiès, Senegal**, en parcelas de **225 m²**. La ciudad incluye un complejo deportivo, una zona de juegos infantil, una mezquita, un centro comercial y un distrito sanitario. Descúbrala en la página [Proyectos](/projets).",
+        "de": "Die **Moderne Residenz** ist das Vorzeigeprojekt der Gruppe: **300 hochwertige Villen** in der **Region Thiès, Senegal**, auf Grundstücken von **225 m²**. Die Siedlung umfasst einen Sportkomplex, einen Kinderspielplatz, eine Moschee, ein Einkaufszentrum und einen Gesundheitsbezirk. Entdecken Sie sie auf der Seite [Projekte](/projets).",
+        "zh": "**现代住宅**是集团的旗舰项目：位于**塞内加尔捷斯大区**的 **300 栋高端别墅**，每块地 **225 m²**。社区配有体育中心、儿童游乐区、清真寺、购物中心和医疗区。请在[项目](/projets)页面了解详情。"
+      }
+    },
+    {
+      "code": "localisation-residence",
+      "category": "residence",
+      "keywords": "ou se trouve la residence, ou est la residence, emplacement residence, situation residence, thies, region de thies, localisation du projet, where is the residence, location of the project, donde esta la residencia, wo liegt die residenz, 住宅在哪里, 捷斯",
+      "question": {
+        "fr": "Où se trouve la Résidence Moderne ?",
+        "en": "Where is the Modern Residence?",
+        "es": "¿Dónde está la Residencia Moderna?",
+        "de": "Wo liegt die Moderne Residenz?",
+        "zh": "现代住宅在哪里？"
+      },
+      "answer": {
+        "fr": "La Résidence Moderne se situe dans la **Région de Thiès, au Sénégal**. Pour organiser une visite du site, écrivez-nous sur [WhatsApp]({{wa}}) ou appelez le fixe **{{fixe}}**. Nos bureaux, eux, sont aux **Almadies, à Dakar**.",
+        "en": "The Modern Residence is located in the **Thiès Region, Senegal**. To arrange a site visit, write to us on [WhatsApp]({{wa}}) or call our landline **{{fixe}}**. Our offices are in **Almadies, Dakar**.",
+        "es": "La Residencia Moderna se encuentra en la **Región de Thiès, Senegal**. Para organizar una visita, escríbanos por [WhatsApp]({{wa}}) o llame al fijo **{{fixe}}**. Nuestras oficinas están en **Almadies, Dakar**.",
+        "de": "Die Moderne Residenz liegt in der **Region Thiès, Senegal**. Für eine Besichtigung schreiben Sie uns auf [WhatsApp]({{wa}}) oder rufen Sie unser Festnetz **{{fixe}}** an. Unser Büro befindet sich in **Almadies, Dakar**.",
+        "zh": "现代住宅位于**塞内加尔捷斯大区**。如需安排实地参观，请通过 [WhatsApp]({{wa}}) 联系我们或拨打座机 **{{fixe}}**。我们的办公室位于**达喀尔 Almadies**。"
+      }
+    },
+    {
+      "code": "villas",
+      "category": "residence",
+      "keywords": "villas, types de villas, modeles, quelles villas, les villas, f3 f4 f5, typologie, maisons, villa types, models, houses, tipos de villas, modelos, villentypen, modelle, 别墅类型, 户型",
+      "question": {
+        "fr": "Quels types de villas proposez-vous ?",
+        "en": "What types of villas do you offer?",
+        "es": "¿Qué tipos de villas ofrecen?",
+        "de": "Welche Villentypen bieten Sie an?",
+        "zh": "你们有哪些别墅户型？"
+      },
+      "answer": {
+        "fr": "La Résidence Moderne propose 4 modèles, tous sur une parcelle de 225 m² :\n{{villas}}\nComparez-les en 3D sur l'[Accueil](/) ou réservez sur la page [Projets](/projets).",
+        "en": "The Modern Residence offers 4 models, all on a 225 m² plot:\n{{villas}}\nCompare them in 3D on the [Home](/) page or book on the [Projects](/projets) page.",
+        "es": "La Residencia Moderna ofrece 4 modelos, todos en una parcela de 225 m²:\n{{villas}}\nCompárelos en 3D en el [Inicio](/) o reserve en la página [Proyectos](/projets).",
+        "de": "Die Moderne Residenz bietet 4 Modelle, alle auf einem 225-m²-Grundstück:\n{{villas}}\nVergleichen Sie sie in 3D auf der [Startseite](/) oder reservieren Sie auf der Seite [Projekte](/projets).",
+        "zh": "现代住宅提供 4 种户型，均位于 225 m² 地块上：\n{{villas}}\n可在[首页](/)以 3D 方式比较，或在[项目](/projets)页面预订。"
+      }
+    },
+    {
+      "code": "villa-f3",
+      "category": "residence",
+      "keywords": "f3, villa f3, economique, villa economique, petite villa, economy, economy villa, economica, villa economica, wirtschaftlich, 经济型",
+      "question": {
+        "fr": "Parlez-moi de la villa F3",
+        "en": "Tell me about the F3 villa",
+        "es": "Hábleme de la villa F3",
+        "de": "Erzählen Sie mir von der Villa F3",
+        "zh": "介绍一下 F3 别墅"
+      },
+      "answer": {
+        "fr": "{{villa:f3}}",
+        "en": "{{villa:f3}}",
+        "es": "{{villa:f3}}",
+        "de": "{{villa:f3}}",
+        "zh": "{{villa:f3}}"
+      }
+    },
+    {
+      "code": "villa-f4pp",
+      "category": "residence",
+      "keywords": "f4, f4 pp, f4 plein pied, plein pied, plain pied, moyen standing, sans etage, single storey, single story, mid range, una planta, planta baja, einstockig, erdgeschoss, 平层, 中档",
+      "question": {
+        "fr": "Parlez-moi de la villa F4 plein pied",
+        "en": "Tell me about the F4 single-storey villa",
+        "es": "Hábleme de la villa F4 de una planta",
+        "de": "Erzählen Sie mir von der einstöckigen Villa F4",
+        "zh": "介绍一下 F4 平层别墅"
+      },
+      "answer": {
+        "fr": "{{villa:f4pp}}",
+        "en": "{{villa:f4pp}}",
+        "es": "{{villa:f4pp}}",
+        "de": "{{villa:f4pp}}",
+        "zh": "{{villa:f4pp}}"
+      }
+    },
+    {
+      "code": "villa-f4duplex",
+      "category": "residence",
+      "keywords": "duplex, f4 duplex, villa duplex, deux niveaux, etage, haut standing, two storey, two levels, high end, duplex villa, dos plantas, zweistockig, 复式, 两层",
+      "question": {
+        "fr": "Parlez-moi de la villa F4 Duplex",
+        "en": "Tell me about the F4 Duplex villa",
+        "es": "Hábleme de la villa F4 Dúplex",
+        "de": "Erzählen Sie mir von der Villa F4 Duplex",
+        "zh": "介绍一下 F4 复式别墅"
+      },
+      "answer": {
+        "fr": "{{villa:f4duplex}}",
+        "en": "{{villa:f4duplex}}",
+        "es": "{{villa:f4duplex}}",
+        "de": "{{villa:f4duplex}}",
+        "zh": "{{villa:f4duplex}}"
+      }
+    },
+    {
+      "code": "villa-f5",
+      "category": "residence",
+      "keywords": "f5, villa f5, tres haut standing, premium, luxe, la plus grande, grande villa, master room, calacatta, marbre, largest villa, luxury, lujo, mas grande, luxus, grosste, 豪华, 最大",
+      "question": {
+        "fr": "Parlez-moi de la villa F5",
+        "en": "Tell me about the F5 villa",
+        "es": "Hábleme de la villa F5",
+        "de": "Erzählen Sie mir von der Villa F5",
+        "zh": "介绍一下 F5 别墅"
+      },
+      "answer": {
+        "fr": "{{villa:f5}}",
+        "en": "{{villa:f5}}",
+        "es": "{{villa:f5}}",
+        "de": "{{villa:f5}}",
+        "zh": "{{villa:f5}}"
+      }
+    },
+    {
+      "code": "choisir-villa",
+      "category": "residence",
+      "keywords": "quelle villa choisir, laquelle choisir, conseil villa, difference entre les villas, comparer, comparaison, pour une famille, nombre de chambres, combien de chambres, which villa, compare, difference, bedrooms, cual elegir, comparar, habitaciones, welche villa, vergleichen, schlafzimmer, 选哪个, 比较, 卧室",
+      "question": {
+        "fr": "Quelle villa choisir ?",
+        "en": "Which villa should I choose?",
+        "es": "¿Qué villa elegir?",
+        "de": "Welche Villa soll ich wählen?",
+        "zh": "应该选哪种别墅？"
+      },
+      "answer": {
+        "fr": "Tout dépend de votre famille et de votre budget :\n- **F3 Économique** (83 m² bâtis) : idéale pour une famille de 3 à 4 personnes.\n- **F4 Plein Pied** (106 m²) : plus d'espace, tout de plain-pied.\n- **F4 Duplex** (232 m²) : deux niveaux, grand salon et terrasse.\n- **F5** (340 m²) : le très haut standing.\nUn conseiller vous aide à choisir sur [WhatsApp]({{wa}}).",
+        "en": "It depends on your family and your budget:\n- **F3 Economy** (83 m² built): ideal for a family of 3 to 4.\n- **F4 Single-Storey** (106 m²): more space, all on one level.\n- **F4 Duplex** (232 m²): two levels, large living room and terrace.\n- **F5** (340 m²): the premium choice.\nAn advisor can help you choose on [WhatsApp]({{wa}}).",
+        "es": "Todo depende de su familia y su presupuesto:\n- **F3 Económica** (83 m² construidos): ideal para una familia de 3 a 4 personas.\n- **F4 de una planta** (106 m²): más espacio, todo en un nivel.\n- **F4 Dúplex** (232 m²): dos plantas, gran salón y terraza.\n- **F5** (340 m²): el muy alto standing.\nUn asesor le ayuda a elegir por [WhatsApp]({{wa}}).",
+        "de": "Das hängt von Ihrer Familie und Ihrem Budget ab:\n- **F3 Economy** (83 m² Wohnfläche): ideal für eine Familie mit 3–4 Personen.\n- **F4 einstöckig** (106 m²): mehr Platz, alles auf einer Ebene.\n- **F4 Duplex** (232 m²): zwei Ebenen, großes Wohnzimmer und Terrasse.\n- **F5** (340 m²): die Premium-Wahl.\nEin Berater hilft Ihnen bei der Wahl auf [WhatsApp]({{wa}}).",
+        "zh": "这取决于您的家庭情况和预算：\n- **F3 经济型**（建筑面积 83 m²）：适合 3–4 口之家。\n- **F4 平层**（106 m²）：空间更大，全部在同一层。\n- **F4 复式**（232 m²）：两层，大客厅和露台。\n- **F5**（340 m²）：顶级高端。\n顾问可在 [WhatsApp]({{wa}}) 上帮您选择。"
+      }
+    },
+    {
+      "code": "commodites",
+      "category": "residence",
+      "keywords": "commodites, commodites de la cite, equipements, equipements de la cite, services de la cite, mosquee, centre commercial, sante, district sanitaire, sport, terrain de foot, complexe sportif, enfants, aire de jeux, ecole, amenities, facilities, mosque, shopping, health, playground, comodidades, mezquita, einrichtungen, moschee, 配套设施, 清真寺, 购物中心",
+      "question": {
+        "fr": "Quels sont les équipements de la cité ?",
+        "en": "What facilities does the estate have?",
+        "es": "¿Qué servicios tiene la ciudad?",
+        "de": "Welche Einrichtungen hat die Siedlung?",
+        "zh": "社区有哪些配套设施？"
+      },
+      "answer": {
+        "fr": "La Résidence Moderne est une cité complète :\n{{commodites}}",
+        "en": "The Modern Residence is a complete community:\n{{commodites}}",
+        "es": "La Residencia Moderna es una ciudad completa:\n{{commodites}}",
+        "de": "Die Moderne Residenz ist eine vollständige Siedlung:\n{{commodites}}",
+        "zh": "现代住宅是一个配套齐全的社区：\n{{commodites}}"
+      }
+    },
+    {
+      "code": "lotissement",
+      "category": "residence",
+      "keywords": "voirie, routes, eclairage, eclairage solaire, assainissement, egout, dechets, recyclage, securite, viabilisation, infrastructures de la cite, roads, lighting, solar, sewage, waste, security, alumbrado, saneamiento, residuos, beleuchtung, abwasser, 道路, 照明, 排污, 安全",
+      "question": {
+        "fr": "Comment est aménagé le lotissement ?",
+        "en": "How is the estate laid out?",
+        "es": "¿Cómo está urbanizada la ciudad?",
+        "de": "Wie ist die Siedlung erschlossen?",
+        "zh": "小区是如何规划的？"
+      },
+      "answer": {
+        "fr": "Le lotissement suit les standards modernes d'urbanisme :\n{{lotissement}}",
+        "en": "The estate follows modern urban planning standards:\n{{lotissement}}",
+        "es": "La urbanización sigue los estándares modernos de urbanismo:\n{{lotissement}}",
+        "de": "Die Siedlung folgt modernen Städtebaustandards:\n{{lotissement}}",
+        "zh": "小区遵循现代城市规划标准：\n{{lotissement}}"
+      }
+    },
+    {
+      "code": "architecture",
+      "category": "residence",
+      "keywords": "architecture, style, design, materiaux, materiau, bois, pierre, marbre, finitions, qualite de construction, tropicale, materials, finishes, building quality, arquitectura, materiales, acabados, architektur, materialien, 建筑风格, 材料, 装修",
+      "question": {
+        "fr": "Quel est le style et la qualité des villas ?",
+        "en": "What is the style and quality of the villas?",
+        "es": "¿Cuál es el estilo y la calidad de las villas?",
+        "de": "Welchen Stil und welche Qualität haben die Villen?",
+        "zh": "别墅的风格和品质如何？"
+      },
+      "answer": {
+        "fr": "Les villas suivent une **architecture tropicale contemporaine** qui allie esthétique, confort et durabilité, avec un espace de vie ouvert et lumineux. Elles sont construites avec des **matériaux nobles** : bois massif, pierre naturelle et **marbre Calacatta** pour les villas F5.",
+        "en": "The villas follow a **contemporary tropical architecture** combining aesthetics, comfort and durability, with an open, bright living space. They are built with **premium materials**: solid wood, natural stone and **Calacatta marble** for the F5 villas.",
+        "es": "Las villas siguen una **arquitectura tropical contemporánea** que combina estética, confort y durabilidad, con un espacio de vida abierto y luminoso. Se construyen con **materiales nobles**: madera maciza, piedra natural y **mármol Calacatta** en las villas F5.",
+        "de": "Die Villen folgen einer **zeitgenössischen tropischen Architektur**, die Ästhetik, Komfort und Langlebigkeit verbindet, mit offenem, hellem Wohnraum. Sie werden mit **edlen Materialien** gebaut: Massivholz, Naturstein und **Calacatta-Marmor** bei den F5-Villen.",
+        "zh": "别墅采用**当代热带建筑风格**，兼顾美观、舒适与耐久，居住空间开放明亮。使用**高档材料**建造：实木、天然石材，F5 别墅还采用**卡拉卡塔大理石**。"
+      }
+    },
+    {
+      "code": "reserver",
+      "category": "residence",
+      "keywords": "reserver, reservation, je veux reserver, reserver une villa, acheter une villa, acquerir, commander, souscrire, comment acheter, book, booking, reserve, buy a villa, purchase, reservar, comprar una villa, reservieren, kaufen, 预订, 购买, 买别墅",
+      "question": {
+        "fr": "Comment réserver une villa ?",
+        "en": "How do I book a villa?",
+        "es": "¿Cómo reservar una villa?",
+        "de": "Wie reserviere ich eine Villa?",
+        "zh": "如何预订别墅？"
+      },
+      "answer": {
+        "fr": "Pour réserver :\n- allez sur la page [Projets](/projets), section **Votre villa vous attend** ;\n- choisissez votre modèle et remplissez le **formulaire de réservation** ;\n- le message s'ouvre dans WhatsApp : envoyez-le, un conseiller vous recontacte.\nVous pouvez aussi appeler le fixe **{{fixe}}**.",
+        "en": "To book:\n- go to the [Projects](/projets) page, **Your villa awaits** section;\n- choose your model and fill in the **booking form**;\n- the message opens in WhatsApp: send it and an advisor will get back to you.\nYou can also call our landline **{{fixe}}**.",
+        "es": "Para reservar:\n- vaya a la página [Proyectos](/projets), sección **Su villa le espera**;\n- elija su modelo y rellene el **formulario de reserva**;\n- el mensaje se abre en WhatsApp: envíelo y un asesor le contactará.\nTambién puede llamar al fijo **{{fixe}}**.",
+        "de": "So reservieren Sie:\n- öffnen Sie die Seite [Projekte](/projets), Abschnitt **Ihre Villa wartet auf Sie**;\n- wählen Sie Ihr Modell und füllen Sie das **Reservierungsformular** aus;\n- die Nachricht öffnet sich in WhatsApp: senden Sie sie, ein Berater meldet sich.\nSie können auch unser Festnetz **{{fixe}}** anrufen.",
+        "zh": "预订步骤：\n- 进入[项目](/projets)页面的**您的别墅在等您**部分；\n- 选择户型并填写**预订表格**；\n- 信息会在 WhatsApp 中打开，发送后顾问会联系您。\n您也可以拨打座机 **{{fixe}}**。"
+      }
+    },
+    {
+      "code": "prix",
+      "category": "residence",
+      "keywords": "prix, tarif, tarifs, combien, cout, coute, combien coute, budget, montant de la villa, cher, price, cost, how much, precio, cuanto cuesta, coste, preis, kosten, wie viel, 价格, 多少钱, 费用",
+      "question": {
+        "fr": "Quel est le prix des villas ?",
+        "en": "What is the price of the villas?",
+        "es": "¿Cuál es el precio de las villas?",
+        "de": "Was kosten die Villen?",
+        "zh": "别墅价格是多少？"
+      },
+      "answer": {
+        "fr": "Les prix dépendent du modèle et des conditions du moment : ils ne sont pas affichés sur le site. Pour recevoir une proposition à jour, écrivez-nous sur [WhatsApp]({{wa}}) ou appelez le **{{fixe}}** ; précisez le modèle qui vous intéresse (F3, F4, F4 Duplex ou F5).",
+        "en": "Prices depend on the model and current conditions, so they are not shown on the site. For an up-to-date offer, write to us on [WhatsApp]({{wa}}) or call **{{fixe}}**, mentioning the model you are interested in (F3, F4, F4 Duplex or F5).",
+        "es": "Los precios dependen del modelo y de las condiciones del momento: no se muestran en el sitio. Para recibir una propuesta actualizada, escríbanos por [WhatsApp]({{wa}}) o llame al **{{fixe}}**, indicando el modelo que le interesa (F3, F4, F4 Dúplex o F5).",
+        "de": "Die Preise hängen vom Modell und den aktuellen Bedingungen ab und stehen daher nicht auf der Website. Für ein aktuelles Angebot schreiben Sie uns auf [WhatsApp]({{wa}}) oder rufen Sie **{{fixe}}** an und nennen Sie das gewünschte Modell (F3, F4, F4 Duplex oder F5).",
+        "zh": "价格取决于户型和当前条件，因此网站上未公布。如需获取最新报价，请通过 [WhatsApp]({{wa}}) 联系我们或拨打 **{{fixe}}**，并注明您感兴趣的户型（F3、F4、F4 复式或 F5）。"
+      }
+    },
+    {
+      "code": "paiement",
+      "category": "residence",
+      "keywords": "paiement, payer, modalites de paiement, facilites, echelonne, mensualites, apport, acompte, versement, payment, installments, down payment, pago, cuotas, zahlung, raten, anzahlung, 付款, 分期, 首付",
+      "question": {
+        "fr": "Quelles sont les modalités de paiement ?",
+        "en": "What are the payment terms?",
+        "es": "¿Cuáles son las condiciones de pago?",
+        "de": "Welche Zahlungsbedingungen gibt es?",
+        "zh": "付款方式有哪些？"
+      },
+      "answer": {
+        "fr": "Les modalités de paiement (acompte, échéancier, financement) sont étudiées au cas par cas avec un conseiller. Contactez-nous sur [WhatsApp]({{wa}}) ou au **{{fixe}}** pour connaître les conditions actuelles.",
+        "en": "Payment terms (deposit, schedule, financing) are discussed case by case with an advisor. Contact us on [WhatsApp]({{wa}}) or at **{{fixe}}** for the current conditions.",
+        "es": "Las condiciones de pago (anticipo, calendario, financiación) se estudian caso por caso con un asesor. Contáctenos por [WhatsApp]({{wa}}) o al **{{fixe}}** para conocer las condiciones actuales.",
+        "de": "Die Zahlungsbedingungen (Anzahlung, Zahlungsplan, Finanzierung) werden individuell mit einem Berater besprochen. Kontaktieren Sie uns auf [WhatsApp]({{wa}}) oder unter **{{fixe}}** für die aktuellen Bedingungen.",
+        "zh": "付款方式（定金、分期计划、融资）由顾问根据具体情况商定。请通过 [WhatsApp]({{wa}}) 或拨打 **{{fixe}}** 了解当前条件。"
+      }
+    },
+    {
+      "code": "visite",
+      "category": "residence",
+      "keywords": "visiter, visite, rendez vous, rdv, voir sur place, venir voir, visiter le chantier, visit, appointment, site visit, visitar, cita, besichtigen, termin, 参观, 预约, 看房",
+      "question": {
+        "fr": "Puis-je visiter ?",
+        "en": "Can I visit?",
+        "es": "¿Puedo visitar?",
+        "de": "Kann ich besichtigen?",
+        "zh": "可以参观吗？"
+      },
+      "answer": {
+        "fr": "Oui. Prenez rendez-vous sur [WhatsApp]({{wa}}) ou au **{{fixe}}** : un conseiller vous reçoit à nos bureaux des **Almadies** et organise la visite de la Résidence Moderne. En attendant, voyez la [Galerie](/galerie) et les [Vidéos](/videos).",
+        "en": "Yes. Book an appointment on [WhatsApp]({{wa}}) or at **{{fixe}}**: an advisor will welcome you at our **Almadies** offices and arrange a visit of the Modern Residence. Meanwhile, see the [Gallery](/galerie) and [Videos](/videos).",
+        "es": "Sí. Pida cita por [WhatsApp]({{wa}}) o al **{{fixe}}**: un asesor le recibe en nuestras oficinas de **Almadies** y organiza la visita de la Residencia Moderna. Mientras tanto, vea la [Galería](/galerie) y los [Vídeos](/videos).",
+        "de": "Ja. Vereinbaren Sie einen Termin über [WhatsApp]({{wa}}) oder unter **{{fixe}}**: Ein Berater empfängt Sie in unserem Büro in **Almadies** und organisiert die Besichtigung der Modernen Residenz. Bis dahin: [Galerie](/galerie) und [Videos](/videos).",
+        "zh": "可以。请通过 [WhatsApp]({{wa}}) 或拨打 **{{fixe}}** 预约：顾问会在 **Almadies** 办公室接待您并安排参观现代住宅。在此之前，可以先看看[图库](/galerie)和[视频](/videos)。"
+      }
+    },
+    {
+      "code": "services",
+      "category": "services",
+      "keywords": "services, vos services, metiers, activites, que faites vous, domaines, prestations, what do you do, business lines, servicios, actividades, leistungen, tatigkeiten, 服务, 业务",
+      "question": {
+        "fr": "Quels sont vos services ?",
+        "en": "What are your services?",
+        "es": "¿Cuáles son sus servicios?",
+        "de": "Was sind Ihre Leistungen?",
+        "zh": "你们提供哪些服务？"
+      },
+      "answer": {
+        "fr": "Le groupe propose **6 métiers** :\n{{services}}\nDétails et formulaire de demande sur la page [Services](/services).",
+        "en": "The group offers **6 business lines**:\n{{services}}\nDetails and request form on the [Services](/services) page.",
+        "es": "El grupo ofrece **6 actividades**:\n{{services}}\nDetalles y formulario de solicitud en la página [Servicios](/services).",
+        "de": "Die Gruppe bietet **6 Geschäftsbereiche**:\n{{services}}\nDetails und Anfrageformular auf der Seite [Leistungen](/services).",
+        "zh": "集团提供 **6 大业务**：\n{{services}}\n详情及申请表请见[服务](/services)页面。"
+      }
+    },
+    {
+      "code": "gestion-immobiliere",
+      "category": "services",
+      "keywords": "gestion immobiliere, gerer mon bien, gerance, administrer, valoriser mon bien, gestion locative, property management, manage my property, gestion inmobiliaria, administrar, immobilienverwaltung, verwalten, 物业管理, 房产管理",
+      "question": {
+        "fr": "Pouvez-vous gérer mon bien immobilier ?",
+        "en": "Can you manage my property?",
+        "es": "¿Pueden gestionar mi inmueble?",
+        "de": "Können Sie meine Immobilie verwalten?",
+        "zh": "你们能管理我的房产吗？"
+      },
+      "answer": {
+        "fr": "Oui, c'est notre service de **Gestion immobilière** : administration et valorisation de vos biens, avec une expertise locale et internationale. Décrivez votre bien dans le formulaire de la page [Services](/services) ou sur [WhatsApp]({{wa}}).",
+        "en": "Yes, that is our **Property management** service: administration and enhancement of your assets, with local and international expertise. Describe your property in the form on the [Services](/services) page or on [WhatsApp]({{wa}}).",
+        "es": "Sí, es nuestro servicio de **Gestión inmobiliaria**: administración y valorización de sus bienes, con experiencia local e internacional. Describa su inmueble en el formulario de la página [Servicios](/services) o por [WhatsApp]({{wa}}).",
+        "de": "Ja, das ist unsere **Immobilienverwaltung**: Verwaltung und Wertsteigerung Ihrer Objekte mit lokaler und internationaler Expertise. Beschreiben Sie Ihre Immobilie im Formular auf der Seite [Leistungen](/services) oder auf [WhatsApp]({{wa}}).",
+        "zh": "可以，这是我们的**物业管理**服务：凭借本地和国际经验管理并提升您的资产价值。请在[服务](/services)页面的表格或通过 [WhatsApp]({{wa}}) 描述您的房产。"
+      }
+    },
+    {
+      "code": "service-projets",
+      "category": "services",
+      "keywords": "developpement de projets, monter un projet, j ai un projet, etude de faisabilite, structuration financiere, montage financier, financer un projet, infrastructure publique, route, pont, agriculture, energie renouvelable, solaire, project development, feasibility, financial structuring, desarrollo de proyectos, estructuracion, projektentwicklung, finanzstrukturierung, 项目开发, 可行性, 融资结构",
+      "question": {
+        "fr": "J'ai un projet : pouvez-vous m'accompagner ?",
+        "en": "I have a project: can you support me?",
+        "es": "Tengo un proyecto: ¿pueden acompañarme?",
+        "de": "Ich habe ein Projekt: Können Sie mich begleiten?",
+        "zh": "我有一个项目，你们能提供支持吗？"
+      },
+      "answer": {
+        "fr": "Oui. Le groupe accompagne les projets **de la conception à la livraison**, en 4 étapes :\n- **Analyse** : faisabilité, risques et opportunités\n- **Structuration** : montage financier et technique\n- **Partenariat** : mise en relation avec nos partenaires techniques et financiers\n- **Réalisation** : suivi rigoureux et livraison\nDécrivez votre projet sur la page [Services](/services).",
+        "en": "Yes. The group supports projects **from design to delivery**, in 4 steps:\n- **Analysis**: feasibility, risks and opportunities\n- **Structuring**: financial and technical set-up\n- **Partnership**: connection with our technical and financial partners\n- **Delivery**: rigorous monitoring and handover\nDescribe your project on the [Services](/services) page.",
+        "es": "Sí. El grupo acompaña los proyectos **del diseño a la entrega**, en 4 etapas:\n- **Análisis**: viabilidad, riesgos y oportunidades\n- **Estructuración**: montaje financiero y técnico\n- **Asociación**: conexión con nuestros socios técnicos y financieros\n- **Realización**: seguimiento riguroso y entrega\nDescriba su proyecto en la página [Servicios](/services).",
+        "de": "Ja. Die Gruppe begleitet Projekte **von der Planung bis zur Übergabe**, in 4 Schritten:\n- **Analyse**: Machbarkeit, Risiken und Chancen\n- **Strukturierung**: finanzielle und technische Aufstellung\n- **Partnerschaft**: Verbindung mit unseren technischen und finanziellen Partnern\n- **Umsetzung**: strenge Überwachung und Übergabe\nBeschreiben Sie Ihr Projekt auf der Seite [Leistungen](/services).",
+        "zh": "可以。集团**从设计到交付**全程支持项目，分 4 个步骤：\n- **分析**：可行性、风险与机遇\n- **结构设计**：财务与技术方案\n- **合作**：对接我们的技术和金融合作伙伴\n- **实施**：严格监督并按期交付\n请在[服务](/services)页面描述您的项目。"
+      }
+    },
+    {
+      "code": "investir",
+      "category": "investissement",
+      "keywords": "investir, investissement, investisseur, placer mon argent, opportunites, rentabilite, espace investisseurs, devenir investisseur, invest, investment, investor, opportunities, invertir, inversion, inversor, investieren, investition, investor, 投资, 投资者, 机会",
+      "question": {
+        "fr": "Comment investir avec le groupe ?",
+        "en": "How can I invest with the group?",
+        "es": "¿Cómo invertir con el grupo?",
+        "de": "Wie investiere ich mit der Gruppe?",
+        "zh": "如何与集团合作投资？"
+      },
+      "answer": {
+        "fr": "Rendez-vous dans l'[Espace Investisseurs](/investisseurs) :\n- consultez les **fourchettes d'investissement** par type de projet ;\n- remplissez le **formulaire** : pays, montant envisagé, secteur d'intérêt ;\n- votre demande part sur WhatsApp et un conseiller vous recontacte.\nCapacités actuelles :\n{{capacite}}",
+        "en": "Go to the [Investors area](/investisseurs):\n- check the **investment ranges** by project type;\n- fill in the **form**: country, intended amount, sector of interest;\n- your request goes to WhatsApp and an advisor gets back to you.\nCurrent capacities:\n{{capacite}}",
+        "es": "Vaya al [Espacio Inversores](/investisseurs):\n- consulte los **rangos de inversión** por tipo de proyecto;\n- rellene el **formulario**: país, importe previsto, sector de interés;\n- su solicitud se envía por WhatsApp y un asesor le contacta.\nCapacidades actuales:\n{{capacite}}",
+        "de": "Besuchen Sie den [Investorenbereich](/investisseurs):\n- sehen Sie die **Investitionsspannen** nach Projektart;\n- füllen Sie das **Formular** aus: Land, geplanter Betrag, Interessensektor;\n- Ihre Anfrage geht per WhatsApp raus und ein Berater meldet sich.\nAktuelle Kapazitäten:\n{{capacite}}",
+        "zh": "请前往[投资者专区](/investisseurs)：\n- 查看按项目类型划分的**投资区间**；\n- 填写**表格**：国家、拟投资金额、感兴趣的领域；\n- 申请将通过 WhatsApp 发送，顾问会与您联系。\n当前投资能力：\n{{capacite}}"
+      }
+    },
+    {
+      "code": "secteurs-invest",
+      "category": "investissement",
+      "keywords": "secteurs, quels secteurs, dans quoi investir, secteur minier, mines, port maritime, industrie, agriculture investissement, energie investissement, sectors, which sectors, mining, port, industry, sectores, mineria, sektoren, bergbau, 行业, 领域, 矿业",
+      "question": {
+        "fr": "Dans quels secteurs peut-on investir ?",
+        "en": "Which sectors can I invest in?",
+        "es": "¿En qué sectores se puede invertir?",
+        "de": "In welche Sektoren kann man investieren?",
+        "zh": "可以投资哪些领域？"
+      },
+      "answer": {
+        "fr": "Le formulaire de l'[Espace Investisseurs](/investisseurs) couvre : **immobilier, infrastructure, agriculture, énergie renouvelable, port maritime, secteur minier et industrie**. Les opérations en cours :\n{{operations}}",
+        "en": "The [Investors area](/investisseurs) form covers: **real estate, infrastructure, agriculture, renewable energy, seaport, mining and industry**. Ongoing operations:\n{{operations}}",
+        "es": "El formulario del [Espacio Inversores](/investisseurs) cubre: **inmobiliaria, infraestructura, agricultura, energía renovable, puerto marítimo, minería e industria**. Operaciones en curso:\n{{operations}}",
+        "de": "Das Formular im [Investorenbereich](/investisseurs) umfasst: **Immobilien, Infrastruktur, Landwirtschaft, erneuerbare Energien, Seehafen, Bergbau und Industrie**. Laufende Vorhaben:\n{{operations}}",
+        "zh": "[投资者专区](/investisseurs)表格涵盖：**房地产、基础设施、农业、可再生能源、海港、矿业和工业**。在建项目：\n{{operations}}"
+      }
+    },
+    {
+      "code": "pourquoi-afrique",
+      "category": "investissement",
+      "keywords": "pourquoi l afrique, pourquoi investir en afrique, potentiel de l afrique, ressources, platine, terres agricoles, ressources solaires, why africa, africa potential, por que africa, warum afrika, 为什么投资非洲, 非洲潜力",
+      "question": {
+        "fr": "Pourquoi investir en Afrique ?",
+        "en": "Why invest in Africa?",
+        "es": "¿Por qué invertir en África?",
+        "de": "Warum in Afrika investieren?",
+        "zh": "为什么投资非洲？"
+      },
+      "answer": {
+        "fr": "L'Afrique est un continent d'opportunités : elle représente **23 % de la surface de la planète**, **24,3 % des terres agricoles mondiales**, **90 % des réserves mondiales de platine** et **30 % des ressources solaires mondiales**. Le groupe vous aide à structurer des projets solides sur ce potentiel. Voir l'[Espace Investisseurs](/investisseurs).",
+        "en": "Africa is a continent of opportunity: it accounts for **23% of the planet's surface**, **24.3% of the world's farmland**, **90% of global platinum reserves** and **30% of global solar resources**. The group helps you structure solid projects on this potential. See the [Investors area](/investisseurs).",
+        "es": "África es un continente de oportunidades: representa el **23 % de la superficie del planeta**, el **24,3 % de las tierras agrícolas mundiales**, el **90 % de las reservas mundiales de platino** y el **30 % de los recursos solares mundiales**. El grupo le ayuda a estructurar proyectos sólidos sobre este potencial. Vea el [Espacio Inversores](/investisseurs).",
+        "de": "Afrika ist ein Kontinent der Chancen: Es umfasst **23 % der Erdoberfläche**, **24,3 % der weltweiten Agrarflächen**, **90 % der weltweiten Platinreserven** und **30 % der weltweiten Solarressourcen**. Die Gruppe hilft Ihnen, solide Projekte auf diesem Potenzial aufzubauen. Siehe [Investorenbereich](/investisseurs).",
+        "zh": "非洲是一个充满机遇的大陆：占**地球面积的 23%**、**全球农业用地的 24.3%**、**全球铂金储量的 90%** 和**全球太阳能资源的 30%**。集团帮助您基于这些潜力构建稳健的项目。请查看[投资者专区](/investisseurs)。"
+      }
+    },
+    {
+      "code": "collaborer",
+      "category": "investissement",
+      "keywords": "collaborer, collaboration, partenariat, devenir partenaire, proposer un partenariat, travailler avec vous, fournisseur, consultant, sous traitant, partnership, become a partner, work with you, supplier, colaborar, asociacion, socio, zusammenarbeit, partnerschaft, lieferant, 合作, 成为合作伙伴, 供应商",
+      "question": {
+        "fr": "Comment collaborer avec le groupe ?",
+        "en": "How can I collaborate with the group?",
+        "es": "¿Cómo colaborar con el grupo?",
+        "de": "Wie arbeite ich mit der Gruppe zusammen?",
+        "zh": "如何与集团合作？"
+      },
+      "answer": {
+        "fr": "La page [Collaboration](/collaboration) vous permet de proposer un partenariat : technique, financier, commercial, consortium de projet, fourniture de matériaux, conseil spécialisé… Indiquez votre domaine d'expertise et décrivez votre proposition : elle part sur WhatsApp et l'équipe vous répond.",
+        "en": "The [Collaboration](/collaboration) page lets you propose a partnership: technical, financial, commercial, project consortium, materials supply, specialised consulting… Give your field of expertise and describe your proposal: it goes to WhatsApp and the team replies.",
+        "es": "La página [Colaboración](/collaboration) le permite proponer una asociación: técnica, financiera, comercial, consorcio de proyecto, suministro de materiales, consultoría especializada… Indique su ámbito de experiencia y describa su propuesta: se envía por WhatsApp y el equipo le responde.",
+        "de": "Auf der Seite [Zusammenarbeit](/collaboration) können Sie eine Partnerschaft vorschlagen: technisch, finanziell, kommerziell, Projektkonsortium, Materiallieferung, Fachberatung… Geben Sie Ihr Fachgebiet an und beschreiben Sie Ihren Vorschlag: Er geht per WhatsApp raus und das Team antwortet.",
+        "zh": "在[合作](/collaboration)页面，您可以提出合作意向：技术、金融、商业、项目联合体、材料供应、专业咨询等。请填写您的专业领域并描述合作建议，信息将通过 WhatsApp 发送，团队会回复您。"
+      }
+    },
+    {
+      "code": "emploi",
+      "category": "investissement",
+      "keywords": "emploi, travail, recrutement, recrutez, embauche, stage, candidature, cv, postuler, job, jobs, hiring, internship, apply, empleo, trabajo, practicas, contratando, contratar, vacantes, stelle, bewerbung, praktikum, 工作, 招聘, 实习, 简历",
+      "question": {
+        "fr": "Recrutez-vous ?",
+        "en": "Are you hiring?",
+        "es": "¿Están contratando?",
+        "de": "Stellen Sie ein?",
+        "zh": "你们在招聘吗？"
+      },
+      "answer": {
+        "fr": "Le site ne publie pas d'offres d'emploi. Pour une candidature spontanée ou un stage, envoyez votre CV et votre demande par e-mail à **{{email}}** ou sur [WhatsApp]({{wa}}).",
+        "en": "The site does not publish job offers. For an unsolicited application or an internship, send your CV and request by email to **{{email}}** or on [WhatsApp]({{wa}}).",
+        "es": "El sitio no publica ofertas de empleo. Para una candidatura espontánea o unas prácticas, envíe su CV y su solicitud por correo a **{{email}}** o por [WhatsApp]({{wa}}).",
+        "de": "Die Website veröffentlicht keine Stellenangebote. Für eine Initiativbewerbung oder ein Praktikum senden Sie Ihren Lebenslauf per E-Mail an **{{email}}** oder über [WhatsApp]({{wa}}).",
+        "zh": "网站不发布招聘信息。如需自荐或申请实习，请将简历和申请发送至 **{{email}}** 或通过 [WhatsApp]({{wa}}) 联系。"
+      }
+    },
+    {
+      "code": "contact",
+      "category": "contact",
+      "keywords": "contact, contacter, vous contacter, joindre, vous joindre, parler a quelqu un, conseiller, coordonnees, contact you, reach you, advisor, contactar, asesor, kontakt, kontaktieren, berater, 联系, 联系方式, 顾问",
+      "question": {
+        "fr": "Comment vous contacter ?",
+        "en": "How can I contact you?",
+        "es": "¿Cómo contactarles?",
+        "de": "Wie erreiche ich Sie?",
+        "zh": "如何联系你们？"
+      },
+      "answer": {
+        "fr": "Notre équipe est à votre disposition **7j/7** :\n- Fixe : **{{fixe}}**\n- WhatsApp : **{{whatsapp}}** — [écrire maintenant]({{wa}})\n- E-mail : **{{email}}**\n- Bureau : {{adresse}}\nVous pouvez aussi utiliser le formulaire de la page [Contact](/contact).",
+        "en": "Our team is available **7 days a week**:\n- Landline: **{{fixe}}**\n- WhatsApp: **{{whatsapp}}** — [write now]({{wa}})\n- Email: **{{email}}**\n- Office: {{adresse}}\nYou can also use the form on the [Contact](/contact) page.",
+        "es": "Nuestro equipo está a su disposición **7 días a la semana**:\n- Fijo: **{{fixe}}**\n- WhatsApp: **{{whatsapp}}** — [escribir ahora]({{wa}})\n- Correo: **{{email}}**\n- Oficina: {{adresse}}\nTambién puede usar el formulario de la página [Contacto](/contact).",
+        "de": "Unser Team ist **7 Tage die Woche** für Sie da:\n- Festnetz: **{{fixe}}**\n- WhatsApp: **{{whatsapp}}** — [jetzt schreiben]({{wa}})\n- E-Mail: **{{email}}**\n- Büro: {{adresse}}\nSie können auch das Formular auf der Seite [Kontakt](/contact) nutzen.",
+        "zh": "我们的团队**每周 7 天**为您服务：\n- 座机：**{{fixe}}**\n- WhatsApp：**{{whatsapp}}** —— [立即发消息]({{wa}})\n- 电子邮件：**{{email}}**\n- 办公室：{{adresse}}\n您也可以使用[联系我们](/contact)页面的表格。"
+      }
+    },
+    {
+      "code": "telephone",
+      "category": "contact",
+      "keywords": "telephone, numero, numero fixe, fixe, appeler, tel, phone, phone number, landline, call, telefono, numero de telefono, llamar, telefon, nummer, festnetz, anrufen, 电话, 号码, 座机",
+      "question": {
+        "fr": "Quel est votre numéro de téléphone ?",
+        "en": "What is your phone number?",
+        "es": "¿Cuál es su número de teléfono?",
+        "de": "Wie lautet Ihre Telefonnummer?",
+        "zh": "你们的电话号码是多少？"
+      },
+      "answer": {
+        "fr": "Appelez notre **numéro fixe : {{fixe}}**. Vous pouvez aussi nous écrire sur **WhatsApp au {{whatsapp}}** — [ouvrir WhatsApp]({{wa}}).",
+        "en": "Call our **landline: {{fixe}}**. You can also write to us on **WhatsApp at {{whatsapp}}** — [open WhatsApp]({{wa}}).",
+        "es": "Llame a nuestro **número fijo: {{fixe}}**. También puede escribirnos por **WhatsApp al {{whatsapp}}** — [abrir WhatsApp]({{wa}}).",
+        "de": "Rufen Sie unser **Festnetz an: {{fixe}}**. Sie können uns auch auf **WhatsApp unter {{whatsapp}}** schreiben — [WhatsApp öffnen]({{wa}}).",
+        "zh": "请拨打我们的**座机：{{fixe}}**。也可以通过 **WhatsApp {{whatsapp}}** 联系我们 —— [打开 WhatsApp]({{wa}})。"
+      }
+    },
+    {
+      "code": "whatsapp",
+      "category": "contact",
+      "keywords": "whatsapp, watsap, wattsap, whats app, numero whatsapp, ecrire sur whatsapp, message whatsapp, whatsapp号码",
+      "question": {
+        "fr": "Quel est votre WhatsApp ?",
+        "en": "What is your WhatsApp?",
+        "es": "¿Cuál es su WhatsApp?",
+        "de": "Wie lautet Ihr WhatsApp?",
+        "zh": "你们的 WhatsApp 是多少？"
+      },
+      "answer": {
+        "fr": "Notre WhatsApp : **{{whatsapp}}**. [Cliquez ici pour nous écrire]({{wa}}) : un conseiller vous répond.",
+        "en": "Our WhatsApp: **{{whatsapp}}**. [Click here to write to us]({{wa}}): an advisor will reply.",
+        "es": "Nuestro WhatsApp: **{{whatsapp}}**. [Haga clic aquí para escribirnos]({{wa}}): un asesor le responderá.",
+        "de": "Unser WhatsApp: **{{whatsapp}}**. [Hier klicken, um uns zu schreiben]({{wa}}): Ein Berater antwortet Ihnen.",
+        "zh": "我们的 WhatsApp：**{{whatsapp}}**。[点击这里给我们发消息]({{wa}})，顾问会回复您。"
+      }
+    },
+    {
+      "code": "email",
+      "category": "contact",
+      "keywords": "email, e mail, mail, courriel, adresse mail, adresse email, ecrire un mail, correo, correo electronico, e-mail adresse, 邮箱, 电子邮件",
+      "question": {
+        "fr": "Quelle est votre adresse e-mail ?",
+        "en": "What is your email address?",
+        "es": "¿Cuál es su correo electrónico?",
+        "de": "Wie lautet Ihre E-Mail-Adresse?",
+        "zh": "你们的电子邮箱是什么？"
+      },
+      "answer": {
+        "fr": "Écrivez-nous à **{{email}}**. Pour une réponse plus rapide, utilisez [WhatsApp]({{wa}}).",
+        "en": "Write to us at **{{email}}**. For a faster reply, use [WhatsApp]({{wa}}).",
+        "es": "Escríbanos a **{{email}}**. Para una respuesta más rápida, use [WhatsApp]({{wa}}).",
+        "de": "Schreiben Sie uns an **{{email}}**. Für eine schnellere Antwort nutzen Sie [WhatsApp]({{wa}}).",
+        "zh": "请发送邮件至 **{{email}}**。如需更快回复，请使用 [WhatsApp]({{wa}})。"
+      }
+    },
+    {
+      "code": "adresse",
+      "category": "contact",
+      "keywords": "adresse, ou etes vous, ou se trouve votre bureau, bureau, bureaux, agence, almadies, rue coris bank, coris bank, dakar, localisation, situe, address, where are you, office, location, direccion, donde estan, oficina, adresse buro, wo sind sie, buro, 地址, 办公室, 在哪里",
+      "question": {
+        "fr": "Où se trouve votre bureau ?",
+        "en": "Where is your office?",
+        "es": "¿Dónde está su oficina?",
+        "de": "Wo ist Ihr Büro?",
+        "zh": "你们的办公室在哪里？"
+      },
+      "answer": {
+        "fr": "Notre bureau se trouve aux **Almadies, à Dakar** : **PFJV+WP, Rue Coris Bank**. [Ouvrir l'itinéraire dans Google Maps]({{maps}}) : la localisation a été corrigée et vous conduit exactement devant notre bureau. Le club d'affaires **Le Diadème** et le consortium **Hassaman State** sont à la même adresse.",
+        "en": "Our office is in **Almadies, Dakar**: **PFJV+WP, Rue Coris Bank**. [Open the route in Google Maps]({{maps}}): the location has been corrected and takes you right to our office. The **Le Diadème** business club and the **Hassaman State** consortium are at the same address.",
+        "es": "Nuestra oficina está en **Almadies, Dakar**: **PFJV+WP, Rue Coris Bank**. [Abrir el itinerario en Google Maps]({{maps}}): la ubicación ha sido corregida y le lleva justo frente a nuestra oficina. El club de negocios **Le Diadème** y el consorcio **Hassaman State** están en la misma dirección.",
+        "de": "Unser Büro befindet sich in **Almadies, Dakar**: **PFJV+WP, Rue Coris Bank**. [Route in Google Maps öffnen]({{maps}}): Der Standort wurde korrigiert und führt Sie direkt vor unser Büro. Der Wirtschaftsclub **Le Diadème** und das Konsortium **Hassaman State** sind an derselben Adresse.",
+        "zh": "我们的办公室位于**达喀尔 Almadies**：**PFJV+WP, Rue Coris Bank**。[在谷歌地图中打开路线]({{maps}})：位置已更正，会直接带您到办公室门口。**Le Diadème** 商业俱乐部和 **Hassaman State** 联合体也在同一地址。"
+      }
+    },
+    {
+      "code": "horaires",
+      "category": "contact",
+      "keywords": "horaires, heures d ouverture, ouvert, ouverture, fermeture, disponible, quand, le week end, dimanche, samedi, opening hours, open, when, horario, abierto, offnungszeiten, geoffnet, 营业时间, 几点",
+      "question": {
+        "fr": "Quels sont vos horaires ?",
+        "en": "What are your opening hours?",
+        "es": "¿Cuál es su horario?",
+        "de": "Wann haben Sie geöffnet?",
+        "zh": "你们的营业时间是？"
+      },
+      "answer": {
+        "fr": "Notre équipe est à votre disposition **7j/7**. Pour une visite au bureau des Almadies, prenez rendez-vous sur [WhatsApp]({{wa}}) ou au **{{fixe}}** afin qu'un conseiller soit disponible à votre arrivée.",
+        "en": "Our team is available **7 days a week**. For a visit to the Almadies office, book an appointment on [WhatsApp]({{wa}}) or at **{{fixe}}** so that an advisor is available when you arrive.",
+        "es": "Nuestro equipo está a su disposición **7 días a la semana**. Para una visita a la oficina de Almadies, pida cita por [WhatsApp]({{wa}}) o al **{{fixe}}** para que un asesor esté disponible a su llegada.",
+        "de": "Unser Team ist **7 Tage die Woche** für Sie da. Für einen Besuch im Büro in Almadies vereinbaren Sie bitte einen Termin über [WhatsApp]({{wa}}) oder unter **{{fixe}}**, damit ein Berater bei Ihrer Ankunft verfügbar ist.",
+        "zh": "我们的团队**每周 7 天**为您服务。如需前往 Almadies 办公室，请通过 [WhatsApp]({{wa}}) 或拨打 **{{fixe}}** 预约，以便顾问在您到达时接待。"
+      }
+    },
+    {
+      "code": "acheter-senegal",
+      "category": "immobilier",
+      "keywords": "acheter au senegal, achat immobilier, acheter une maison, acheter un terrain, comment acheter, etapes achat, devenir proprietaire, buy property, buying a house, buy land, how to buy, comprar una casa, comprar terreno, haus kaufen, grundstuck kaufen, immobilie kaufen, kaufen, im senegal, 买房, 购房, 买地",
+      "question": {
+        "fr": "Comment acheter un bien au Sénégal ?",
+        "en": "How do I buy property in Senegal?",
+        "es": "¿Cómo comprar un inmueble en Senegal?",
+        "de": "Wie kaufe ich eine Immobilie im Senegal?",
+        "zh": "如何在塞内加尔购买房产？"
+      },
+      "answer": {
+        "fr": "Les grandes étapes d'un achat :\n- **Définir** votre projet et votre budget (apport, financement).\n- **Vérifier** le statut juridique du bien : titre foncier, bail ou délibération.\n- **Passer par un notaire**, qui contrôle les documents et rédige l'acte.\n- **Signer** l'acte de vente et payer les frais et droits.\n- **Faire enregistrer** la mutation à votre nom.\nPour la Résidence Moderne, nos conseillers répondent à vos questions à chaque étape : [WhatsApp]({{wa}}).\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "The main steps of a purchase:\n- **Define** your project and budget (deposit, financing).\n- **Check** the legal status of the property: land title, lease or allocation.\n- **Use a notary**, who checks the documents and drafts the deed.\n- **Sign** the deed of sale and pay the fees and duties.\n- **Register** the transfer in your name.\nFor the Modern Residence, our advisors answer your questions at every step: [WhatsApp]({{wa}}).\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Las grandes etapas de una compra:\n- **Definir** su proyecto y su presupuesto (aportación, financiación).\n- **Verificar** la situación jurídica del bien: título de propiedad, arrendamiento o deliberación.\n- **Acudir a un notario**, que controla los documentos y redacta la escritura.\n- **Firmar** la escritura de venta y pagar los gastos y derechos.\n- **Registrar** la transmisión a su nombre.\nPara la Residencia Moderna, nuestros asesores responden a sus preguntas en cada etapa: [WhatsApp]({{wa}}).\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Die wichtigsten Schritte eines Kaufs:\n- **Projekt und Budget festlegen** (Eigenkapital, Finanzierung).\n- **Rechtsstatus prüfen**: Grundbuchtitel (titre foncier), Pacht (bail) oder Zuteilung (délibération).\n- **Einen Notar einschalten**, der die Unterlagen prüft und die Urkunde aufsetzt.\n- **Kaufvertrag unterschreiben** und Gebühren und Abgaben zahlen.\n- **Eigentumsübertragung eintragen** lassen.\nBei der Modernen Residenz beantworten unsere Berater Ihre Fragen bei jedem Schritt: [WhatsApp]({{wa}}).\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "购房的主要步骤：\n- **明确**项目和预算（首付、融资）。\n- **核实**房产的法律状态：土地产权证（titre foncier）、租约（bail）或分配决议（délibération）。\n- **委托公证人**审核文件并起草契约。\n- **签署**买卖契约并缴纳费用和税款。\n- **办理**过户登记。\n关于现代住宅，顾问会在每个环节解答您的问题：[WhatsApp]({{wa}})。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "titre-foncier",
+      "category": "immobilier",
+      "keywords": "titre foncier, tf, bail, bail emphyteotique, deliberation, statut juridique, papiers du terrain, propriete, domaine national, land title, lease, legal status, titulo de propiedad, arrendamiento, grundbuch, eigentumstitel, 土地产权, 产权证, 租约",
+      "question": {
+        "fr": "Qu'est-ce qu'un titre foncier ?",
+        "en": "What is a land title?",
+        "es": "¿Qué es un título de propiedad (titre foncier)?",
+        "de": "Was ist ein Grundbuchtitel (titre foncier)?",
+        "zh": "什么是土地产权证（titre foncier）？"
+      },
+      "answer": {
+        "fr": "Au Sénégal, on rencontre surtout trois situations :\n- **Titre foncier (TF)** : la propriété est inscrite au livre foncier. C'est la forme la plus sûre.\n- **Bail** (souvent emphytéotique) : un droit d'usage de longue durée sur un terrain de l'État, qui peut sous conditions évoluer vers un titre foncier.\n- **Délibération** : une affectation par la commune d'un terrain du domaine national ; c'est un droit d'usage, moins protecteur.\nAvant tout achat, vérifiez ce statut auprès de la conservation foncière ou d'un notaire.\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "In Senegal there are mainly three situations:\n- **Land title (TF)**: ownership is recorded in the land register. It is the most secure form.\n- **Lease** (often long-term emphyteutic): a long-term right of use on State land, which can, under conditions, be converted into a land title.\n- **Allocation (délibération)**: land of the national domain assigned by the municipality; a right of use, less protective.\nBefore any purchase, check this status with the land registry or a notary.\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "En Senegal hay principalmente tres situaciones:\n- **Título de propiedad (TF)**: la propiedad está inscrita en el registro de la propiedad. Es la forma más segura.\n- **Arrendamiento** (a menudo enfitéutico): un derecho de uso de larga duración sobre un terreno del Estado, que bajo condiciones puede convertirse en título de propiedad.\n- **Deliberación**: asignación por el municipio de un terreno del dominio nacional; es un derecho de uso, menos protector.\nAntes de comprar, verifique este estatus en el registro de la propiedad o con un notario.\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Im Senegal gibt es vor allem drei Situationen:\n- **Grundbuchtitel (titre foncier, TF)**: Das Eigentum ist im Grundbuch eingetragen. Das ist die sicherste Form.\n- **Pacht (bail, oft Erbpacht)**: ein langfristiges Nutzungsrecht an staatlichem Land, das unter Bedingungen in einen Grundbuchtitel umgewandelt werden kann.\n- **Zuteilung (délibération)**: Zuweisung von Land der Nationaldomäne durch die Gemeinde; ein Nutzungsrecht mit geringerem Schutz.\nPrüfen Sie diesen Status vor jedem Kauf beim Grundbuchamt oder einem Notar.\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "在塞内加尔主要有三种情况：\n- **土地产权证（TF）**：所有权登记在土地登记簿上，是最安全的形式。\n- **租约（bail，通常为长期租赁）**：对国有土地的长期使用权，在满足条件时可转为土地产权证。\n- **分配决议（délibération）**：由市镇分配的国家领域土地，属于使用权，保障较弱。\n购买前，请到土地登记机关或公证人处核实该状态。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "verifier-terrain",
+      "category": "immobilier",
+      "keywords": "verifier un terrain, arnaque, arnaques, escroquerie, eviter les arnaques, double vente, terrain litigieux, faux papiers, securiser mon achat, etat des droits reels, scam, fraud, avoid scams, verify land, estafa, fraude, betrug, verifizieren, 诈骗, 核实土地, 骗局",
+      "question": {
+        "fr": "Comment éviter les arnaques foncières ?",
+        "en": "How can I avoid land scams?",
+        "es": "¿Cómo evitar las estafas inmobiliarias?",
+        "de": "Wie vermeide ich Grundstücksbetrug?",
+        "zh": "如何避免土地诈骗？"
+      },
+      "answer": {
+        "fr": "Quelques réflexes essentiels :\n- Demandez les **documents originaux** et vérifiez-les auprès de la conservation foncière (état des droits réels) ou du cadastre.\n- Faites intervenir un **notaire** avant tout paiement important.\n- Méfiez-vous des prix anormalement bas et des ventes pressées.\n- Ne payez jamais en espèces sans reçu ni contrat.\n- Visitez le terrain et vérifiez ses limites (bornage).\n- Privilégiez des promoteurs identifiés, avec un bureau et des projets visibles.\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "A few essential reflexes:\n- Ask for the **original documents** and check them with the land registry (statement of real rights) or the cadastre.\n- Involve a **notary** before any significant payment.\n- Beware of abnormally low prices and rushed sales.\n- Never pay cash without a receipt or contract.\n- Visit the land and check its boundaries (survey markers).\n- Favour identified developers with an office and visible projects.\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Algunos reflejos esenciales:\n- Pida los **documentos originales** y verifíquelos en el registro de la propiedad (estado de derechos reales) o el catastro.\n- Recurra a un **notario** antes de cualquier pago importante.\n- Desconfíe de precios anormalmente bajos y de ventas apresuradas.\n- No pague nunca en efectivo sin recibo ni contrato.\n- Visite el terreno y compruebe sus límites (amojonamiento).\n- Prefiera promotores identificados, con oficina y proyectos visibles.\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Einige wichtige Regeln:\n- Verlangen Sie die **Originaldokumente** und prüfen Sie sie beim Grundbuchamt (Auszug der dinglichen Rechte) oder beim Kataster.\n- Schalten Sie vor jeder größeren Zahlung einen **Notar** ein.\n- Seien Sie vorsichtig bei ungewöhnlich niedrigen Preisen und überstürzten Verkäufen.\n- Zahlen Sie nie bar ohne Quittung oder Vertrag.\n- Besichtigen Sie das Grundstück und prüfen Sie die Grenzen (Vermarkung).\n- Bevorzugen Sie bekannte Bauträger mit Büro und sichtbaren Projekten.\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "几条基本原则：\n- 索取**原始文件**，并到土地登记机关（物权状况证明）或地籍部门核实。\n- 在支付大额款项前请**公证人**介入。\n- 警惕价格异常低廉或催促成交的交易。\n- 切勿在没有收据或合同的情况下支付现金。\n- 实地查看土地并核实边界（界桩）。\n- 优先选择有办公室和可见项目的正规开发商。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "notaire",
+      "category": "immobilier",
+      "keywords": "notaire, role du notaire, acte de vente, acte notarie, compromis de vente, promesse de vente, signature, notary, deed of sale, notario, escritura, notar, kaufvertrag, 公证人, 买卖契约",
+      "question": {
+        "fr": "Quel est le rôle du notaire ?",
+        "en": "What does the notary do?",
+        "es": "¿Cuál es el papel del notario?",
+        "de": "Welche Rolle hat der Notar?",
+        "zh": "公证人的作用是什么？"
+      },
+      "answer": {
+        "fr": "Le **notaire** sécurise la vente : il vérifie l'identité des parties et la situation juridique du bien, rédige la promesse puis l'**acte de vente**, perçoit les frais et droits, et accomplit les formalités d'enregistrement et de publicité foncière. Son intervention est fortement recommandée pour tout achat immobilier.\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "The **notary** secures the sale: they check the parties' identities and the legal status of the property, draft the preliminary agreement and then the **deed of sale**, collect the fees and duties, and handle registration and land-registry formalities. Their involvement is strongly recommended for any property purchase.\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "El **notario** asegura la venta: verifica la identidad de las partes y la situación jurídica del bien, redacta la promesa y luego la **escritura de venta**, cobra los gastos y derechos, y realiza los trámites de registro. Su intervención es muy recomendable en cualquier compra inmobiliaria.\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Der **Notar** sichert den Verkauf ab: Er prüft die Identität der Parteien und die Rechtslage der Immobilie, setzt den Vorvertrag und dann die **Kaufurkunde** auf, erhebt Gebühren und Abgaben und erledigt Registrierung und Grundbucheintragung. Seine Einschaltung wird bei jedem Immobilienkauf dringend empfohlen.\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "**公证人**保障交易安全：核实双方身份和房产的法律状况，起草预约合同和**买卖契约**，代收费用和税款，并办理登记和土地公示手续。任何房产购买都强烈建议委托公证人。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "frais",
+      "category": "immobilier",
+      "keywords": "frais de notaire, frais d achat, droits d enregistrement, taxes, impots fonciers, frais annexes, cout total, closing costs, notary fees, taxes, gastos de notario, impuestos, notarkosten, steuern, nebenkosten, 公证费, 税费, 额外费用",
+      "question": {
+        "fr": "Quels frais prévoir lors d'un achat ?",
+        "en": "What fees should I expect when buying?",
+        "es": "¿Qué gastos prever en una compra?",
+        "de": "Mit welchen Nebenkosten muss ich rechnen?",
+        "zh": "购房需要预留哪些费用？"
+      },
+      "answer": {
+        "fr": "En plus du prix, prévoyez en général : les **frais et honoraires du notaire**, les **droits d'enregistrement** et de mutation, les frais de **publicité foncière**, et parfois des frais de bornage ou de dossier. Leur montant dépend du prix et de la nature du bien : demandez une **estimation écrite au notaire** avant de vous engager.\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "On top of the price, generally plan for: **notary fees**, **registration and transfer duties**, **land-registry** fees, and sometimes surveying or file fees. The amounts depend on the price and type of property: ask the **notary for a written estimate** before committing.\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Además del precio, prevea en general: los **honorarios del notario**, los **derechos de registro** y de transmisión, los gastos de **publicidad registral**, y a veces gastos de amojonamiento o de expediente. Su importe depende del precio y del tipo de bien: pida una **estimación por escrito al notario** antes de comprometerse.\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Zusätzlich zum Preis sollten Sie in der Regel einplanen: **Notargebühren**, **Registrierungs- und Übertragungsabgaben**, Gebühren für die **Grundbucheintragung** und manchmal Vermessungs- oder Bearbeitungskosten. Die Höhe hängt vom Preis und der Art der Immobilie ab: Lassen Sie sich vorher eine **schriftliche Schätzung vom Notar** geben.\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "除房价外，一般还需预留：**公证费**、**登记和过户税**、**土地公示**费用，有时还有勘界费或手续费。金额取决于房价和房产类型，请在签约前向**公证人索取书面估算**。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "financement",
+      "category": "immobilier",
+      "keywords": "financement, credit immobilier, pret immobilier, emprunt, banque, pret bancaire, apport personnel, taux, simulation, mortgage, home loan, bank loan, financing, credito hipotecario, prestamo, financiar, financiacion, hipoteca, finanzierung, finanzieren, hypothek, kredit, darlehen, 房贷, 贷款, 银行",
+      "question": {
+        "fr": "Comment financer un achat immobilier ?",
+        "en": "How can I finance a property purchase?",
+        "es": "¿Cómo financiar una compra inmobiliaria?",
+        "de": "Wie finanziere ich einen Immobilienkauf?",
+        "zh": "如何为购房融资？"
+      },
+      "answer": {
+        "fr": "Les solutions courantes :\n- **Apport personnel** (épargne), souvent demandé par les banques.\n- **Crédit immobilier** auprès d'une banque : comparez plusieurs offres (durée, taux, assurance, frais de dossier).\n- **Offres dédiées à la diaspora**, proposées par certaines banques.\n- **Paiement échelonné** auprès du promoteur, selon les programmes.\nPour la Résidence Moderne, les conditions sont étudiées avec un conseiller : [WhatsApp]({{wa}}).\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "Common solutions:\n- **Personal contribution** (savings), often required by banks.\n- **Mortgage** from a bank: compare several offers (term, rate, insurance, fees).\n- **Diaspora offers** provided by some banks.\n- **Instalment payments** with the developer, depending on the programme.\nFor the Modern Residence, terms are discussed with an advisor: [WhatsApp]({{wa}}).\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Las soluciones habituales:\n- **Aportación personal** (ahorro), a menudo exigida por los bancos.\n- **Crédito hipotecario** en un banco: compare varias ofertas (plazo, tipo, seguro, gastos).\n- **Ofertas para la diáspora** de algunos bancos.\n- **Pago fraccionado** con el promotor, según los programas.\nPara la Residencia Moderna, las condiciones se estudian con un asesor: [WhatsApp]({{wa}}).\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Übliche Lösungen:\n- **Eigenkapital** (Ersparnisse), von Banken oft verlangt.\n- **Immobilienkredit** bei einer Bank: Vergleichen Sie mehrere Angebote (Laufzeit, Zins, Versicherung, Gebühren).\n- **Angebote für die Diaspora** einiger Banken.\n- **Ratenzahlung** beim Bauträger, je nach Programm.\nFür die Moderne Residenz werden die Bedingungen mit einem Berater besprochen: [WhatsApp]({{wa}}).\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "常见方案：\n- **自有资金**（储蓄），银行通常要求一定比例。\n- 向银行申请**房屋贷款**：比较多家方案（期限、利率、保险、手续费）。\n- 部分银行提供的**海外侨民专项产品**。\n- 根据项目情况与开发商约定**分期付款**。\n现代住宅的付款条件可与顾问商定：[WhatsApp]({{wa}})。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "diaspora",
+      "category": "immobilier",
+      "keywords": "diaspora, depuis l etranger, a distance, je vis a l etranger, senegalais de l exterieur, procuration, acheter a distance, abroad, from abroad, overseas, remote purchase, desde el extranjero, diaspora, aus dem ausland, 海外, 侨民, 远程购买",
+      "question": {
+        "fr": "Puis-je acheter depuis l'étranger ?",
+        "en": "Can I buy from abroad?",
+        "es": "¿Puedo comprar desde el extranjero?",
+        "de": "Kann ich aus dem Ausland kaufen?",
+        "zh": "我可以在海外购买吗？"
+      },
+      "answer": {
+        "fr": "Oui, c'est fréquent pour la diaspora. Bonnes pratiques :\n- échanger avec le promoteur par **WhatsApp ou visioconférence** et demander photos, vidéos et documents ;\n- confier les formalités à un **notaire** au Sénégal ;\n- donner si besoin une **procuration** à une personne de confiance ;\n- payer par **virement traçable**, jamais en liquide à un intermédiaire.\nNos conseillers peuvent vous accompagner à distance : [WhatsApp]({{wa}}).\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "Yes, this is common for the diaspora. Good practices:\n- talk with the developer via **WhatsApp or video call** and ask for photos, videos and documents;\n- entrust the formalities to a **notary** in Senegal;\n- if needed, give a **power of attorney** to a trusted person;\n- pay by **traceable transfer**, never cash to an intermediary.\nOur advisors can support you remotely: [WhatsApp]({{wa}}).\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Sí, es habitual en la diáspora. Buenas prácticas:\n- hablar con el promotor por **WhatsApp o videollamada** y pedir fotos, vídeos y documentos;\n- confiar los trámites a un **notario** en Senegal;\n- si es necesario, dar un **poder** a una persona de confianza;\n- pagar por **transferencia rastreable**, nunca en efectivo a un intermediario.\nNuestros asesores pueden acompañarle a distancia: [WhatsApp]({{wa}}).\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Ja, das ist in der Diaspora üblich. Gute Praxis:\n- per **WhatsApp oder Videoanruf** mit dem Bauträger sprechen und Fotos, Videos und Unterlagen anfordern;\n- die Formalitäten einem **Notar** im Senegal übertragen;\n- bei Bedarf einer Vertrauensperson eine **Vollmacht** erteilen;\n- per **nachverfolgbarer Überweisung** zahlen, nie bar an Vermittler.\nUnsere Berater können Sie aus der Ferne begleiten: [WhatsApp]({{wa}}).\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "可以，海外侨民经常这样购房。建议：\n- 通过 **WhatsApp 或视频通话**与开发商沟通，索取照片、视频和文件；\n- 委托塞内加尔的**公证人**办理手续；\n- 如有需要，向可信赖的人出具**授权委托书**；\n- 通过**可追溯的转账**付款，切勿向中间人支付现金。\n我们的顾问可以为您提供远程服务：[WhatsApp]({{wa}})。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "construire",
+      "category": "immobilier",
+      "keywords": "construire, construction, faire construire, batir ma maison, permis de construire, autorisation de construire, architecte, plans, etude de sol, chantier, suivi de chantier, build a house, building permit, construction, construir, permiso de construccion, bauen, baugenehmigung, 建房, 建筑许可, 施工",
+      "question": {
+        "fr": "Comment faire construire sa maison ?",
+        "en": "How do I build my house?",
+        "es": "¿Cómo construir mi casa?",
+        "de": "Wie baue ich mein Haus?",
+        "zh": "如何建造自己的房子？"
+      },
+      "answer": {
+        "fr": "Les étapes habituelles :\n- s'assurer que le terrain est **juridiquement sûr** et viabilisé ;\n- faire dessiner les **plans** par un architecte, avec une étude de sol si nécessaire ;\n- déposer la demande de **permis de construire** auprès des services compétents ;\n- choisir une entreprise sérieuse et établir un **contrat** avec devis et délais ;\n- assurer un **suivi de chantier** régulier.\nLe groupe accompagne aussi les projets de construction : [Services](/services).\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "The usual steps:\n- make sure the land is **legally secure** and serviced;\n- have **plans** drawn by an architect, with a soil study if needed;\n- apply for a **building permit** with the relevant authorities;\n- choose a reliable contractor and sign a **contract** with quote and deadlines;\n- ensure regular **site supervision**.\nThe group also supports construction projects: [Services](/services).\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Las etapas habituales:\n- asegurarse de que el terreno es **jurídicamente seguro** y urbanizado;\n- encargar los **planos** a un arquitecto, con estudio de suelo si es necesario;\n- solicitar el **permiso de construcción** ante los servicios competentes;\n- elegir una empresa seria y firmar un **contrato** con presupuesto y plazos;\n- asegurar un **seguimiento de obra** regular.\nEl grupo también acompaña proyectos de construcción: [Servicios](/services).\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Die üblichen Schritte:\n- sicherstellen, dass das Grundstück **rechtlich sicher** und erschlossen ist;\n- **Pläne** von einem Architekten zeichnen lassen, bei Bedarf mit Bodengutachten;\n- die **Baugenehmigung** bei den zuständigen Stellen beantragen;\n- ein seriöses Unternehmen wählen und einen **Vertrag** mit Angebot und Fristen schließen;\n- eine regelmäßige **Bauüberwachung** sicherstellen.\nDie Gruppe begleitet auch Bauprojekte: [Leistungen](/services).\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "一般步骤：\n- 确保土地**法律状态安全**且已通水电路；\n- 请建筑师设计**图纸**，必要时进行地质勘察；\n- 向主管部门申请**建筑许可证**；\n- 选择可靠的施工企业，签订包含报价和工期的**合同**；\n- 定期进行**施工监督**。\n集团也提供建设项目支持：[服务](/services)。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "investir-immobilier",
+      "category": "immobilier",
+      "keywords": "pourquoi investir dans l immobilier, investissement immobilier, placement immobilier, rentabilite locative, revenus locatifs, plus value, patrimoine, real estate investment, rental yield, rental income, inversion inmobiliaria, rentabilidad, immobilieninvestition, mietrendite, 房地产投资, 租金收益, 资产",
+      "question": {
+        "fr": "Pourquoi investir dans l'immobilier ?",
+        "en": "Why invest in real estate?",
+        "es": "¿Por qué invertir en inmobiliaria?",
+        "de": "Warum in Immobilien investieren?",
+        "zh": "为什么投资房地产？"
+      },
+      "answer": {
+        "fr": "L'immobilier est un placement **concret et durable** : il constitue un patrimoine, peut générer des **revenus locatifs** et prendre de la valeur dans le temps. Comme tout investissement, il comporte des risques (statut juridique, emplacement, vacance locative) : choisissez un projet sécurisé, bien situé et porté par un promoteur fiable. Découvrez la [Résidence Moderne](/projets).\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "Real estate is a **tangible, long-term** investment: it builds wealth, can generate **rental income** and gain value over time. Like any investment, it carries risks (legal status, location, vacancy): choose a secure, well-located project run by a reliable developer. Discover the [Modern Residence](/projets).\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "La inmobiliaria es una inversión **concreta y duradera**: constituye un patrimonio, puede generar **ingresos por alquiler** y revalorizarse con el tiempo. Como toda inversión, tiene riesgos (situación jurídica, ubicación, desocupación): elija un proyecto seguro, bien situado y llevado por un promotor fiable. Descubra la [Residencia Moderna](/projets).\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Immobilien sind eine **greifbare, langfristige** Anlage: Sie bilden Vermögen, können **Mieteinnahmen** erzielen und an Wert gewinnen. Wie jede Investition birgt sie Risiken (Rechtsstatus, Lage, Leerstand): Wählen Sie ein sicheres, gut gelegenes Projekt eines zuverlässigen Bauträgers. Entdecken Sie die [Moderne Residenz](/projets).\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "房地产是一种**实在且长期**的投资：可以积累资产、带来**租金收入**并随时间增值。与任何投资一样，它也存在风险（法律状态、地段、空置），请选择安全、地段好且由可靠开发商开发的项目。了解[现代住宅](/projets)。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "location",
+      "category": "immobilier",
+      "keywords": "louer, location, mettre en location, locataire, bail de location, loyer, caution, etat des lieux, rent, renting, tenant, rental agreement, deposit, alquilar, alquiler, inquilino, mieten, vermieten, miete, kaution, 租房, 出租, 租金, 押金",
+      "question": {
+        "fr": "Comment bien louer un logement ?",
+        "en": "How do I rent out or rent a home properly?",
+        "es": "¿Cómo alquilar bien una vivienda?",
+        "de": "Wie vermiete oder miete ich richtig?",
+        "zh": "如何妥善出租或租房？"
+      },
+      "answer": {
+        "fr": "Pour une location sereine :\n- signez un **contrat de bail écrit** précisant loyer, durée, charges et conditions ;\n- prévoyez une **caution** et un **état des lieux** à l'entrée et à la sortie, avec photos ;\n- conservez les **quittances** de loyer ;\n- vérifiez le sérieux du locataire ou du bailleur.\nPropriétaire ? Notre service de **gestion immobilière** peut s'occuper de votre bien : [Services](/services).\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "For a smooth rental:\n- sign a **written lease** stating rent, term, charges and conditions;\n- plan a **deposit** and a **check-in/check-out inventory** with photos;\n- keep the rent **receipts**;\n- check the reliability of the tenant or landlord.\nOwner? Our **property management** service can look after your property: [Services](/services).\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Para un alquiler tranquilo:\n- firme un **contrato de arrendamiento escrito** con alquiler, duración, gastos y condiciones;\n- prevea una **fianza** y un **inventario** de entrada y salida, con fotos;\n- conserve los **recibos** de alquiler;\n- compruebe la seriedad del inquilino o del arrendador.\n¿Propietario? Nuestro servicio de **gestión inmobiliaria** puede ocuparse de su bien: [Servicios](/services).\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Für eine entspannte Vermietung:\n- einen **schriftlichen Mietvertrag** mit Miete, Laufzeit, Nebenkosten und Bedingungen abschließen;\n- eine **Kaution** und ein **Übergabeprotokoll** bei Ein- und Auszug mit Fotos vorsehen;\n- **Mietquittungen** aufbewahren;\n- die Zuverlässigkeit von Mieter oder Vermieter prüfen.\nEigentümer? Unsere **Immobilienverwaltung** kümmert sich um Ihr Objekt: [Leistungen](/services).\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "顺利租赁的要点：\n- 签订**书面租赁合同**，写明租金、期限、费用和条件；\n- 约定**押金**，入住和退租时进行带照片的**房屋交接检查**；\n- 保留租金**收据**；\n- 核实租客或房东的可靠性。\n您是业主？我们的**物业管理**服务可以帮您打理房产：[服务](/services)。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "vendre",
+      "category": "immobilier",
+      "keywords": "vendre, vendre mon bien, vendre ma maison, vendre mon terrain, mise en vente, estimation, estimer, valeur de mon bien, sell, sell my house, valuation, vender, tasacion, verkaufen, bewertung, 卖房, 出售, 估价",
+      "question": {
+        "fr": "Comment vendre mon bien ?",
+        "en": "How do I sell my property?",
+        "es": "¿Cómo vender mi inmueble?",
+        "de": "Wie verkaufe ich meine Immobilie?",
+        "zh": "如何出售我的房产？"
+      },
+      "answer": {
+        "fr": "Pour vendre dans de bonnes conditions :\n- rassemblez les **documents** (titre ou acte, plans, autorisations) ;\n- faites **estimer** le bien au prix du marché ;\n- présentez-le avec de bonnes photos et une description précise ;\n- passez par un **notaire** pour la promesse et l'acte de vente.\nNotre service de **gestion immobilière** peut vous conseiller : décrivez votre bien sur [WhatsApp]({{wa}}).\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "To sell under good conditions:\n- gather the **documents** (title or deed, plans, permits);\n- have the property **valued** at market price;\n- present it with good photos and an accurate description;\n- use a **notary** for the preliminary agreement and the deed of sale.\nOur **property management** service can advise you: describe your property on [WhatsApp]({{wa}}).\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Para vender en buenas condiciones:\n- reúna los **documentos** (título o escritura, planos, permisos);\n- haga **tasar** el bien a precio de mercado;\n- preséntelo con buenas fotos y una descripción precisa;\n- acuda a un **notario** para la promesa y la escritura de venta.\nNuestro servicio de **gestión inmobiliaria** puede asesorarle: describa su bien por [WhatsApp]({{wa}}).\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Für einen guten Verkauf:\n- die **Unterlagen** zusammenstellen (Titel oder Urkunde, Pläne, Genehmigungen);\n- die Immobilie zum Marktpreis **bewerten** lassen;\n- sie mit guten Fotos und einer genauen Beschreibung präsentieren;\n- einen **Notar** für Vorvertrag und Kaufurkunde einschalten.\nUnsere **Immobilienverwaltung** berät Sie: Beschreiben Sie Ihre Immobilie auf [WhatsApp]({{wa}}).\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "顺利出售的要点：\n- 准备**文件**（产权证或契约、图纸、许可证）；\n- 按市场价格进行**估价**；\n- 配上清晰的照片和准确的描述；\n- 委托**公证人**办理预约合同和买卖契约。\n我们的**物业管理**服务可以为您提供建议：请在 [WhatsApp]({{wa}}) 上描述您的房产。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "documents-achat",
+      "category": "immobilier",
+      "keywords": "documents, pieces a fournir, papiers necessaires, dossier, quels documents, justificatifs, carte d identite, passeport, documents needed, required documents, documentos necesarios, unterlagen, dokumente, 所需文件, 材料",
+      "question": {
+        "fr": "Quels documents faut-il pour acheter ?",
+        "en": "Which documents are needed to buy?",
+        "es": "¿Qué documentos se necesitan para comprar?",
+        "de": "Welche Unterlagen brauche ich für den Kauf?",
+        "zh": "购房需要哪些文件？"
+      },
+      "answer": {
+        "fr": "En général, l'acheteur fournit une **pièce d'identité** valide (carte d'identité ou passeport) et, en cas de crédit, les **justificatifs de revenus** demandés par la banque. Du côté du bien, il faut le **titre ou l'acte** de propriété, les plans et les autorisations. La liste exacte vous est donnée par le notaire ou par nos conseillers : [WhatsApp]({{wa}}).\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "Generally, the buyer provides a valid **ID** (identity card or passport) and, if borrowing, the **proof of income** requested by the bank. For the property, you need the **title or deed**, plans and permits. The exact list is given by the notary or our advisors: [WhatsApp]({{wa}}).\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "En general, el comprador aporta un **documento de identidad** válido (DNI o pasaporte) y, si hay crédito, los **justificantes de ingresos** que pida el banco. Por parte del bien, se necesita el **título o la escritura**, los planos y los permisos. La lista exacta se la da el notario o nuestros asesores: [WhatsApp]({{wa}}).\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "In der Regel legt der Käufer einen gültigen **Ausweis** (Personalausweis oder Reisepass) vor und bei einer Finanzierung die von der Bank verlangten **Einkommensnachweise**. Für die Immobilie werden der **Titel oder die Urkunde**, Pläne und Genehmigungen benötigt. Die genaue Liste erhalten Sie vom Notar oder unseren Beratern: [WhatsApp]({{wa}}).\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "通常买方需提供有效的**身份证件**（身份证或护照），如需贷款还需提供银行要求的**收入证明**。房产方面需要**产权证或契约**、图纸和许可证。具体清单可向公证人或我们的顾问获取：[WhatsApp]({{wa}})。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "villa-ou-appartement",
+      "category": "immobilier",
+      "keywords": "villa ou appartement, maison ou appartement, appartement, immeuble, difference villa appartement, house or apartment, villa or flat, casa o piso, apartamento, haus oder wohnung, wohnung, 别墅还是公寓, 公寓",
+      "question": {
+        "fr": "Villa ou appartement : que choisir ?",
+        "en": "Villa or apartment: which to choose?",
+        "es": "¿Villa o apartamento?",
+        "de": "Villa oder Wohnung?",
+        "zh": "别墅还是公寓？"
+      },
+      "answer": {
+        "fr": "Une **villa** offre plus d'espace, un terrain privé, de l'intimité et des possibilités d'agrandissement ; elle convient aux familles. Un **appartement** demande souvent un budget d'entrée plus faible et moins d'entretien, en zone plus dense. Tout dépend de votre famille, de votre budget et de votre projet (habiter ou louer). Les villas de la [Résidence Moderne](/projets) sont toutes sur 225 m².\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "A **villa** offers more space, a private plot, privacy and room to extend; it suits families. An **apartment** often needs a lower entry budget and less upkeep, in denser areas. It all depends on your family, budget and plans (live in or rent out). The [Modern Residence](/projets) villas all sit on 225 m².\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Una **villa** ofrece más espacio, terreno privado, intimidad y posibilidades de ampliación; conviene a las familias. Un **apartamento** suele requerir un presupuesto de entrada menor y menos mantenimiento, en zonas más densas. Todo depende de su familia, su presupuesto y su proyecto (vivir o alquilar). Las villas de la [Residencia Moderna](/projets) están todas sobre 225 m².\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Eine **Villa** bietet mehr Platz, ein eigenes Grundstück, Privatsphäre und Erweiterungsmöglichkeiten; sie eignet sich für Familien. Eine **Wohnung** erfordert oft ein geringeres Einstiegsbudget und weniger Pflege, in dichteren Lagen. Es hängt von Familie, Budget und Vorhaben ab (selbst wohnen oder vermieten). Die Villen der [Modernen Residenz](/projets) stehen alle auf 225 m².\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "**别墅**空间更大，拥有私人地块和私密性，并可扩建，适合家庭。**公寓**通常入门预算较低、维护较少，多位于人口密集区。选择取决于您的家庭、预算和用途（自住或出租）。[现代住宅](/projets)的别墅均位于 225 m² 地块上。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    },
+    {
+      "code": "choisir-emplacement",
+      "category": "immobilier",
+      "keywords": "quel quartier, choisir un quartier, emplacement, bien situe, ou acheter, meilleur endroit, zone, choose a location, best area, where to buy, que barrio, donde comprar, welche gegend, wo kaufen, 哪个区, 地段, 在哪里买",
+      "question": {
+        "fr": "Comment choisir un bon emplacement ?",
+        "en": "How do I choose a good location?",
+        "es": "¿Cómo elegir una buena ubicación?",
+        "de": "Wie wähle ich eine gute Lage?",
+        "zh": "如何选择好的地段？"
+      },
+      "answer": {
+        "fr": "Les critères qui comptent : **l'accès** (routes, transports), la **proximité des services** (écoles, santé, commerces), la **sécurité**, la **viabilisation** (eau, électricité, assainissement), le **statut foncier** et les projets d'aménagement prévus dans la zone. Une cité planifiée comme la [Résidence Moderne](/projets) réunit ces éléments dès sa conception.\n_Ces informations sont générales : faites toujours confirmer votre situation par un notaire ou un professionnel._",
+        "en": "The criteria that matter: **access** (roads, transport), **nearby services** (schools, healthcare, shops), **safety**, **utilities** (water, electricity, sewerage), the **land status** and planned developments in the area. A planned community like the [Modern Residence](/projets) brings these together from the design stage.\n_This is general information: always have your situation confirmed by a notary or a professional._",
+        "es": "Los criterios importantes: el **acceso** (carreteras, transporte), la **cercanía de servicios** (escuelas, salud, comercios), la **seguridad**, la **urbanización** (agua, electricidad, saneamiento), el **estatus del suelo** y los proyectos previstos en la zona. Una ciudad planificada como la [Residencia Moderna](/projets) reúne estos elementos desde su diseño.\n_Esta información es general: haga confirmar siempre su situación por un notario o un profesional._",
+        "de": "Wichtige Kriterien: **Erreichbarkeit** (Straßen, Verkehr), **nahe Versorgung** (Schulen, Gesundheit, Geschäfte), **Sicherheit**, **Erschließung** (Wasser, Strom, Abwasser), der **Grundstücksstatus** und geplante Entwicklungen in der Gegend. Eine geplante Siedlung wie die [Moderne Residenz](/projets) vereint diese Elemente von Anfang an.\n_Dies sind allgemeine Informationen: Lassen Sie Ihre Situation stets von einem Notar oder Fachmann bestätigen._",
+        "zh": "重要标准：**交通**（道路、公共交通）、**周边配套**（学校、医疗、商店）、**安全性**、**基础设施**（水、电、排污）、**土地状态**以及区域规划。像[现代住宅](/projets)这样的规划社区在设计之初就兼顾了这些要素。\n_以上为一般性信息，请务必由公证人或专业人士确认您的具体情况。_"
+      }
+    }
+  ]
 }
