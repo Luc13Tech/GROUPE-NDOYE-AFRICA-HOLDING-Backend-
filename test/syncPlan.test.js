@@ -45,12 +45,14 @@ test("un élément renommé dans l'administration n'est pas recréé (repère se
 });
 
 test('un élément mis à la corbeille n’est pas réinséré ; un élément absent de la base est rajouté', () => {
-  const existing = legacyDocs(next.videos).map((d) => ({ ...d, seedKey: KEYS.videos(d) }));
+  // Jeu de vidéos de référence (les vidéos du site se gèrent désormais uniquement dans l'administration).
+  const videos = base.videos;
+  const existing = legacyDocs(videos).map((d) => ({ ...d, seedKey: KEYS.videos(d) }));
   existing[1].deletedAt = new Date().toISOString();
   existing.splice(2, 1); // disparu de la base (ancienne suppression définitive)
-  const plan = planCollection('videos', { base: next.videos, next: next.videos, existing });
+  const plan = planCollection('videos', { base: videos, next: videos, existing });
   assert.equal(plan.inserts.length, 1);
-  assert.equal(plan.inserts[0].fr.title, next.videos[2].fr.title);
+  assert.equal(plan.inserts[0].fr.title, videos[2].fr.title);
 });
 
 test('partenaires : 7 mondiaux et 11 pays africains reconnus sans doublon', () => {
@@ -79,8 +81,8 @@ test('relancer la synchronisation ne change plus rien', () => {
 });
 
 test('un élément renommé dans le site est mis à jour sur place, sans doublon', () => {
-  const before = clone(next.videos);
-  const after = clone(next.videos);
+  const before = clone(base.videos);
+  const after = clone(base.videos);
   after[0].fr.title = 'Titre corrigé dans le site';
   const existing = legacyDocs(before).map((d) => ({ ...d, seedKey: KEYS.videos(d) }));
   const plan = planCollection('videos', { base: before, next: after, existing });

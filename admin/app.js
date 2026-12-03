@@ -14,7 +14,7 @@
   ];
   const $app = document.getElementById('app');
   const $toast = document.getElementById('toast');
-  const state = { csrf: '', email: '', siteOrigin: 'https://groupendoyeafrica.com' };
+  const state = { csrf: '', email: '', siteOrigin: 'https://groupendoyeafrica.com', contact: {} };
 
   /** Crée un élément : h('div', { class: 'x', onclick: fn }, 'texte', enfant…). */
   function h(tag, attrs, ...children) {
@@ -531,7 +531,7 @@
             ...value.map((item, i) => h('div', { class: 'group-box' },
               h('div', { class: 'head' }, `Élément ${i + 1}`, h('span', { class: 'row' },
                 i > 0 ? h('button', { type: 'button', class: 'btn light small', title: 'Monter', onclick: () => { [value[i - 1], value[i]] = [value[i], value[i - 1]]; draw(); } }, '↑') : null,
-                h('button', { type: 'button', class: 'btn danger small', onclick: () => { if (confirm('Retirer cet élément ? (la version actuelle restera dans l’historique)')) { value.splice(i, 1); draw(); } } }, 'Retirer'))),
+                h('button', { type: 'button', class: 'btn danger small', onclick: async () => { if (await ask('Retirer cet élément ? (la version actuelle restera dans l’historique)', { ok: 'Retirer', danger: true })) { value.splice(i, 1); draw(); } } }, 'Retirer'))),
               node(item, (v) => { value[i] = v; }, key, depth + 1))),
             h('button', { type: 'button', class: 'btn light small', onclick: () => { value.push(value.length ? emptyLike(value[value.length - 1]) : ''); draw(); } }, '+ Ajouter un élément'));
         };
@@ -574,13 +574,159 @@
     return { el: root, value: () => prune(data.v) };
   }
 
+  // ───────── Icônes, graphiques et fenêtres ─────────
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+  function s(tag, attrs, ...children) {
+    const el = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs || {})) if (v !== undefined && v !== null) el.setAttribute(k, String(v));
+    for (const c of children.flat(Infinity)) if (c !== undefined && c !== null && c !== false) el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+    return el;
+  }
+  const ICON_PATHS = {
+    home: 'M3 11l9-8 9 8M5 10v10h14V10',
+    chart: 'M4 20V11M10 20V4M16 20v-7M2 20h20',
+    mail: 'M3 5h18v14H3zM3 6l9 7 9-7',
+    users: 'M16 20v-1a4 4 0 00-4-4H6a4 4 0 00-4 4v1M9 11a4 4 0 100-8 4 4 0 000 8M22 20v-1a4 4 0 00-3-3.9M16 3.1a4 4 0 010 7.8',
+    text: 'M4 6h16M4 12h16M4 18h10',
+    briefcase: 'M3 7h18v13H3zM8 7V4h8v3M3 12h18',
+    villa: 'M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6',
+    building: 'M4 21V3h10v18M14 9h6v12M7 7h4M7 11h4M7 15h4',
+    grid: 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z',
+    globe: 'M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c3.5 3.5 3.5 16.5 0 20M12 2c-3.5 3.5-3.5 16.5 0 20',
+    image: 'M3 4h18v16H3zM3 16l5-5 4 4 3-3 6 6M15.5 8.5h.01',
+    play: 'M3 4h18v16H3zM10 8.5l5 3.5-5 3.5z',
+    megaphone: 'M3 10v4h3l6 4V6l-6 4zM16 8.5a5 5 0 010 7M19 6a9 9 0 010 12',
+    chat: 'M4 4h16v12H9l-5 4z',
+    trash: 'M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14',
+    clock: 'M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2',
+    download: 'M12 3v12M7 10l5 5 5-5M4 21h16',
+    lock: 'M5 11h14v10H5zM8 11V7a4 4 0 018 0v4',
+    external: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6',
+    logout: 'M9 21H4V3h5M16 17l5-5-5-5M21 12H9',
+    menu: 'M3 6h18M3 12h18M3 18h18',
+    close: 'M6 6l12 12M18 6L6 18',
+    eye: 'M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12zM12 9a3 3 0 100 6 3 3 0 000-6z',
+    phone: 'M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.6a2 2 0 01-.5 2.1L8 9.7a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.8.3 1.7.6 2.6.7a2 2 0 011.7 2z',
+    reply: 'M9 17l-5-5 5-5M4 12h11a5 5 0 015 5v2',
+    search: 'M11 4a7 7 0 100 14 7 7 0 000-14zM21 21l-5-5',
+    pulse: 'M2 12h4l3-8 4 16 3-8h6',
+    pin: 'M12 22s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12zM12 8a2 2 0 100 4 2 2 0 000-4',
+    plus: 'M12 5v14M5 12h14',
+    check: 'M4 12l5 5L20 6',
+    arrow: 'M5 12h14M13 6l6 6-6 6',
+  };
+  const icon = (name, size = 18) =>
+    s('svg', { width: size, height: size, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true', class: 'ico' },
+      s('path', { d: ICON_PATHS[name] || ICON_PATHS.grid }));
+
+  const nf = (n) => Number(n || 0).toLocaleString('fr-FR');
+  const dayLabel = (d, long = false) => new Date(`${d}T12:00:00Z`).toLocaleDateString('fr-FR', long ? { weekday: 'short', day: 'numeric', month: 'short' } : { day: 'numeric', month: 'short' });
+  const PALETTE = ['#2F5D46', '#B5603B', '#C9A45C', '#5B7F95', '#8A6E9E', '#6E8B3D', '#B98B6E', '#4A4A52', '#9DB5A0', '#D8B48A'];
+
+  /** Courbes jour par jour (aire + ligne) avec info-bulle au survol. */
+  function lineChart(rows, keys, { height = 240 } = {}) {
+    const W = 760, H = height, L = 44, R = 12, T = 14, B = 30;
+    const max = Math.max(1, ...rows.flatMap((r) => keys.map((k) => r[k.key] || 0)));
+    const nice = (() => { const p = 10 ** Math.floor(Math.log10(max)); return Math.ceil(max / p) * p; })();
+    const x = (i) => L + (rows.length <= 1 ? 0 : (i * (W - L - R)) / (rows.length - 1));
+    const y = (v) => T + (H - T - B) * (1 - v / nice);
+    const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, class: 'chart', role: 'img', 'aria-label': keys.map((k) => k.label).join(', ') });
+    for (let i = 0; i <= 4; i += 1) {
+      const v = (nice * i) / 4;
+      svg.append(s('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), class: 'grid' }), s('text', { x: L - 8, y: y(v) + 4, class: 'axis', 'text-anchor': 'end' }, nf(Math.round(v))));
+    }
+    const step = Math.max(1, Math.ceil(rows.length / 8));
+    rows.forEach((r, i) => { const last = i === rows.length - 1; if ((i % step === 0 && (last || rows.length - 1 - i >= step * 0.6)) || last) svg.append(s('text', { x: x(i), y: H - 8, class: 'axis', 'text-anchor': 'middle' }, dayLabel(r.day))); });
+    keys.forEach((k) => {
+      const pts = rows.map((r, i) => `${x(i).toFixed(1)},${y(r[k.key] || 0).toFixed(1)}`);
+      if (k.area) svg.append(s('polygon', { points: `${L},${y(0)} ${pts.join(' ')} ${x(rows.length - 1)},${y(0)}`, fill: k.color, opacity: 0.12 }));
+      svg.append(s('polyline', { points: pts.join(' '), fill: 'none', stroke: k.color, 'stroke-width': k.width || 2.4, 'stroke-linejoin': 'round', 'stroke-dasharray': k.dash || null }));
+    });
+    // Zones de survol
+    const tip = h('div', { class: 'chart-tip' });
+    const cursor = s('line', { y1: T, y2: H - B, class: 'cursor' });
+    svg.append(cursor);
+    const colW = (W - L - R) / Math.max(1, rows.length - 1);
+    rows.forEach((r, i) => {
+      const hit = s('rect', { x: x(i) - colW / 2, y: T, width: colW, height: H - T - B, fill: 'transparent' });
+      hit.addEventListener('mouseenter', () => {
+        cursor.setAttribute('x1', x(i)); cursor.setAttribute('x2', x(i)); cursor.style.opacity = 1;
+        tip.replaceChildren(h('strong', null, dayLabel(r.day, true)), ...keys.map((k) => h('div', null, h('i', { style: `background:${k.color}` }), `${k.label} : ${nf(r[k.key])}`)));
+        tip.style.left = `${(x(i) / W) * 100}%`; tip.style.opacity = 1;
+      });
+      svg.append(hit);
+    });
+    svg.addEventListener('mouseleave', () => { cursor.style.opacity = 0; tip.style.opacity = 0; });
+    const legend = h('div', { class: 'legend' }, keys.map((k) => h('span', null, h('i', { style: `background:${k.color}` }), k.label)));
+    return h('div', { class: 'chart-wrap' }, legend, h('div', { class: 'chart-box' }, svg, tip));
+  }
+
+  /** Anneau de répartition avec légende. */
+  function donut(items, { empty = 'Pas encore de données.' } = {}) {
+    const total = items.reduce((a, it) => a + it.value, 0);
+    if (!total) return h('p', { class: 'muted small' }, empty);
+    const R = 60, C = 2 * Math.PI * R;
+    let offset = 0;
+    const svg = s('svg', { viewBox: '0 0 160 160', class: 'donut' }, s('circle', { cx: 80, cy: 80, r: R, fill: 'none', stroke: '#EEE7DB', 'stroke-width': 22 }));
+    items.forEach((it, i) => {
+      const len = (it.value / total) * C;
+      svg.append(s('circle', { cx: 80, cy: 80, r: R, fill: 'none', stroke: PALETTE[i % PALETTE.length], 'stroke-width': 22, 'stroke-dasharray': `${len} ${C - len}`, 'stroke-dashoffset': -offset, transform: 'rotate(-90 80 80)' }, s('title', null, `${it.label} : ${nf(it.value)}`)));
+      offset += len;
+    });
+    svg.append(s('text', { x: 80, y: 78, 'text-anchor': 'middle', class: 'donut-n' }, nf(total)), s('text', { x: 80, y: 98, 'text-anchor': 'middle', class: 'donut-l' }, 'au total'));
+    return h('div', { class: 'donut-wrap' }, svg, h('ul', { class: 'legend-list' }, items.map((it, i) =>
+      h('li', null, h('i', { style: `background:${PALETTE[i % PALETTE.length]}` }), h('span', null, it.label), h('b', null, `${Math.round((it.value / total) * 100)} %`)))));
+  }
+
+  /** Barres horizontales (classements). */
+  function barList(items, { empty = 'Pas encore de données.', label = (x) => x } = {}) {
+    if (!items.length) return h('p', { class: 'muted small' }, empty);
+    const max = Math.max(...items.map((it) => it.value));
+    return h('ul', { class: 'bars' }, items.map((it, i) => h('li', null,
+      h('div', { class: 'bar-head' }, h('span', null, label(it.label)), h('b', null, nf(it.value))),
+      h('div', { class: 'bar' }, h('i', { style: `width:${Math.max(3, (it.value / max) * 100)}%;background:${PALETTE[i % 3]}` })))));
+  }
+
+  /** Petites colonnes (ex. inscriptions par jour). */
+  function miniColumns(rows, color = '#2F5D46') {
+    const max = Math.max(1, ...rows.map((r) => r.n));
+    return h('div', { class: 'mini-cols' }, rows.map((r) => h('i', { title: `${dayLabel(r.day, true)} : ${r.n}`, style: `height:${Math.max(2, (r.n / max) * 100)}%;background:${color}` })));
+  }
+
+  /** Fenêtre de confirmation (remplace confirm()). */
+  function ask(message, { ok = 'Confirmer', danger = false } = {}) {
+    return new Promise((resolve) => {
+      const close = (v) => { veil.remove(); resolve(v); };
+      const yes = h('button', { type: 'button', class: `btn ${danger ? 'danger' : 'gold'}`, onclick: () => close(true) }, ok);
+      const veil = h('div', { class: 'modal-veil', onclick: (e) => { if (e.target === veil) close(false); } },
+        h('div', { class: 'modal', role: 'dialog', 'aria-modal': 'true' },
+          h('p', null, message),
+          h('div', { class: 'row end' }, h('button', { type: 'button', class: 'btn light', onclick: () => close(false) }, 'Annuler'), yes)));
+      document.body.append(veil);
+      yes.focus();
+    });
+  }
+
+  const kpi = (ic, value, label, { sub, to, tone } = {}) => {
+    const body = [h('span', { class: 'kpi-ico' }, icon(ic, 22)), h('span', { class: 'kpi-val' }, value), h('span', { class: 'kpi-lab' }, label), sub ? h('span', { class: 'kpi-sub' }, sub) : null];
+    return to ? h('a', { class: `kpi ${tone || ''}`, href: to }, body) : h('div', { class: `kpi ${tone || ''}` }, body);
+  };
+  const card = (title, body, { action, cls } = {}) => h('section', { class: `card ${cls || ''}` }, h('div', { class: 'card-head' }, h('h2', null, title), action || null), body);
+  const PAGE_NAMES = { '/': 'Accueil', '/services': 'Services', '/projets': 'Projets', '/partenaires': 'Partenaires', '/entreprises': 'Entreprises', '/investisseurs': 'Investisseurs', '/collaboration': 'Collaboration', '/a-propos': 'À propos', '/contact': 'Contact', '/galerie': 'Galerie', '/videos': 'Vidéos', '/engagements': 'Engagements' };
+  const pageName = (p) => PAGE_NAMES[p] || p;
+  const REQUEST_TYPE_LABELS = { contact: 'Contact', services: 'Services / devis', projets: 'Résidence Moderne', collaboration: 'Collaboration', investisseurs: 'Investisseurs' };
+  const REQUEST_STATUS = { nouveau: ['Nouvelle', 'new'], en_cours: ['En cours', 'doing'], traite: ['Traitée', 'done'] };
+  const statusBadge = (st) => h('span', { class: `badge st-${(REQUEST_STATUS[st] || [])[1] || 'new'}` }, (REQUEST_STATUS[st] || [st])[0]);
+  const LANG_NAMES = { fr: 'Français', en: 'English', es: 'Español', de: 'Deutsch', zh: '中文' };
+
   // ───────── Écrans ─────────
   function showLogin(message) {
     const email = h('input', { type: 'email', id: 'email', autocomplete: 'username', required: true });
     const password = h('input', { type: 'password', id: 'password', autocomplete: 'current-password', required: true });
     const error = h('div', { class: message ? 'notice error' : 'hidden' }, message || '');
-    const submit = h('button', { type: 'submit', class: 'btn gold' }, 'Se connecter');
+    const submit = h('button', { type: 'submit', class: 'btn gold wide' }, 'Se connecter');
     const form = h('form', {
+      class: 'login-card',
       onsubmit: (e) => {
         e.preventDefault();
         guarded(submit, async () => {
@@ -596,72 +742,280 @@
         });
       },
     },
-    h('p', { class: 'eyebrow' }, 'Groupe Ndoye Africa Holding'),
-    h('h1', null, 'Administration'),
+    h('h1', null, 'Connexion'),
+    h('p', { class: 'muted' }, 'Espace réservé à l’équipe de Groupe Ndoye Africa Holding.'),
     error,
     h('div', { class: 'field' }, h('label', { for: 'email' }, 'Adresse e-mail'), email),
     h('div', { class: 'field' }, h('label', { for: 'password' }, 'Mot de passe'), password),
     submit);
-    $app.replaceChildren(h('main', { class: 'login' }, form));
+    $app.replaceChildren(h('main', { class: 'login' },
+      h('div', { class: 'login-brand' }, h('img', { src: '/brand-light.png', alt: 'Groupe Ndoye Africa Holding' }), h('p', null, 'Administration de la plateforme'), h('small', null, 'Contenu, statistiques, demandes et utilisateurs')),
+      form));
     email.focus();
   }
 
+  const NAV = [
+    { group: null, items: [['', 'Tableau de bord', 'home']] },
+    { group: 'Activité', items: [['statistiques', 'Statistiques', 'chart'], ['demandes', 'Demandes', 'mail', 'requests'], ['utilisateurs', 'Utilisateurs', 'users']] },
+    {
+      group: 'Contenu du site',
+      items: [['textes', 'Textes et coordonnées', 'text'], ['services', 'Services', 'briefcase'], ['villas', 'Villas', 'villa'], ['projects', 'Projets', 'building'],
+        ['companies', 'Entreprises', 'grid'], ['partners', 'Partenaires', 'globe'], ['gallery', 'Galerie photo', 'image'], ['videos', 'Vidéos', 'play'], ['ads', 'Publicités', 'megaphone'], ['assistant', 'Assistant', 'chat']],
+    },
+    { group: 'Sécurité et compte', items: [['corbeille', 'Corbeille', 'trash'], ['historique', 'Historique', 'clock'], ['sauvegarde', 'Sauvegarde', 'download'], ['compte', 'Mot de passe', 'lock']] },
+  ];
+  const TITLES = Object.fromEntries(NAV.flatMap((g) => g.items.map(([k, l]) => [k, l])));
+
   let $main;
   let $side;
+  let $title;
+  const badges = {};
   function shell() {
-    const nav = h('nav');
-    const link = (hash, label) => h('a', { href: `#/${hash}` }, label);
-    nav.append(
-      link('', 'Tableau de bord'),
-      h('div', { class: 'group' }, 'Contenu'),
-      link('textes', 'Textes et coordonnées'),
-      ...Object.entries(COLLECTIONS).map(([k, v]) => link(k, v.label)),
-      h('div', { class: 'group' }, 'Sécurité des données'),
-      link('corbeille', 'Corbeille'),
-      link('historique', 'Historique'),
-      link('sauvegarde', 'Sauvegarde et import'),
-      h('div', { class: 'group' }, 'Compte'),
-      link('compte', 'Mot de passe'),
-    );
-    const logout = h('button', { type: 'button', class: 'btn light small', onclick: () => guarded(logout, async () => {
+    const nav = h('nav', { class: 'side-nav' });
+    for (const g of NAV) {
+      const box = h('div', { class: 'side-group' }, g.group ? h('span', { class: 'side-label' }, g.group) : null);
+      for (const [hash, label, ic, badge] of g.items) {
+        const b = badge ? h('span', { class: 'side-badge hidden' }) : null;
+        if (badge) badges[badge] = b;
+        box.append(h('a', { href: `#/${hash}`, class: 'side-link', 'data-key': hash }, icon(ic), h('span', null, label), b));
+      }
+      nav.append(box);
+    }
+    const logout = h('button', { type: 'button', class: 'side-link', onclick: () => guarded(logout, async () => {
       await api('/api/auth/logout', { method: 'POST' });
       state.csrf = '';
       showLogin();
-    }) }, 'Déconnexion');
-    $side = h('aside', { class: 'side' }, h('div', { class: 'brand' }, h('small', null, 'Administration'), 'Groupe Ndoye Africa Holding'), nav);
-    $main = h('div');
-    const top = h('div', { class: 'topbar' },
-      h('button', { type: 'button', class: 'btn light small burger', onclick: () => $side.classList.toggle('open') }, '☰ Menu'),
-      h('span', { class: 'muted' }, state.email),
-      h('span', { class: 'row' }, h('a', { class: 'btn light small', href: state.siteOrigin, target: '_blank', rel: 'noopener' }, 'Voir le site'), logout));
-    $app.replaceChildren(h('div', { class: 'layout' }, $side, h('main', { class: 'main' }, top, $main)));
+    }) }, icon('logout'), h('span', null, 'Se déconnecter'));
+    $side = h('aside', { class: 'side', 'aria-label': 'Menu de l’administration' },
+      h('div', { class: 'side-brand' }, h('img', { src: '/brand-light.png', alt: 'GNAH' }), h('span', null, 'Administration')),
+      nav,
+      h('div', { class: 'side-foot' }, h('a', { class: 'side-link', href: state.siteOrigin, target: '_blank', rel: 'noopener' }, icon('external'), h('span', null, 'Voir le site')), logout));
+    const veil = h('div', { class: 'side-veil', onclick: () => document.body.classList.remove('menu-open') });
+    $title = h('span', { class: 'top-title' }, 'Administration');
+    const initial = (state.email || '?').slice(0, 1).toUpperCase();
+    const top = h('header', { class: 'top' },
+      h('button', { type: 'button', class: 'icon-btn burger', 'aria-label': 'Menu', onclick: () => document.body.classList.toggle('menu-open') }, icon('menu', 22)),
+      $title,
+      h('a', { class: 'top-user', href: '#/compte' }, h('span', { class: 'avatar' }, initial), h('span', { class: 'top-mail' }, state.email)));
+    $main = h('div', { class: 'content' });
+    $app.replaceChildren(h('div', { class: 'shell' }, $side, veil, h('div', { class: 'main' }, top, $main)));
+    refreshBadges();
   }
 
+  async function refreshBadges() {
+    try {
+      const r = await api('/api/admin/requests?status=nouveau');
+      const b = badges.requests;
+      if (b) { b.textContent = r.total > 99 ? '99+' : String(r.total); b.classList.toggle('hidden', !r.total); }
+    } catch { /* sans conséquence */ }
+  }
+
+  /** En-tête de page : titre, sous-titre facultatif, actions. */
   function page(title, ...content) {
-    $main.replaceChildren(h('h1', null, title), ...content);
+    let sub = null;
+    let actions = null;
+    if (content[0] && content[0].__head) ({ sub, actions } = content.shift());
+    $main.replaceChildren(h('div', { class: 'page-head' }, h('div', null, h('h1', null, title), sub ? h('p', { class: 'muted' }, sub) : null), actions ? h('div', { class: 'row' }, actions) : null), ...content.filter((c) => c !== null && c !== undefined && c !== false));
     window.scrollTo(0, 0);
   }
+  const head = (sub, actions) => ({ __head: true, sub, actions });
 
+  // ───────── Tableau de bord ─────────
   async function viewDashboard() {
-    const o = await api('/api/admin/overview');
-    const card = (hash, n, label, extra) => h('div', { class: 'card' }, h('a', { href: `#/${hash}` }, h('div', { class: 'n' }, n), label, extra ? h('div', { class: 'muted' }, extra) : null));
-    const trashTotal = Object.values(o.trash || {}).reduce((a, b) => a + b, 0);
-    page('Tableau de bord',
-      h('p', { class: 'muted' }, 'Toutes les modifications sont publiées sur le site en une minute au plus. Rien n’est supprimé définitivement : la corbeille et l’historique permettent de tout rétablir.'),
-      h('div', { class: 'cards' },
-        card('services', o.services, 'Services'),
-        card('villas', o.villas, 'Villas'),
-        card('partners', `${o.partnersWorld} + ${o.partnersAfrica}`, 'Partenaires', 'mondiaux + pays africains'),
-        card('companies', o.companies, 'Entreprises'),
-        card('projects', o.projects, 'Projets'),
-        card('gallery', o.gallery, 'Photos'),
-        card('videos', o.videos, 'Vidéos'),
-        card('ads', o.ads, 'Publicités'),
-        card('textes', o.blocks, 'Blocs de texte'),
-        card('corbeille', trashTotal, 'Dans la corbeille')),
-      h('p'),
-      h('h2', null, 'Dernières modifications'),
-      historyTable(o.recent || [], false));
+    const [st, o] = await Promise.all([api('/api/admin/stats?days=30'), api('/api/admin/overview')]);
+    const v = st.visitors;
+    const hour = new Date().getHours();
+    const tiles = [
+      ['services', o.services, 'Services', 'briefcase'], ['villas', o.villas, 'Villas', 'villa'], ['projects', o.projects, 'Projets', 'building'],
+      ['companies', o.companies, 'Entreprises', 'grid'], ['partners', o.partnersWorld + o.partnersAfrica, 'Partenaires', 'globe'],
+      ['gallery', o.gallery, 'Photos', 'image'], ['videos', o.videos, 'Vidéos', 'play'], ['ads', o.ads, 'Publicités', 'megaphone'],
+    ];
+    page(`${hour < 18 ? 'Bonjour' : 'Bonsoir'} 👋`,
+      head(st.since ? `Activité de groupendoyeafrica.com — visites comptées depuis le ${dayLabel(st.since, true).replace(/\.$/, '')}` : 'Le comptage des visites démarre avec cette version du site : les premiers chiffres apparaîtront dès les prochaines visites.',
+        h('a', { class: 'btn light', href: '#/statistiques' }, icon('chart'), 'Statistiques détaillées')),
+      h('div', { class: 'kpis' },
+        kpi('eye', nf(v.today), 'Visiteurs aujourd’hui', { sub: `${nf(v.viewsToday)} pages vues`, to: '#/statistiques', tone: 'accent' }),
+        kpi('pulse', nf(v.online), 'En ligne maintenant', { sub: 'actifs ces 5 dernières minutes' }),
+        kpi('chart', nf(v.week), 'Visiteurs sur 7 jours', { sub: `${nf(v.period)} sur 30 jours`, to: '#/statistiques' }),
+        kpi('globe', nf(v.total), 'Visiteurs depuis le début', { sub: `${nf(v.viewsTotal)} pages vues au total` }),
+        kpi('users', nf(st.users.total), 'Utilisateurs inscrits', { sub: `+${nf(st.users.newInPeriod)} ces 30 jours`, to: '#/utilisateurs' }),
+        kpi('mail', nf(st.requests.new), 'Nouvelles demandes', { sub: `${nf(st.requests.total)} au total`, to: '#/demandes', tone: st.requests.new ? 'hot' : '' })),
+      card('Fréquentation — 30 derniers jours', lineChart(st.series, [
+        { key: 'visitors', label: 'Visiteurs', color: '#2F5D46', area: true },
+        { key: 'views', label: 'Pages vues', color: '#B5603B', width: 1.6, dash: '5 4' },
+      ])),
+      h('div', { class: 'two' },
+        card('D’où viennent les visiteurs', donut(st.sources)),
+        card('Appareils utilisés', donut(st.devices))),
+      h('div', { class: 'two' },
+        card('Pages les plus consultées', barList(st.topPages, { label: pageName })),
+        card('Dernières demandes', requestMiniList(st.requests.latest), { action: h('a', { class: 'link', href: '#/demandes' }, 'Tout voir') })),
+      card('Contenu du site', h('div', { class: 'tiles' }, tiles.map(([k, n, l, ic]) => h('a', { class: 'tile', href: `#/${k}` }, icon(ic, 22), h('strong', null, nf(n)), h('span', null, l)))),
+        { action: h('a', { class: 'link', href: state.siteOrigin, target: '_blank', rel: 'noopener' }, 'Ouvrir le site') }),
+      card('Dernières modifications', historyTable(o.recent || [], false), { action: h('a', { class: 'link', href: '#/historique' }, 'Historique complet') }));
+  }
+
+  function requestMiniList(items) {
+    if (!items?.length) return h('p', { class: 'muted small' }, 'Aucune demande pour le moment. Elles arriveront ici dès qu’un visiteur enverra un formulaire du site.');
+    return h('ul', { class: 'mini-list' }, items.map((r) => h('li', null, h('a', { href: `#/demandes/${r.id}` },
+      h('span', null, h('strong', null, r.contact?.name || '—'), h('small', null, `${REQUEST_TYPE_LABELS[r.type] || r.type} · ${fmtDate(r.createdAt)}`)), statusBadge(r.status)))));
+  }
+
+  // ───────── Statistiques ─────────
+  async function viewStats(days = 30) {
+    const st = await api(`/api/admin/stats?days=${days}`);
+    const v = st.visitors;
+    const ranges = h('div', { class: 'seg' }, [7, 30, 90, 365].map((d) => h('button', { type: 'button', class: d === st.days ? 'on' : '', onclick: () => viewStats(d) }, d === 365 ? '1 an' : `${d} jours`)));
+    const per = st.days === 365 ? 'sur 1 an' : `sur ${st.days} jours`;
+    page('Statistiques',
+      head('Comptage anonyme : aucune adresse IP n’est enregistrée et les robots (Google, etc.) ne sont pas comptés. Pays estimé d’après le fuseau horaire du visiteur.', ranges),
+      h('div', { class: 'kpis' },
+        kpi('eye', nf(v.period), `Visiteurs ${per}`, { tone: 'accent', sub: `${nf(v.today)} aujourd’hui` }),
+        kpi('text', nf(v.viewsPeriod), `Pages vues ${per}`, { sub: v.period ? `${(v.viewsPeriod / v.period).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} pages par visite` : '' }),
+        kpi('plus', nf(v.newInPeriod), `Nouveaux visiteurs ${per}`),
+        kpi('reply', nf(v.returning), 'Visiteurs revenus', { sub: 'venus au moins 2 jours différents' }),
+        kpi('globe', nf(v.total), 'Visiteurs depuis le début'),
+        kpi('pulse', nf(v.online), 'En ligne maintenant')),
+      card(`Visiteurs et pages vues — ${per}`, lineChart(st.series, [
+        { key: 'visitors', label: 'Visiteurs', color: '#2F5D46', area: true },
+        { key: 'views', label: 'Pages vues', color: '#B5603B', width: 1.6, dash: '5 4' },
+      ], { height: 280 })),
+      h('div', { class: 'three' },
+        card('Provenance', donut(st.sources)),
+        card('Appareils', donut(st.devices)),
+        card('Langue du site', donut(st.langs))),
+      h('div', { class: 'two' },
+        card('Pages les plus consultées', barList(st.topPages, { label: pageName })),
+        card('Pays (estimés)', barList(st.countries))),
+      h('div', { class: 'two' },
+        card(`Inscriptions ${per}`, h('div', null, h('p', { class: 'big' }, nf(st.users.newInPeriod), h('small', null, ` nouveaux utilisateurs · ${nf(st.users.total)} au total`)), miniColumns(st.users.series, '#2F5D46')), { action: h('a', { class: 'link', href: '#/utilisateurs' }, 'Voir les utilisateurs') }),
+        card('Demandes par formulaire', barList(Object.entries(st.requests.byType).map(([k, n]) => ({ label: REQUEST_TYPE_LABELS[k] || k, value: n })).filter((x) => x.value).sort((a, b) => b.value - a.value)), { action: h('a', { class: 'link', href: '#/demandes' }, 'Voir les demandes') })));
+  }
+
+  // ───────── Demandes ─────────
+  const REPLY = {
+    fr: (r, c) => ({ subject: `Votre demande ${r.ref} — Groupe Ndoye Africa Holding`, body: `Bonjour ${r.contact.name},\n\nNous vous remercions pour votre demande (réf. ${r.ref}) envoyée depuis notre site. Nous l’avons bien reçue et notre équipe vous recontactera très prochainement.\n\nCordialement,\n\nGroupe Ndoye Africa Holding\nWhatsApp : ${c.phone}\n${c.web}` }),
+    en: (r, c) => ({ subject: `Your request ${r.ref} — Groupe Ndoye Africa Holding`, body: `Hello ${r.contact.name},\n\nThank you for your request (ref. ${r.ref}) sent from our website. We have received it and our team will get back to you very shortly.\n\nKind regards,\n\nGroupe Ndoye Africa Holding\nWhatsApp: ${c.phone}\n${c.web}` }),
+  };
+
+  async function viewRequests(query = {}) {
+    const q = { status: '', type: '', q: '', page: 1, trash: '', ...query };
+    const params = new URLSearchParams(Object.entries(q).filter(([, v]) => v !== '' && v !== null));
+    const res = await api(`/api/admin/requests?${params}`);
+    const go = (patch) => viewRequests({ ...q, page: 1, ...patch });
+    const tabs = h('div', { class: 'seg' },
+      [['', 'Toutes'], ['nouveau', 'Nouvelles'], ['en_cours', 'En cours'], ['traite', 'Traitées']].map(([k, l]) =>
+        h('button', { type: 'button', class: q.status === k ? 'on' : '', onclick: () => go({ status: k }) }, l, k && res.byStatus?.[k] ? h('span', { class: 'count' }, res.byStatus[k]) : null)));
+    const type = h('select', { onchange: (e) => go({ type: e.target.value }) }, h('option', { value: '' }, 'Tous les formulaires'), Object.entries(REQUEST_TYPE_LABELS).map(([k, l]) => h('option', { value: k }, l)));
+    type.value = q.type;
+    const search = h('input', { type: 'search', placeholder: 'Rechercher (nom, e-mail, téléphone, référence…)', value: q.q });
+    search.addEventListener('keydown', (e) => { if (e.key === 'Enter') go({ q: search.value.trim() }); });
+    const rows = res.items.map((r) => h('tr', { class: r.status === 'nouveau' ? 'unread' : '', onclick: () => { location.hash = `#/demandes/${r.id}`; } },
+      h('td', null, h('strong', null, r.contact?.name || '—'), h('small', { class: 'muted block' }, r.contact?.email || '')),
+      h('td', null, REQUEST_TYPE_LABELS[r.type] || r.type, r.subject ? h('small', { class: 'muted block' }, r.subject) : null),
+      h('td', { class: 'nowrap' }, fmtDate(r.createdAt), h('small', { class: 'muted block' }, r.ref)),
+      h('td', null, statusBadge(r.status))));
+    const pager = res.pages > 1 ? h('div', { class: 'row pager' },
+      q.page > 1 ? h('button', { type: 'button', class: 'btn light small', onclick: () => viewRequests({ ...q, page: q.page - 1 }) }, '← Précédentes') : null,
+      h('span', { class: 'muted' }, `Page ${res.page} / ${res.pages}`),
+      q.page < res.pages ? h('button', { type: 'button', class: 'btn light small', onclick: () => viewRequests({ ...q, page: q.page + 1 }) }, 'Suivantes →') : null) : null;
+    page('Demandes',
+      head(`${nf(res.total)} demande(s). Chaque formulaire envoyé depuis le site arrive ici avec les coordonnées de l’utilisateur.`, h('button', { type: 'button', class: 'btn light', onclick: () => refreshBadges().then(() => viewRequests(q)) }, 'Actualiser')),
+      h('div', { class: 'toolbar' }, tabs, type, search),
+      res.items.length
+        ? h('div', { class: 'table-wrap' }, h('table', { class: 'table clickable' }, h('thead', null, h('tr', null, h('th', null, 'Client'), h('th', null, 'Formulaire'), h('th', null, 'Reçue le'), h('th', null, 'Statut'))), h('tbody', null, rows)))
+        : h('div', { class: 'empty' }, icon('mail', 32), h('p', null, q.q || q.status || q.type ? 'Aucune demande ne correspond à ces filtres.' : 'Aucune demande pour le moment.')),
+      pager);
+  }
+
+  async function viewRequest(id) {
+    const r = await api(`/api/admin/requests/${id}`);
+    const c = r.contact || {};
+    const contactInfo = { phone: state.contact.phone || '+221 77 972 92 92', web: 'www.groupendoyeafrica.com' };
+    const tpl = (REPLY[r.lang] || (r.lang && r.lang !== 'fr' ? REPLY.en : REPLY.fr))(r, contactInfo);
+    const mailto = `mailto:${encodeURIComponent(c.email)}?subject=${encodeURIComponent(tpl.subject)}&body=${encodeURIComponent(tpl.body)}`;
+    const wa = c.phone ? `https://wa.me/${c.phone.replace(/[^\d]/g, '')}` : '';
+    const status = h('select', null, Object.entries(REQUEST_STATUS).map(([k, [l]]) => h('option', { value: k }, l)));
+    status.value = r.status;
+    const notes = h('textarea', { placeholder: 'Notes internes (non visibles par le client)…' });
+    notes.value = r.notes || '';
+    const save = h('button', { type: 'button', class: 'btn gold', onclick: () => guarded(save, async () => {
+      await api(`/api/admin/requests/${r.id}`, { method: 'PATCH', body: { status: status.value, notes: notes.value } });
+      toast('Demande mise à jour.');
+      refreshBadges();
+    }) }, 'Enregistrer');
+    const reply = h('a', { class: 'btn gold', href: mailto, onclick: () => {
+      api(`/api/admin/requests/${r.id}`, { method: 'PATCH', body: { replied: true, ...(r.status === 'nouveau' ? { status: 'en_cours' } : {}) } }).then(() => refreshBadges()).catch(() => {});
+    } }, icon('reply'), 'Répondre par e-mail');
+    const trash = h('button', { type: 'button', class: 'btn danger light', onclick: async () => {
+      if (!(await ask('Mettre cette demande à la corbeille ? Elle pourra être restaurée.', { ok: 'Mettre à la corbeille', danger: true }))) return;
+      guarded(trash, async () => { await api(`/api/admin/requests/${r.id}`, { method: 'DELETE' }); toast('Demande mise à la corbeille.'); refreshBadges(); location.hash = '#/demandes'; });
+    } }, icon('trash'), 'Corbeille');
+    const line = (label, value, href) => (value ? h('div', { class: 'kv' }, h('span', null, label), href ? h('a', { href, target: href.startsWith('http') ? '_blank' : null, rel: 'noopener' }, value) : h('b', null, value)) : null);
+    page(`Demande ${r.ref}`,
+      head(`${REQUEST_TYPE_LABELS[r.type] || r.type} · reçue le ${fmtDate(r.createdAt)}${r.repliedAt ? ` · réponse envoyée le ${fmtDate(r.repliedAt)}` : ''}`, h('a', { class: 'btn light', href: '#/demandes' }, '← Toutes les demandes')),
+      h('div', { class: 'two wide-left' },
+        h('div', null,
+          card('Message', h('div', null,
+            r.subject ? h('p', null, h('strong', null, r.subject)) : null,
+            r.message ? h('p', { class: 'pre' }, r.message) : null,
+            r.fields?.length ? h('div', { class: 'fields' }, r.fields.map((f) => line(f.label, f.value))) : null)),
+          card('Suivi', h('div', null, h('div', { class: 'field' }, h('label', null, 'Statut'), status), h('div', { class: 'field' }, h('label', null, 'Notes internes'), notes), h('div', { class: 'row' }, save, trash)))),
+        card('Client', h('div', null,
+          h('div', { class: 'client' }, h('span', { class: 'avatar big' }, (c.name || '?').slice(0, 1).toUpperCase()), h('div', null, h('strong', null, c.name), h('small', { class: 'muted block' }, r.userRequests > 1 ? `${r.userRequests} demandes envoyées` : 'Première demande'))),
+          line('E-mail', c.email, `mailto:${c.email}`),
+          line('Téléphone', c.phone, c.phone ? `tel:${c.phone.replace(/[^\d+]/g, '')}` : ''),
+          line('Pays', c.country),
+          line('Langue du site', LANG_NAMES[r.lang] || r.lang),
+          line('Envoyée depuis', r.page ? pageName(r.page) : ''),
+          h('div', { class: 'stack' }, reply, wa ? h('a', { class: 'btn light', href: wa, target: '_blank', rel: 'noopener' }, icon('phone'), 'Écrire sur WhatsApp') : null,
+            r.user ? h('a', { class: 'btn light', href: `#/utilisateurs/${r.user}` }, icon('users'), 'Fiche utilisateur') : null),
+          h('p', { class: 'muted small' }, '« Répondre par e-mail » ouvre votre messagerie avec un message d’accusé de réception déjà rédigé, que vous pouvez compléter.')))));
+  }
+
+  // ───────── Utilisateurs ─────────
+  async function viewUsers(query = {}) {
+    const q = { q: '', page: 1, ...query };
+    const params = new URLSearchParams(Object.entries(q).filter(([, v]) => v !== ''));
+    const res = await api(`/api/admin/users?${params}`);
+    const search = h('input', { type: 'search', placeholder: 'Rechercher (nom, e-mail, téléphone, pays)…', value: q.q });
+    search.addEventListener('keydown', (e) => { if (e.key === 'Enter') viewUsers({ q: search.value.trim() }); });
+    const exportBtn = h('button', { type: 'button', class: 'btn light', onclick: () => guarded(exportBtn, async () => {
+      const r = await fetch('/api/admin/users/export.csv', { credentials: 'same-origin' });
+      if (!r.ok) throw new Error('Export impossible.');
+      const url = URL.createObjectURL(await r.blob());
+      const a = h('a', { href: url, download: `utilisateurs-gnah-${new Date().toISOString().slice(0, 10)}.csv` });
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }) }, icon('download'), 'Exporter (Excel)');
+    const rows = res.items.map((u) => h('tr', { onclick: () => { location.hash = `#/utilisateurs/${u.id}`; } },
+      h('td', null, h('div', { class: 'client' }, h('span', { class: 'avatar' }, (u.name || '?').slice(0, 1).toUpperCase()), h('div', null, h('strong', null, u.name), h('small', { class: 'muted block' }, u.email)))),
+      h('td', null, u.phone || '—'), h('td', null, u.country || '—'), h('td', { class: 'num' }, nf(u.requests)), h('td', { class: 'nowrap' }, fmtDate(u.createdAt))));
+    page('Utilisateurs',
+      head(`${nf(res.total)} utilisateur(s) inscrit(s). L’inscription se fait au moment d’envoyer un formulaire du site (nom, e-mail, téléphone, pays, avec consentement).`, exportBtn),
+      h('div', { class: 'toolbar' }, search),
+      res.items.length
+        ? h('div', { class: 'table-wrap' }, h('table', { class: 'table clickable' }, h('thead', null, h('tr', null, h('th', null, 'Utilisateur'), h('th', null, 'Téléphone'), h('th', null, 'Pays'), h('th', { class: 'num' }, 'Demandes'), h('th', null, 'Inscrit le'))), h('tbody', null, rows)))
+        : h('div', { class: 'empty' }, icon('users', 32), h('p', null, q.q ? 'Aucun utilisateur ne correspond.' : 'Aucun utilisateur inscrit pour le moment.')),
+      res.pages > 1 ? h('div', { class: 'row pager' },
+        q.page > 1 ? h('button', { type: 'button', class: 'btn light small', onclick: () => viewUsers({ ...q, page: q.page - 1 }) }, '← Précédents') : null,
+        h('span', { class: 'muted' }, `Page ${res.page} / ${res.pages}`),
+        q.page < res.pages ? h('button', { type: 'button', class: 'btn light small', onclick: () => viewUsers({ ...q, page: q.page + 1 }) }, 'Suivants →') : null) : null);
+  }
+
+  async function viewUser(id) {
+    const u = await api(`/api/admin/users/${id}`);
+    const line = (label, value, href) => (value ? h('div', { class: 'kv' }, h('span', null, label), href ? h('a', { href }, value) : h('b', null, value)) : null);
+    page(u.name,
+      head(`Inscrit le ${fmtDate(u.createdAt)} · dernière activité le ${fmtDate(u.lastSeenAt)}`, h('a', { class: 'btn light', href: '#/utilisateurs' }, '← Tous les utilisateurs')),
+      h('div', { class: 'two' },
+        card('Coordonnées', h('div', null,
+          line('E-mail', u.email, `mailto:${u.email}`),
+          line('Téléphone', u.phone, u.phone ? `tel:${u.phone.replace(/[^\d+]/g, '')}` : ''),
+          line('Pays', u.country), line('Langue du site', LANG_NAMES[u.lang] || u.lang), line('Consentement donné le', fmtDate(u.consentAt)),
+          u.phone ? h('div', { class: 'stack' }, h('a', { class: 'btn light', href: `https://wa.me/${u.phone.replace(/[^\d]/g, '')}`, target: '_blank', rel: 'noopener' }, icon('phone'), 'Écrire sur WhatsApp')) : null)),
+        card(`Demandes (${u.list.length})`, u.list.length ? h('ul', { class: 'mini-list' }, u.list.map((r) => h('li', null, h('a', { href: `#/demandes/${r.id}` },
+          h('span', null, h('strong', null, REQUEST_TYPE_LABELS[r.type] || r.type), h('small', null, `${r.ref} · ${fmtDate(r.createdAt)}`)), statusBadge(r.status))))) : h('p', { class: 'muted small' }, 'Aucune demande envoyée.'))));
   }
 
   async function viewCollection(name) {
@@ -681,8 +1035,8 @@
         toast(doc.active ? 'Masqué sur le site.' : 'Affiché sur le site.');
         route();
       }) }, doc.active ? 'Masquer' : 'Afficher');
-      const trash = h('button', { type: 'button', class: 'btn danger small', onclick: () => {
-        if (!confirm('Mettre cet élément à la corbeille ? Il pourra être restauré à tout moment.')) return;
+      const trash = h('button', { type: 'button', class: 'btn danger small', onclick: async () => {
+        if (!(await ask('Mettre cet élément à la corbeille ? Il pourra être restauré à tout moment.', { ok: 'Mettre à la corbeille', danger: true }))) return;
         guarded(trash, async () => {
           await api(`/api/admin/${name}/${doc.id}`, { method: 'DELETE' });
           toast('Élément mis à la corbeille.');
@@ -699,10 +1053,16 @@
           toggle, trash,
           h('a', { class: 'btn light small', href: `#/historique/${name}/${doc.id}` }, 'Historique'))));
     });
+    const search = h('input', { type: 'search', placeholder: 'Filtrer la liste…' });
+    search.addEventListener('input', () => {
+      const q = search.value.trim().toLowerCase();
+      for (const row of list.children) row.classList.toggle('hidden', Boolean(q) && !row.textContent.toLowerCase().includes(q));
+    });
     page(spec.label,
-      h('div', { class: 'row' }, h('a', { class: 'btn gold', href: `#/${name}/nouveau` }, '+ Ajouter'), h('span', { class: 'muted' }, `${items.length} élément(s) — l’ordre ici est celui du site.`)),
+      head(`${items.length} élément(s) — l’ordre ici est celui du site. Les modifications sont en ligne en une minute au plus.`, h('a', { class: 'btn gold', href: `#/${name}/nouveau` }, icon('plus'), 'Ajouter')),
       name === 'gallery' ? galleryBatch() : null,
-      h('p'), list);
+      items.length > 6 ? h('div', { class: 'toolbar' }, search) : null,
+      items.length ? list : h('div', { class: 'empty' }, icon('grid', 32), h('p', null, 'Rien pour le moment. Cliquez sur « Ajouter ».')));
   }
 
   /** Galerie : envoi de plusieurs photos d'un coup, dans une même catégorie (légendes modifiables ensuite). */
@@ -802,6 +1162,17 @@
           h('div', { class: 'actions row' }, restore));
       })));
     }
+    const trashedRequests = await api('/api/admin/requests?trash=1').catch(() => ({ items: [] }));
+    if (trashedRequests.items.length) {
+      sections.push(h('h2', null, 'Demandes'), h('div', { class: 'list' }, trashedRequests.items.map((r) => {
+        const restore = h('button', { type: 'button', class: 'btn small', onclick: () => guarded(restore, async () => {
+          await api(`/api/admin/requests/${r.id}/restore`, { method: 'POST' });
+          toast('Demande restaurée.');
+          route();
+        }) }, 'Restaurer');
+        return h('div', { class: 'item' }, h('div', { class: 'thumb' }), h('div', { class: 'title' }, `${r.contact?.name || '—'} — ${REQUEST_TYPE_LABELS[r.type] || r.type}`, h('div', { class: 'muted' }, `${r.ref} · mise à la corbeille le ${fmtDate(r.deletedAt)}`)), h('div', { class: 'actions row' }, restore));
+      })));
+    }
     page('Corbeille',
       h('p', { class: 'muted' }, 'Les éléments retirés du site restent ici et peuvent être restaurés à tout moment. Rien n’est effacé définitivement.'),
       ...(sections.length ? sections : [h('p', null, 'La corbeille est vide.')]));
@@ -814,8 +1185,8 @@
       h('tbody', null, items.map((r) => {
         const isBlock = r.target.startsWith('block:');
         const canRevert = withRevert && (isBlock ? r.action !== 'import' : Boolean(r.docId) || r.action === 'reorder');
-        const revert = h('button', { type: 'button', class: 'btn light small', onclick: () => {
-          if (!confirm('Rétablir l’état d’avant cette modification ? L’état actuel sera lui-même gardé dans l’historique.')) return;
+        const revert = h('button', { type: 'button', class: 'btn light small', onclick: async () => {
+          if (!(await ask('Rétablir l’état d’avant cette modification ? L’état actuel sera lui-même gardé dans l’historique.', { ok: 'Rétablir' }))) return;
           guarded(revert, async () => {
             await api(`/api/admin/history/${r.id}/revert`, { method: 'POST' });
             toast('Version rétablie.');
@@ -907,11 +1278,15 @@
   async function route() {
     if (!$main) return;
     const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
-    $side.classList.remove('open');
-    for (const a of $side.querySelectorAll('nav a')) a.classList.toggle('on', a.getAttribute('href') === `#/${parts[0] || ''}`);
+    document.body.classList.remove('menu-open');
+    for (const el of $side.querySelectorAll('.side-link[data-key]')) el.classList.toggle('on', el.dataset.key === (parts[0] || ''));
     const [section, a, b] = parts;
+    if ($title) $title.textContent = TITLES[section || ''] || 'Administration';
     await guarded(null, async () => {
       if (!section) return viewDashboard();
+      if (section === 'statistiques') return viewStats();
+      if (section === 'demandes') return a ? viewRequest(a) : viewRequests();
+      if (section === 'utilisateurs') return a ? viewUser(a) : viewUsers();
       if (section === 'textes') return a && BLOCKS[a] ? viewBlock(a) : viewBlocks();
       if (section === 'corbeille') return viewTrash();
       if (section === 'historique') return viewHistory(a, b);
@@ -926,6 +1301,8 @@
   async function start() {
     const cfg = await api('/api/admin/config').catch(() => null);
     if (cfg?.siteOrigin) state.siteOrigin = cfg.siteOrigin;
+    const site = await api('/api/admin/blocks/site').catch(() => null);
+    if (site?.data) state.contact = site.data;
     shell();
     await route();
   }

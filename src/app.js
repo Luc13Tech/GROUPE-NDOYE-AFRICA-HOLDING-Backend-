@@ -7,6 +7,7 @@ import mongoose from 'mongoose';
 import { fileURLToPath } from 'node:url';
 import { env } from './config/env.js';
 import { originGuard } from './middleware/auth.js';
+import visitorRoutes from './routes/visitors.js';
 import { errorHandler, notFound } from './middleware/errorHandler.js';
 import { apiLimiter } from './middleware/rateLimit.js';
 import { sanitizeInput } from './middleware/sanitize.js';
@@ -59,6 +60,8 @@ export function createApp() {
   });
 
   app.use(compression());
+  // Envois du site public (pages vues, inscription, demandes) : leurs propres limites et origines.
+  app.use('/api', (req, res, next) => (/^\/(track|visitors\/register|requests)$/.test(req.path) ? visitorRoutes(req, res, next) : next()));
   app.use(
     '/api',
     cors({

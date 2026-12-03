@@ -16,6 +16,7 @@ import { HttpError } from '../utils/httpError.js';
 import { parseBlock } from '../utils/validators.js';
 import { crudRouter, labelOf } from './crud.js';
 import uploadsRouter from './uploads.js';
+import activityRouter from './adminActivity.js';
 
 const router = Router();
 const ID_RE = /^[a-f0-9]{24}$/i;
@@ -27,6 +28,9 @@ router.use((_req, res, next) => {
   next();
 });
 router.use(requireAuth, adminLimiter);
+
+// Statistiques, demandes et utilisateurs inscrits.
+router.use(activityRouter);
 
 // Réglages utiles à l'interface (aperçu des images du site, liens vers le site public).
 router.get('/config', (_req, res) => {
