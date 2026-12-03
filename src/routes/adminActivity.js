@@ -117,11 +117,12 @@ router.get(
   asyncHandler(async (req, res) => {
     const filter = userFilter(qstr(req.query.q));
     const page = pageOf(req.query.page);
-    const [items, total] = await Promise.all([
+    const [items, total, verified] = await Promise.all([
       SiteUser.find(filter).sort({ createdAt: -1 }).skip((page - 1) * PAGE).limit(PAGE),
       SiteUser.countDocuments(filter),
+      SiteUser.countDocuments({ deletedAt: null, verifiedAt: mongoose.trusted({ $ne: null }) }),
     ]);
-    res.json({ items, total, page, pages: Math.max(1, Math.ceil(total / PAGE)) });
+    res.json({ items, total, verified, page, pages: Math.max(1, Math.ceil(total / PAGE)) });
   })
 );
 
@@ -136,8 +137,8 @@ router.get(
       return `"${s.replace(/"/g, '""')}"`;
     };
     const date = (d) => (d ? new Date(d).toISOString().slice(0, 10) : '');
-    const rows = [['Nom', 'E-mail', 'Téléphone', 'Pays', 'Langue', 'Demandes', 'Inscrit le', 'Dernière activité']]
-      .concat(users.map((u) => [u.name, u.email, u.phone, u.country, u.lang, u.requests, date(u.createdAt), date(u.lastSeenAt)]))
+    const rows = [['Nom', 'E-mail', 'Téléphone', 'Pays', 'Langue', 'Demandes', 'Inscrit le', 'Dernière activité', 'Espace client activé le', 'Dernière connexion']]
+      .concat(users.map((u) => [u.name, u.email, u.phone, u.country, u.lang, u.requests, date(u.createdAt), date(u.lastSeenAt), date(u.verifiedAt), date(u.lastLoginAt)]))
       .map((r) => r.map(cell).join(';'))
       .join('\r\n');
     res.set('Content-Type', 'text/csv; charset=utf-8');

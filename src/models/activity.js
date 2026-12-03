@@ -61,11 +61,22 @@ const siteUserSchema = new mongoose.Schema(
     consentAt: { type: Date, required: true },
     lastSeenAt: { type: Date, default: Date.now },
     requests: { type: Number, default: 0 },
+    // Espace client : connexion par code à 6 chiffres envoyé par e-mail (le code n'est gardé qu'haché).
+    verifiedAt: { type: Date, default: null }, // première connexion réussie = adresse e-mail confirmée
+    lastLoginAt: { type: Date, default: null },
+    logins: { type: Number, default: 0 },
+    tokenVersion: { type: Number, default: 0 }, // incrémenté pour fermer toutes les sessions
+    loginCode: {
+      hash: { type: String, default: '', select: false },
+      expiresAt: { type: Date, default: null, select: false },
+      tries: { type: Number, default: 0, select: false },
+      sentAt: { type: Date, default: null, select: false },
+    },
     deletedAt: { type: Date, default: null, index: true },
   },
   { ...opts, timestamps: true }
 );
-siteUserSchema.set('toJSON', { transform: (_d, r) => { r.id = String(r._id); delete r._id; return r; } });
+siteUserSchema.set('toJSON', { transform: (_d, r) => { r.id = String(r._id); delete r._id; delete r.loginCode; delete r.tokenVersion; return r; } });
 export const SiteUser = mongoose.model('SiteUser', siteUserSchema);
 
 export const REQUEST_TYPES = ['contact', 'services', 'projets', 'collaboration', 'investisseurs'];

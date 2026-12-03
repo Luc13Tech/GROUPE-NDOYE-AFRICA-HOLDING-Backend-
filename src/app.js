@@ -60,8 +60,10 @@ export function createApp() {
   });
 
   app.use(compression());
-  // Envois du site public (pages vues, inscription, demandes) : leurs propres limites et origines.
-  app.use('/api', (req, res, next) => (/^\/(track|visitors\/register|requests)$/.test(req.path) ? visitorRoutes(req, res, next) : next()));
+  // Envois du site public (pages vues, inscription, demandes, espace client) : leurs propres limites et origines.
+  app.use('/api', (req, res, next) =>
+    /^\/(track|visitors\/register|requests|client\/(register|code|verify|me|logout))$/.test(req.path) ? visitorRoutes(req, res, next) : next()
+  );
   app.use(
     '/api',
     cors({

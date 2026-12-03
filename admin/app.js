@@ -990,12 +990,14 @@
     }) }, icon('download'), 'Exporter (Excel)');
     const rows = res.items.map((u) => h('tr', { onclick: () => { location.hash = `#/utilisateurs/${u.id}`; } },
       h('td', null, h('div', { class: 'client' }, h('span', { class: 'avatar' }, (u.name || '?').slice(0, 1).toUpperCase()), h('div', null, h('strong', null, u.name), h('small', { class: 'muted block' }, u.email)))),
-      h('td', null, u.phone || '—'), h('td', null, u.country || '—'), h('td', { class: 'num' }, nf(u.requests)), h('td', { class: 'nowrap' }, fmtDate(u.createdAt))));
+      h('td', null, u.phone || '—'), h('td', null, u.country || '—'), h('td', { class: 'num' }, nf(u.requests)),
+      h('td', null, u.verifiedAt ? h('span', { class: 'badge st-done', title: u.lastLoginAt ? `Dernière connexion le ${fmtDate(u.lastLoginAt)}` : '' }, 'Activé') : h('span', { class: 'muted small' }, 'Non activé')),
+      h('td', { class: 'nowrap' }, fmtDate(u.createdAt))));
     page('Utilisateurs',
-      head(`${nf(res.total)} utilisateur(s) inscrit(s). L’inscription se fait au moment d’envoyer un formulaire du site (nom, e-mail, téléphone, pays, avec consentement).`, exportBtn),
+      head(`${nf(res.total)} utilisateur(s) inscrit(s), dont ${nf(res.verified ?? 0)} avec l’espace client activé. L’inscription se fait depuis l’icône de compte du site ou au moment d’envoyer un formulaire ; l’espace client est activé à la première connexion par code e-mail.`, exportBtn),
       h('div', { class: 'toolbar' }, search),
       res.items.length
-        ? h('div', { class: 'table-wrap' }, h('table', { class: 'table clickable' }, h('thead', null, h('tr', null, h('th', null, 'Utilisateur'), h('th', null, 'Téléphone'), h('th', null, 'Pays'), h('th', { class: 'num' }, 'Demandes'), h('th', null, 'Inscrit le'))), h('tbody', null, rows)))
+        ? h('div', { class: 'table-wrap' }, h('table', { class: 'table clickable' }, h('thead', null, h('tr', null, h('th', null, 'Utilisateur'), h('th', null, 'Téléphone'), h('th', null, 'Pays'), h('th', { class: 'num' }, 'Demandes'), h('th', null, 'Espace client'), h('th', null, 'Inscrit le'))), h('tbody', null, rows)))
         : h('div', { class: 'empty' }, icon('users', 32), h('p', null, q.q ? 'Aucun utilisateur ne correspond.' : 'Aucun utilisateur inscrit pour le moment.')),
       res.pages > 1 ? h('div', { class: 'row pager' },
         q.page > 1 ? h('button', { type: 'button', class: 'btn light small', onclick: () => viewUsers({ ...q, page: q.page - 1 }) }, '← Précédents') : null,
@@ -1013,6 +1015,8 @@
           line('E-mail', u.email, `mailto:${u.email}`),
           line('Téléphone', u.phone, u.phone ? `tel:${u.phone.replace(/[^\d+]/g, '')}` : ''),
           line('Pays', u.country), line('Langue du site', LANG_NAMES[u.lang] || u.lang), line('Consentement donné le', fmtDate(u.consentAt)),
+          line('Espace client', u.verifiedAt ? `activé le ${fmtDate(u.verifiedAt)}` : 'pas encore activé (aucune connexion par code)'),
+          u.lastLoginAt ? line('Dernière connexion', `${fmtDate(u.lastLoginAt)} · ${nf(u.logins || 0)} connexion(s)`) : null,
           u.phone ? h('div', { class: 'stack' }, h('a', { class: 'btn light', href: `https://wa.me/${u.phone.replace(/[^\d]/g, '')}`, target: '_blank', rel: 'noopener' }, icon('phone'), 'Écrire sur WhatsApp')) : null)),
         card(`Demandes (${u.list.length})`, u.list.length ? h('ul', { class: 'mini-list' }, u.list.map((r) => h('li', null, h('a', { href: `#/demandes/${r.id}` },
           h('span', null, h('strong', null, REQUEST_TYPE_LABELS[r.type] || r.type), h('small', null, `${r.ref} · ${fmtDate(r.createdAt)}`)), statusBadge(r.status))))) : h('p', { class: 'muted small' }, 'Aucune demande envoyée.'))));

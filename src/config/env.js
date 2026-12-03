@@ -22,6 +22,12 @@ export const env = {
     apiKey: get('CLOUDINARY_API_KEY'),
     apiSecret: get('CLOUDINARY_API_SECRET'),
   },
+  // E-mails (codes de connexion de l'espace client) : clé saisie uniquement dans Render.
+  mail: {
+    apiKey: get('BREVO_API_KEY'),
+    from: get('MAIL_FROM', 'Contact@groupendoyeafrica.com'),
+    fromName: get('MAIL_FROM_NAME', 'Groupe Ndoye Africa Holding'),
+  },
   admin: {
     email: get('ADMIN_EMAIL').toLowerCase(),
     password: String(process.env.ADMIN_PASSWORD ?? ''),
