@@ -6,8 +6,12 @@ const keys = ['title', 'desc'];
 
 const schema = new mongoose.Schema(
   {
-    platform: { type: String, enum: VIDEO_PLATFORMS, required: true },
-    url: linkField({ required: true }),
+    // Fichier vidéo envoyé depuis l'administration (Cloudinary) : c'est lui que le site lit.
+    video: assetUrl(),
+    videoPublicId: publicIdField,
+    // Anciennes fiches « lien externe » : conservées en base, plus affichées sur le site.
+    platform: { type: String, enum: VIDEO_PLATFORMS },
+    url: linkField(),
     thumbnail: assetUrl(),
     thumbnailPublicId: publicIdField,
     fallback: assetUrl(),
@@ -21,5 +25,10 @@ const schema = new mongoose.Schema(
   },
   baseOptions
 );
+
+schema.pre('validate', function requireSource(next) {
+  if (!this.video && !this.url) this.invalidate('video', 'Envoyez un fichier vidéo.');
+  next();
+});
 
 export const Video = mongoose.model('Video', schema);

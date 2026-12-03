@@ -12,6 +12,7 @@
       "lng": -17.5056343,
       "mapsUrl": "https://maps.app.goo.gl/1WTmNK7RZsvA68HC7",
       "social": {
+        "youtube": "",
         "facebook": "https://www.facebook.com/groupendoyeafricaholding",
         "instagram": "https://www.instagram.com/assanedesignconception",
         "tiktok": "https://www.tiktok.com/@assane.design.con",
@@ -2279,116 +2280,7 @@
       "de": "Gebäude der Modernen Residenz — Moderne Tagesfassade"
     }
   ],
-  "videos": [
-    {
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=VOTRE_LIEN_ICI",
-      "thumbnail": "/Images/yaye-dia/cite-vue-aerienne.jpg",
-      "fallback": "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800&q=85",
-      "duration": "2:45",
-      "fr": {
-        "title": "Résidence Moderne — Présentation Officielle",
-        "desc": "Découvrez en vidéo notre programme immobilier d'exception : 300 villas haut standing en Région de Thiès, Sénégal."
-      },
-      "en": {
-        "title": "Modern Residence — Official Presentation",
-        "desc": "Discover our exceptional real estate programme in video: 300 high-end villas in the Thiès Region, Senegal."
-      },
-      "es": {
-        "title": "Residencia Moderna — Presentación Oficial",
-        "desc": "Descubra en video nuestro excepcional programa inmobiliario: 300 villas de alto standing en la Región de Thiès, Senegal."
-      },
-      "de": {
-        "title": "Moderne Residenz — Offizielle Präsentation",
-        "desc": "Entdecken Sie unser außergewöhnliches Immobilienprogramm im Video: 300 hochwertige Villen in der Thiès-Region, Senegal."
-      },
-      "zh": {
-        "title": "现代住宅 — 官方介绍",
-        "desc": "通过视频探索我们卓越的房地产项目：塞内加尔蒂耶斯地区的300栋高档别墅。"
-      }
-    },
-    {
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@assane.design.con",
-      "thumbnail": "/Images/yaye-dia/villa-f4duplex-nuit.jpg",
-      "fallback": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=85",
-      "duration": "0:58",
-      "fr": {
-        "title": "Résidence Moderne — Vue Nuit Spectaculaire",
-        "desc": "La Résidence Moderne illuminée de nuit. Nos villas F4 Duplex dans toute leur splendeur sous un ciel étoilé."
-      },
-      "en": {
-        "title": "Modern Residence — Spectacular Night View",
-        "desc": "Modern Residence illuminated at night. Our F4 Duplex villas in all their splendour under a starry sky."
-      },
-      "es": {
-        "title": "Residencia Moderna — Vista Nocturna Espectacular",
-        "desc": "La Residencia Moderna iluminada de noche. Nuestras villas F4 Dúplex en todo su esplendor bajo un cielo estrellado."
-      },
-      "de": {
-        "title": "Moderne Residenz — Spektakuläre Nachtansicht",
-        "desc": "Die Moderne Residenz bei Nacht beleuchtet. Unsere F4 Duplex Villen in voller Pracht unter einem Sternenhimmel."
-      },
-      "zh": {
-        "title": "现代住宅 — 壮观夜景",
-        "desc": "夜幕下灯火璧煌的现代住宅。我们的F4复式别墅在星空下尽显华丽风采。"
-      }
-    },
-    {
-      "platform": "facebook",
-      "url": "https://www.facebook.com/groupendoyeafricaholding",
-      "thumbnail": "/Images/yaye-dia/cite-plan-top.jpg",
-      "fallback": "https://images.unsplash.com/photo-1545987796-200677ee1011?w=800&q=85",
-      "duration": "4:10",
-      "fr": {
-        "title": "Plan Masse — 300 Villas Tracées",
-        "desc": "Vue aérienne du plan masse de la Résidence Moderne. 300 villas soigneusement tracées sur 225 m² chacune."
-      },
-      "en": {
-        "title": "Site Plan — 300 Plotted Villas",
-        "desc": "Aerial view of the Modern Residence site plan. 300 carefully plotted villas on 225 m² each."
-      },
-      "es": {
-        "title": "Plan de Masa — 300 Villas Trazadas",
-        "desc": "Vista aérea del plan de masa de la Residencia Moderna. 300 villas cuidadosamente trazadas en 225 m² cada una."
-      },
-      "de": {
-        "title": "Lageplan — 300 Geplante Villen",
-        "desc": "Luftaufnahme des Lageplans der Modernen Residenz. 300 sorgfältig geplante Villen auf je 225 m²."
-      },
-      "zh": {
-        "title": "总平面图 — 300栋规划别墅",
-        "desc": "现代住宅总平面图鸟瞰图。300栋精心规划的别墅，每栋占地225平方米。"
-      }
-    },
-    {
-      "platform": "instagram",
-      "url": "https://www.instagram.com/assanedesignconception",
-      "thumbnail": "/Images/yaye-dia/cite-commodites-vue.jpg",
-      "fallback": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=85",
-      "duration": "1:30",
-      "fr": {
-        "title": "Commodités — Une Cité Complète",
-        "desc": "Complexe sportif, terrain omnisports, mosquée, centre commercial, district sanitaire — tout ce dont vous avez besoin."
-      },
-      "en": {
-        "title": "Amenities — A Complete City",
-        "desc": "Sports complex, multi-purpose field, mosque, shopping centre, health district — everything you need."
-      },
-      "es": {
-        "title": "Comodidades — Una Ciudad Completa",
-        "desc": "Complejo deportivo, campo polideportivo, mezquita, centro comercial, distrito sanitario: todo lo que necesita."
-      },
-      "de": {
-        "title": "Annehmlichkeiten — Eine vollständige Stadt",
-        "desc": "Sportkomplex, Mehrzweckspielfeld, Moschee, Einkaufszentrum, Gesundheitsbezirk — alles was Sie brauchen."
-      },
-      "zh": {
-        "title": "配套设施 — 一座完整的城市",
-        "desc": "体育中心、多功能运动场、清真寺、购物中心、医疗区 — 应有尽有。"
-      }
-    }
-  ],
+  "videos": [],
   "ads": [],
   "assistant": [
     {

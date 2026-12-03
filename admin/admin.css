@@ -92,3 +92,8 @@ textarea { min-height: 84px; resize: vertical; }
 #toast { position: fixed; right: 16px; bottom: 16px; z-index: 50; max-width: min(420px, calc(100vw - 32px)); }
 #toast div { background: var(--ink); color: var(--ivory); padding: 10px 14px; border-radius: 6px; margin-top: 8px; }
 #toast div.error { background: var(--danger); }
+
+/* Vidéos */
+.video-field video { width: 100%; max-width: 560px; max-height: 320px; background: #000; border-radius: 6px; margin-bottom: 8px; }
+.progress { height: 8px; background: var(--sand); border-radius: 99px; overflow: hidden; margin: 8px 0; max-width: 560px; }
+.progress i { display: block; height: 100%; width: 0; background: var(--forest); transition: width .2s; }

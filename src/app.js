@@ -32,6 +32,7 @@ export function createApp() {
           styleSrc: ["'self'"],
           imgSrc: ["'self'", 'data:', 'blob:', 'https://res.cloudinary.com', 'https://images.unsplash.com', ...env.origins],
           connectSrc: ["'self'", 'https://api.cloudinary.com'],
+          mediaSrc: ["'self'", 'blob:', 'https://res.cloudinary.com'],
           fontSrc: ["'self'"],
           objectSrc: ["'none'"],
           baseUri: ["'none'"],

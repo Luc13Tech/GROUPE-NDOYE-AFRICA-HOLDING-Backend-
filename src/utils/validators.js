@@ -49,7 +49,9 @@ export function parseSignRequest(body) {
   if (typeof folder !== 'string' || !Object.prototype.hasOwnProperty.call(UPLOAD_FOLDERS, folder)) {
     fail([{ path: 'folder', message: `Dossier inconnu (${Object.keys(UPLOAD_FOLDERS).join(', ')}).` }]);
   }
-  return { folder };
+  const kind = isPlainObject(body) && body.kind === 'video' ? 'video' : 'image';
+  if (kind === 'video' && folder !== 'videos') fail([{ path: 'folder', message: 'Les vidéos vont dans le dossier « videos ».' }]);
+  return { folder, kind };
 }
 
 export function parseReorder(body) {

@@ -2,6 +2,7 @@ import mongoose from 'mongoose';
 import { createApp } from './app.js';
 import { connectDB } from './config/db.js';
 import { SERVER_KEYS, assertEnv, env } from './config/env.js';
+import { retireLinkVideos } from './services/maintenance.js';
 import { bootstrapAdmin, syncContent } from './services/syncService.js';
 
 assertEnv(SERVER_KEYS);
@@ -22,6 +23,12 @@ async function main() {
     } catch (err) {
       console.error('[sync] Synchronisation impossible (aucune donnée modifiée) :', err.message);
     }
+  }
+
+  try {
+    await retireLinkVideos();
+  } catch (err) {
+    console.error('[vidéos] Retrait des anciens liens impossible :', err.message);
   }
 
   const app = createApp();
