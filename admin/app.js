@@ -92,6 +92,10 @@
   const ICONS = ['building', 'layers', 'chart', 'road', 'leaf', 'zap', 'star', 'globe', 'home', 'heart'];
   const CATEGORIES = ['Immobilier', 'Infrastructure', 'Agriculture', 'Énergie', 'Autre'];
   const GALLERY = [
+    ['company', 'L’entreprise'],
+    ['projects', 'Projets'],
+    ['events', 'Événements'],
+    ['other', 'Autres'],
     ['overview', 'Vue générale'],
     ['exterior', 'Extérieur'],
     ['interior', 'Intérieur'],
